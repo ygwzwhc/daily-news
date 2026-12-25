@@ -23,6 +23,7 @@
   --shadow: rgba(40, 30, 15, 0.10);
   --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "FangSong", "SimSun", Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --num: "DIN Alternate", "Bahnschrift", "SF Pro Display", "Inter", "Segoe UI Variable", "Segoe UI", "Roboto", "Helvetica Neue", "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
 }
 html[data-theme="night"] {
@@ -114,7 +115,8 @@ button, select { font: inherit; color: inherit; }
   max-width: 158px; height: 28px; padding: 0 6px;
   background: var(--sheet); color: var(--ink);
   border: 1px solid var(--rule); border-radius: 2px;
-  font-size: 11.5px; letter-spacing: .02em; cursor: pointer;
+  font-family: var(--num); font-size: 11.5px; letter-spacing: .02em; cursor: pointer;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 #archiveSelect:disabled { opacity: .55; cursor: default; }
 .nav-btn, .font-btn {
@@ -158,11 +160,21 @@ button, select { font: inherit; color: inherit; }
 }
 .ear-weather { display: flex; align-items: baseline; gap: 10px; }
 .ear-temp {
-  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 2.15);
-  line-height: 1; letter-spacing: -.01em; color: var(--ink); white-space: nowrap;
+  font-family: var(--num); font-weight: 700; font-size: calc(var(--fs) * 2.35);
+  line-height: 1; letter-spacing: -.02em; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
-.ear-desc { font-size: 13px; line-height: 1.55; color: var(--muted); }
-.ear-meta { font-size: 12px; color: var(--muted); margin-top: 6px; letter-spacing: .02em; }
+.ear-temp-unit {
+  font-size: 0.52em; font-weight: 600; margin-left: 2px; color: var(--muted); vertical-align: 0.36em;
+}
+.ear-desc {
+  font-family: var(--num); font-size: 13px; line-height: 1.55; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ear-meta {
+  font-family: var(--num); font-size: 12px; color: var(--muted); margin-top: 6px; letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
 .alarm-badge {
   display: inline-block; margin-left: 6px; padding: 0 7px;
   border: 1px solid var(--crimson); color: var(--crimson);
@@ -195,7 +207,8 @@ button, select { font: inherit; color: inherit; }
 .dateline {
   display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px;
   padding: 8px 0 9px; border-bottom: 1px solid var(--rule-strong);
-  font-family: var(--sans); font-size: 12px; letter-spacing: .05em; color: var(--muted);
+  font-family: var(--num); font-size: 12px; letter-spacing: .04em; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .dateline > span:nth-child(2) { text-align: center; color: var(--ink); font-weight: 600; }
 .dateline > span:last-child { text-align: right; color: var(--crimson); font-weight: 700; }
@@ -216,18 +229,24 @@ button, select { font: inherit; color: inherit; }
   letter-spacing: .18em; color: var(--muted); text-transform: uppercase;
 }
 .ticker-value {
-  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.48);
-  line-height: 1.35; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums;
+  display: flex; align-items: baseline; flex-wrap: nowrap;
+  font-family: var(--num); font-weight: 700; font-size: calc(var(--fs) * 1.62);
+  line-height: 1.25; letter-spacing: -.015em; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .ticker-value.gold { color: var(--gold); }
 .ticker-value.navy { color: var(--navy); }
+.num-sym { font-size: 0.68em; font-weight: 600; margin-right: 2px; opacity: 0.85; }
+.num-int { font-weight: 700; }
+.num-dec { font-size: 0.78em; font-weight: 600; opacity: 0.86; }
 .ticker-unit {
-  font-family: var(--sans); font-size: 10.5px; font-weight: 400; color: var(--muted);
-  margin-left: 4px; letter-spacing: .02em; white-space: nowrap;
+  font-family: var(--sans); font-size: 11px; font-weight: 500; color: var(--muted);
+  margin-left: 5px; letter-spacing: .02em; white-space: nowrap;
 }
 .ticker-sub {
-  margin-top: 2px; font-family: var(--sans); font-size: 10.5px; line-height: 1.45; color: var(--muted);
+  margin-top: 2px; font-family: var(--num); font-size: 10.5px; line-height: 1.45; color: var(--muted);
   white-space: normal; word-break: break-word;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
 /* ===== 气象号外 ===== */
@@ -317,8 +336,9 @@ button, select { font: inherit; color: inherit; }
   font-size: calc(var(--fs) * 0.88); line-height: 1.75; color: var(--ink);
 }
 .brief-no {
-  flex: none; min-width: 1.75em; font-family: var(--serif); font-weight: 900;
-  font-size: calc(var(--fs) * 0.95); line-height: 1.65; color: var(--crimson); letter-spacing: .02em;
+  flex: none; min-width: 1.75em; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 0.96); line-height: 1.65; color: var(--crimson); letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .brief-text { flex: 1 1 auto; min-width: 0; text-align: justify; }
 .brief-tip {
@@ -331,8 +351,9 @@ button, select { font: inherit; color: inherit; }
   padding: 7px 0; border-bottom: 1px dotted var(--rule);
 }
 .hot-rank {
-  flex: none; min-width: 1.9em; font-family: var(--serif); font-weight: 900;
-  font-size: calc(var(--fs) * 0.86); color: var(--muted); font-variant-numeric: tabular-nums;
+  flex: none; min-width: 1.9em; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 0.92); color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .hot-item:nth-child(-n+3) .hot-rank { color: var(--crimson); }
 .hot-word {
@@ -340,8 +361,8 @@ button, select { font: inherit; color: inherit; }
   font-size: calc(var(--fs) * 0.88); line-height: 1.62; color: var(--ink);
 }
 .hot-heat {
-  flex: none; font-family: var(--sans); font-size: 10px; color: var(--gold);
-  white-space: nowrap; font-variant-numeric: tabular-nums;
+  flex: none; font-family: var(--num); font-size: 10.5px; font-weight: 600; color: var(--gold);
+  white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
 /* ===== 四个新闻版面 ===== */
@@ -352,8 +373,9 @@ button, select { font: inherit; color: inherit; }
   border-top: 3px solid var(--rule-strong); border-bottom: 1px solid var(--rule);
 }
 .folio {
-  font-family: var(--sans); font-size: 11.5px; font-weight: 700; letter-spacing: .14em;
+  font-family: var(--num); font-size: 11.5px; font-weight: 700; letter-spacing: .12em;
   color: var(--crimson); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .section-title {
   margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.74);
@@ -380,7 +402,8 @@ button, select { font: inherit; color: inherit; }
 .lead-summary::first-letter { float: left; font-size: 3.1em; line-height: .92; font-weight: 900; color: var(--crimson); padding: 2px 7px 0 0; }
 .story-meta {
   display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap;
-  font-family: var(--sans); font-size: 11.5px; line-height: 1.6; color: var(--muted); letter-spacing: .02em;
+  font-family: var(--num); font-size: 11.5px; line-height: 1.6; color: var(--muted); letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .read-more { color: var(--crimson); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .read-more:hover, .read-more:focus-visible { text-decoration: underline; }
@@ -412,8 +435,9 @@ button, select { font: inherit; color: inherit; }
   font-family: var(--sans); font-size: 10.5px; font-weight: 700; letter-spacing: .16em; color: var(--muted);
 }
 .weather-value {
-  margin-top: 2px; font-family: var(--serif); font-weight: 700;
-  font-size: calc(var(--fs) * 1.08); line-height: 1.5; color: var(--ink);
+  margin-top: 2px; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 1.12); line-height: 1.45; color: var(--ink);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
 }
 .weather-cell.sun .weather-value { color: var(--gold); }
 
@@ -436,9 +460,15 @@ button, select { font: inherit; color: inherit; }
 }
 .forecast-day { min-width: 0; padding: 10px 4px 11px; text-align: center; background: var(--sheet); font-family: var(--sans); }
 .fc-week { font-size: 11px; font-weight: 700; color: var(--crimson); letter-spacing: .06em; }
-.fc-date { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.fc-date {
+  font-family: var(--num); font-size: 10.5px; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
 .fc-weather { margin: 4px 0 2px; font-family: var(--serif); font-weight: 700; font-size: calc(var(--fs) * 0.98); color: var(--ink); }
-.fc-temp { font-size: 12px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fc-temp {
+  font-family: var(--num); font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
 
 .quote-box {
   max-width: 760px; margin: 30px auto 4px; padding: 20px 24px; text-align: center;
@@ -580,8 +610,8 @@ button, select { font: inherit; color: inherit; }
 <header class="masthead">
   <div class="ear ear-left">
     <div class="ear-label">今日天气 · 深圳</div>
-    <div class="ear-weather"><span class="ear-temp">15℃</span><span class="ear-desc">多云<br>9℃ ~ 16℃</span></div>
-    <div class="ear-meta">AQI 23 · 优<span class="alarm-badge">预警 · 寒冷黄色</span></div>
+    <div class="ear-weather"><span class="ear-temp">14<span class="ear-temp-unit">℃</span></span><span class="ear-desc">阴<br>9℃ ~ 16℃</span></div>
+    <div class="ear-meta">AQI 16 · 优<span class="alarm-badge">预警 · 寒冷黄色</span></div>
   </div>
   <div class="ear ear-center">
     <div class="masthead-top"><span class="masthead-name">每 日 新 闻</span><span class="stamp" aria-label="早报">早报</span></div>
@@ -589,16 +619,16 @@ button, select { font: inherit; color: inherit; }
   </div>
   <div class="ear ear-right">
     <div class="ear-label">每日一言</div>
-    <div class="ear-quote">“平静通常不会召之即来。有时，我们需要终生修行才能得到它。”</div>
+    <div class="ear-quote">““好梦坏梦？” “坏梦。” “梦都是反的。” “要是好梦呢？” “好梦成真。””</div>
   </div>
 </header>
 <div class="dateline-rule" aria-hidden="true"></div>
 <div class="dateline"><span>2026年12月25日 星期五 · 农历丙午年十一月十七</span><span>深圳 · 每日 09:00 准时出刊</span><span>第 1 期 · 共 39 篇精选</span></div>
 <section class="ticker" aria-label="行情速览">
-  <div class="ticker-cell"><div class="ticker-label">国内金价</div><div class="ticker-value gold">¥782.90<span class="ticker-unit">元/克</span></div><div class="ticker-sub">Au99.99 · 上金所 · 2026-12-25 09:45:33</div></div>
-  <div class="ticker-cell"><div class="ticker-label">国际金价</div><div class="ticker-value gold">$3,636.99<span class="ticker-unit">/盎司</span></div><div class="ticker-sub">XAU · 2026-12-25 09:45:33</div></div>
-  <div class="ticker-cell"><div class="ticker-label">比特币</div><div class="ticker-value navy">$49,410.24<span class="ticker-unit">/枚</span></div><div class="ticker-sub">≈ ¥329,581.11 · 12/25/2026 1:45:12 AM</div></div>
-  <div class="ticker-cell"><div class="ticker-label">美元兑人民币</div><div class="ticker-value navy">6.6703<span class="ticker-unit">CNY</span></div><div class="ticker-sub">USD/CNY · 1 美元兑人民币</div></div>
+  <div class="ticker-cell"><div class="ticker-label">国内金价</div><div class="ticker-value gold"><span class="num-sym">¥</span><span class="num-int">782</span><span class="num-dec">.00</span><span class="ticker-unit">元/克</span></div><div class="ticker-sub">Au99.99 · 上金所 · 2026-12-25 10:42:28</div></div>
+  <div class="ticker-cell"><div class="ticker-label">国际金价</div><div class="ticker-value gold"><span class="num-sym">$</span><span class="num-int">3,636</span><span class="num-dec">.99</span><span class="ticker-unit">/盎司</span></div><div class="ticker-sub">XAU · 2026-12-25 10:42:28</div></div>
+  <div class="ticker-cell"><div class="ticker-label">比特币</div><div class="ticker-value navy"><span class="num-sym">$</span><span class="num-int">49,521</span><span class="num-dec">.72</span><span class="ticker-unit">/枚</span></div><div class="ticker-sub">≈ ¥330,369.29 · 2026-12-25 10:42</div></div>
+  <div class="ticker-cell"><div class="ticker-label">美元兑人民币</div><div class="ticker-value navy"><span class="num-int">6</span><span class="num-dec">.6712</span><span class="ticker-unit">CNY</span></div><div class="ticker-sub">USD/CNY · 1 美元兑人民币</div></div>
 </section>
 <aside class="alarm" role="alert" aria-label="气象号外">
   <div class="alarm-tag">气象号外</div>
@@ -611,19 +641,21 @@ button, select { font: inherit; color: inherit; }
   <div class="editorial" id="editorial">
     <div class="editorial-head"><h2 class="editorial-title">头版社论 · 今日资讯 AI 深度研判</h2><span class="kicker-en">FRONT PAGE · EDITORIAL</span></div>
     <div class="points">
-      <div class="point"><strong class="point-label">热点焦点：</strong>多地跨年夜活动安排与民俗管理成为焦点，泉州、西安、开封、徐州明确不组织官方庆祝活动，多地同步有奖征集涉烟花爆竹线索，张家界永定区最高奖励10万元。此类安排直接影响假日出行与消费节奏，对跨年夜商圈客流、烟花零售及相关安保投入形成压制，居民需提前确认当地安排，避免因信息不对称造成行程落空。</div>
-      <div class="point"><strong class="point-label">政策动向：</strong>卫健委通报今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请。医保局同时明确2027年1月1日后回输CAR-T即可报销，符合条件患者自付费用有望降至10万元以内。两项政策分别指向生育支持和创新药支付端，前者有助于稳定生育预期，后者明显改善细胞治疗可及性，对相关创新药企业放量构成实质利好。</div>
-      <div class="point"><strong class="point-label">国际局势：</strong>俄乌圣诞节停火已生效，将持续48小时，普京表示双方总体上予以遵守，但乌方称仍有炮击和无人机袭击，俄国防部通报数百起违规，欧盟及欧洲多国呼吁延长。停火监督机制仍存分歧，短期缓和有利于能源与粮食价格情绪降温，但停火范围与延续性未定，地缘风险溢价难以实质消退。</div>
-      <div class="point"><strong class="point-label">科技动向：</strong>智谱正式开放GLM-5.4权重，提供MXFP8和BF16版本支持部署、微调及商用，模型达7540亿参数，采用Loop Transformer架构，通过循环复用中间28层将等效计算深度由78层提升至106层，已适配SGLang、vLLM等框架，社区量化版权重缩小45.5%且编程成绩不变。大参数模型权重开源将压低推理与微调门槛，加速国产模型生态竞争。</div>
-      <div class="point"><strong class="point-label">财经市场：</strong>12月25日A股三大指数集体低开，上证指数低开0.16%，深证成指低开0.29%，创业板指低开0.54%；新股N羲禾开盘涨超263%，广东鸿图4连板、恒宝股份3连板。板块上稀土领涨、盛和资源涨3.79%，教育、半导体、黄金跌幅居前，中公教育跌停。资金端12月24日股票型ETF净流入67.45亿元，科创50ETF易方达净申购74.62亿元，显示资金向宽基与科技方向集中。</div>
-      <div class="point"><strong class="point-label">黄金汇率：</strong>国际金价报3636.99美元/盎司，国内金价（上海黄金交易所Au99.99）报782.90元/克；12月25日人民币对美元中间价调升36个基点至6.7004，离岸人民币盘中一度涨破6.68，创近九个月最大盘中涨幅。金价处于高位叠加人民币阶段性走强，国内以人民币计价的黄金涨幅被部分抵消，换汇需求者可关注中间价调升窗口，但需警惕高位金价的回调风险。</div>
-      <div class="point">主线逻辑在于资金从硬件叙事转向应用与业绩验证，科技股热度高但盈利兑现压力上升，A股低开中稀土与汽车零部件走强、ETF持续净流入，说明资金更偏好确定性。</div>
-      <div class="point">几条资讯的关联在于政策面改善内需预期、外部利率与管制压制估值，最关键的是美国出口管制法案与高盛对AI硬件的谨慎定调，它们直接决定半导体链的定价中枢，也影响人民币与避险资产走向。</div>
+      <div class="point"><strong class="point-label">热点焦点：</strong>2027年度我国载人航天飞行任务清单公布，将组织实施嫦娥七号、揽月一号等八次飞行任务，相关词条搜索热度指数达12,179,222，位列今日热点前列。任务清单覆盖探月工程与空间站运营两条主线，嫦娥七号聚焦月球南极环境与水冰探测，揽月一号承担载人登月关键技术验证。八次任务密集排布意味着发射窗口与配套产业链订单将同步放量，航天电子、新材料与地面测控环节有望率先受益。</div>
+      <div class="point"><strong class="point-label">政策动向：</strong>国家医保局明确，2027年1月1日后回输CAR-T即可报销，符合条件患者自付费用有望降至10万元以内，同时卫健委披露今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请。两项政策分别指向高值创新药支付端与生育支持端，CAR-T单疗程原价动辄百万级，纳入报销后细胞治疗商业化瓶颈有望打开，利好具备CAR-T管线与产能的企业；育儿补贴覆盖面扩大则对母婴消费形成温和托底。</div>
+      <div class="point"><strong class="point-label">国际局势：</strong>俄乌圣诞节停火已生效并将持续48小时，普京表示双方总体上予以遵守，但乌方称前线仍有炮击与无人机袭击，俄国防部通报记录到数百起乌方违反停火行为，欧盟及欧洲多国呼吁延长停火时间。停火首日互指违规说明监督机制与安排仍存分歧，短期缓和难以转化为持久协议。同一时间俄罗斯宣布无限期禁止15名日企日籍高管和1名英籍高管入境，作为对日制裁的回应，地缘摩擦仍在多点扩散。</div>
+      <div class="point"><strong class="point-label">科技动向：</strong>智谱正式开放GLM-5.4模型权重，提供MXFP8和BF16版本，支持开发者部署、微调及商用，模型拥有7540亿参数，采用Loop Transformer架构，通过循环复用中间28层网络将等效计算深度由78层提升至106层，已适配SGLang、vLLM等推理框架，社区量化版权重体积缩小45.5%而编程测试成绩保持不变。大参数模型权重开源并适配主流推理框架，将压低企业私有化部署门槛，加速国产模型在编程与Agent场景的落地节奏。</div>
+      <div class="point"><strong class="point-label">财经市场：</strong>A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融与稀土逆势拉升，证券板块中银证券触及涨停，长江证券、湘财证券、中金公司跟涨，稀土永磁概念英洛华4天3板、九菱科技涨超10%。同日科创板新股羲禾科技上市开盘大涨263.02%报322元/股，发行价88.70元，中一签浮盈超11万元。资金从AI硬件向金融、稀土与新股切换，显示年末存量博弈下高低切换特征明显。</div>
+      <div class="point"><strong class="point-label">黄金汇率：</strong>国际金价（XAU）报3,636.99美元/盎司，国内金价上海黄金交易所Au99.99报782.00元/克，1美元兑人民币6.6712。离岸人民币盘中涨破6.68，创将近九个月最大涨幅。金价高位与人民币走强并存，一方面反映避险与降息预期仍在支撑贵金属，另一方面人民币升值降低了国内购金与进口成本，对换汇而言当前结汇窗口相对友好，但金价波动加大，追高需控制仓位。</div>
+      <div class="point">美国芯片出口管制遭荷兰、欧盟、日本抵制，人民日报将其定性为中国的突破阶梯，与GLM-5.4开源、商汤与腾讯混元轻量化模型密集发布形成呼应，自主创新叙事仍在强化。财经侧资金从AI硬件切向大金融、稀土与新股，高盛定调2027年为AI大清算，提示硬件狂欢步入尾声。</div>
+      <div class="point">最关键的是芯片管制与国产模型开源这一组对照，它决定了科技主线的持续性与资金敢不敢在应用端加仓。</div>
+      <div class="point">高盛提示半导体自由现金流失血、英伟达被列入需证明自己的名单，叠加软银暂停SB Energy上市、纽约州将数据中心审批暂停延至2027年底，AI资本开支的融资与监管约束正在显性化。</div>
+      <div class="point"><strong class="point-label">接下来需盯两个信号：</strong>一是美联储降息路径，花旗预计1月加息25个基点、2027年晚些时候转向降息75个基点，若鹰派超预期将压制科技股与黄金；二是铜等工业金属的实物收紧能否兑现，加工费降至零、上海库存告罄是需求侧的验证。主要风险是地缘停火破裂与AI回购前景波动引发的二次调整。</div>
     </div>
     <aside class="verdict" role="note" aria-label="局势研判">
       <div class="verdict-title">局势研判 · AI 判断</div>
-      <p><strong>局势研判：</strong>当前整体走向是政策托底与外部风险并存，国内以稳房地产市场、扩大育儿补贴、优化创新药支付等举措持续加码民生与消费端；外部则呈现贸易管制升级、地缘冲突短期缓和但机制脆弱、美国高利率延续的组合。</p>
-      <p><strong>AI判断：</strong>偏谨慎。理由是政策端虽有育儿补贴、CAR-T报销、稳楼市等利好，但外部压力更硬，美国30年期房贷利率回升至7.21%、高盛称AI硬件狂欢步入尾声、台积电先进制程拟2027年提价5%至10%，成本上行与业绩验证叠加，科技板块估值扩张空间受限；国内指数低开、教育半导体黄金领跌也印证风险偏好未真正修复。接下来需盯两个信号，一是美国芯片管制法案能否落地及盟友反应，二是ETF资金能否延续净流入并向成长端扩散。主要风险是俄乌停火破裂、中东局势升级与金价高位回调，三者任一发酵都可能逆转当前脆弱的企稳格局。</p>
+      <p><strong>局势研判：</strong>当前整体走向是外部摩擦多点扩散与内部政策托底并行，主线逻辑落在科技自主与消费民生两条线的再定价上。俄乌停火仅48小时且互指违规，俄罗斯对日反制，说明地缘风险并未实质收敛；</p>
+      <p><strong>AI判断：</strong>偏谨慎。支撑理由在于市场内部结构已出现明显高低切换，科创50走低、AI硬件承压，而拉升的是证券与稀土等防御与资源属性板块，新股羲禾科技开盘涨263.02%属于情绪脉冲而非趋势信号；</p>
       <p class="verdict-disclaimer">免责声明：以上为 AI 基于当日公开资讯的推断与观点，仅供参考，不构成投资或决策建议，非既定事实。</p>
     </aside>
   </div>
@@ -652,16 +684,16 @@ button, select { font: inherit; color: inherit; }
     <section class="hot" id="hot">
       <div class="rail-head"><h3 class="rail-title">全网热榜风向标</h3><span class="rail-en">TRENDING NOW</span></div>
       <ol class="hot-list">
-        <li class="hot-item"><span class="hot-rank">01</span><span class="hot-word">当地通报村支书被举报出轨生三胞胎</span><span class="hot-heat">热度 13,262,619</span></li>
-        <li class="hot-item"><span class="hot-rank">02</span><span class="hot-word">湖南韶山毛泽东广场将免费提供鲜花</span><span class="hot-heat">热度 7,278,679</span></li>
-        <li class="hot-item"><span class="hot-rank">03</span><span class="hot-word">2027年度载人航天飞行任务清单来了</span><span class="hot-heat">热度 12,000,514</span></li>
-        <li class="hot-item"><span class="hot-rank">04</span><span class="hot-word">评论员：特朗普难阻中美贸易战升级</span><span class="hot-heat">热度 6,586,021</span></li>
-        <li class="hot-item"><span class="hot-rank">05</span><span class="hot-word">“青鸟”攻击吴克群跪迎老兵骨灰遭批</span><span class="hot-heat">热度 5,959,279</span></li>
-        <li class="hot-item"><span class="hot-rank">06</span><span class="hot-word">普京：希望与乌克兰永久和平</span><span class="hot-heat">热度 4,879,045</span></li>
-        <li class="hot-item"><span class="hot-rank">07</span><span class="hot-word">山东一新娘名为“主父洪静”</span><span class="hot-heat">热度 4,414,742</span></li>
-        <li class="hot-item"><span class="hot-rank">08</span><span class="hot-word">《道德经》何以被称为众经之首</span><span class="hot-heat">热度 3,994,624</span></li>
-        <li class="hot-item"><span class="hot-rank">09</span><span class="hot-word">52岁救援队队长救援时去世</span><span class="hot-heat">热度 3,614,485</span></li>
-        <li class="hot-item"><span class="hot-rank">10</span><span class="hot-word">联合国首次迎来女性掌舵人</span><span class="hot-heat">热度 3,270,521</span></li>
+        <li class="hot-item"><span class="hot-rank">01</span><span class="hot-word">当地通报村支书被举报出轨生三胞胎</span><span class="hot-heat">热度 11,020,216</span></li>
+        <li class="hot-item"><span class="hot-rank">02</span><span class="hot-word">多地统一医保最低缴费年限男30女25年</span><span class="hot-heat">热度 8,163,977</span></li>
+        <li class="hot-item"><span class="hot-rank">03</span><span class="hot-word">2027年度载人航天飞行任务清单来了</span><span class="hot-heat">热度 12,179,222</span></li>
+        <li class="hot-item"><span class="hot-rank">04</span><span class="hot-word">“青鸟”攻击吴克群跪迎老兵骨灰遭批</span><span class="hot-heat">热度 6,684,099</span></li>
+        <li class="hot-item"><span class="hot-rank">05</span><span class="hot-word">湖南韶山毛泽东广场将免费提供鲜花</span><span class="hot-heat">热度 6,048,023</span></li>
+        <li class="hot-item"><span class="hot-rank">06</span><span class="hot-word">家长称学校反复施压接种9价HPV疫苗</span><span class="hot-heat">热度 4,951,702</span></li>
+        <li class="hot-item"><span class="hot-rank">07</span><span class="hot-word">评论员：特朗普难阻中美贸易战升级</span><span class="hot-heat">热度 4,480,485</span></li>
+        <li class="hot-item"><span class="hot-rank">08</span><span class="hot-word">零下41度的漠河北极村游人如织</span><span class="hot-heat">热度 4,054,111</span></li>
+        <li class="hot-item"><span class="hot-rank">09</span><span class="hot-word">数九已开始 为何感觉比之前还暖和</span><span class="hot-heat">热度 3,319,225</span></li>
+        <li class="hot-item"><span class="hot-rank">10</span><span class="hot-word">普京：希望与乌克兰永久和平</span><span class="hot-heat">热度 3,003,359</span></li>
       </ol>
     </section>
   </aside>
@@ -669,30 +701,30 @@ button, select { font: inherit; color: inherit; }
 <section class="section section-world" id="world">
   <header class="section-head"><span class="folio">第 02 版 ·</span><h2 class="section-title">国际视界</h2><span class="section-en">WORLD</span></header>
   <article class="lead">
-    <h3 class="lead-headline">多肽药物：下一个风口在哪里？</h3>
-    <p class="lead-summary">从 GLP-1 的代谢稳态，到 Orexin 的觉醒稳态。市场为什么可能低估了「口服环肽平台化」的趋势？</p>
-    <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 09:36</span><a class="read-more" href="https://wallstreetcn.com/member/articles/3787767" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    <h3 class="lead-headline">人民日报：美国的出口管制，中国的突破阶梯</h3>
+    <p class="lead-summary">美国史上最严芯片出口管制法案遭盟友集体抵制，荷兰、欧盟、日本纷纷表态反对。华盛顿&quot;长臂管辖&quot;边际效应递减，反倒激发中国科技创新突破。超大规模市场、完整产业链、蓬勃创新生态，让中国在重压下持续实现技术跃升，昇腾芯片、国产大模型不断迭代，量子科技积蓄势能。外部打压越强，自主创新决心越坚定。</p>
+    <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 10:11</span><a class="read-more" href="https://wallstreetcn.com/articles/3788877" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
   </article>
   <div class="news-grid">
     <article class="story">
-      <h4 class="story-headline">“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声</h4>
-      <p class="story-summary">高盛给2027年的关键词是“拿出业绩”。他认为AI“卖铲子”那一段已经收尾，接下来要看应用。当前半导体板块远期市盈率看似便宜，但自由现金流严重失血，超大规模企业的巨额资本支出与2028年芯片营收高增长预期出现数据矛盾。市场资金已率先向网络安全等应用端转移，而英伟达被列入“需要证明自己”的落后名单。</p>
-      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 09:21</span><a class="read-more" href="https://wallstreetcn.com/articles/3788872" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升</h4>
+      <p class="story-summary">证券板块表现活跃，中银证券触及涨停，长江证券、湘财证券、中金公司、华安证券跟涨。稀土永磁概念表现活跃，英洛华4天3板，九菱科技涨超10%，中科磁业、西磁科技、银河磁体、中国稀土、大地熊跟涨。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 10:09</span><a class="read-more" href="https://wallstreetcn.com/articles/3788878" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题</h4>
-      <p class="story-summary">FirstMark Capital合伙人Heitzmann将网络安全列为2027年首要投资主题，认为AI大幅降低攻击成本，遗留系统用户将持续承压。与此同时，他对数据中心前景持悲观态度，认为资本成本上升将推动梯队下端玩家出清。</p>
-      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 09:20</span><a class="read-more" href="https://wallstreetcn.com/articles/3788874" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">铜价暴跌背后：流动性驱动抛售，但实物市场在收紧</h4>
+      <p class="story-summary">11月铜价创下十五年最差单月表现、跌幅超15%，但实物市场反而收紧：加工费降至零，2027年报价更达负200美元，上海库存告罄、进口升水创500美元纪录，矿端供给断崖，智利前十月减产8%。Sprott认为，这轮抛售由流动性驱动，为占比不足2%的AI需求错杀了铜资产，后市关键在冶炼厂减产能否兑现。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 09:52</span><a class="read-more" href="https://wallstreetcn.com/articles/3788876" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">多肽药物：下一个风口在哪里？</h4>
+      <p class="story-summary">从 GLP-1 的代谢稳态，到 Orexin 的觉醒稳态。市场为什么可能低估了「口服环肽平台化」的趋势？</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 09:36</span><a class="read-more" href="https://wallstreetcn.com/member/articles/3787767" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
       <h4 class="story-headline">俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧</h4>
       <p class="story-summary">当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。</p>
       <div class="story-meta"><span class="story-byline">中新网 · 12-25 08:59</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
-      <h4 class="story-headline">连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月</h4>
-      <p class="story-summary">美国30年期固定按揭利率由7.15%升至7.21%，成屋销售跌至2008年金融危机以来低点，待售签约量全面下滑。尽管11月卖家比买家多出65.1万人、创2013年来最大缺口，但房价预计仍小幅上涨逾1%。Zillow经济学家预计，按揭利率至少在9月前仍将保持在7%上方。</p>
-      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 08:50</span><a class="read-more" href="https://wallstreetcn.com/articles/3788869" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
       <h4 class="story-headline">俄罗斯回应日本制裁 宣布禁止16人入境</h4>
@@ -774,20 +806,35 @@ button, select { font: inherit; color: inherit; }
 <section class="section section-caijing" id="caijing">
   <header class="section-head"><span class="folio">第 04 版 ·</span><h2 class="section-title">财经纵横</h2><span class="section-en">FINANCE</span></header>
   <article class="lead">
-    <h3 class="lead-headline">12月25日集合竞价：广东鸿图4连板 恒宝股份3连板</h3>
-    <p class="lead-summary">12月25日，三大指数集体低开，上证指数低开0.16%，深证成指低开0.29%，创业板指低开0.54%。板块方面，稀土领涨，盛和资源涨3.79%，涂料、林业Ⅲ等开盘涨幅居前。 个股方面，3股竞价涨停，其中广东鸿图4连板、恒宝股份3连板、东方嘉盛首板。</p>
-    <div class="story-meta"><span class="story-byline">东方财富Choice数据 · 12-25 09:26</span><a class="read-more" href="https://stock.eastmoney.com/news/11752,202612253964173332.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    <h3 class="lead-headline">签了！孟加拉国采购20架歼10CE 军工板块再迎军贸催化(附股)</h3>
+    <p class="lead-summary">孟加拉国官宣采购20架中国歼10CE战机，一揽子总预算约23亿美元。机构认为，军贸出口的战略机遇逐步兑现，军工板块的业绩拐点正在结构上得到验证。 歼10CE拿下第三家海外用户 据环球时报报道，12月24日，孟加拉国三军公共关系局（ISPR）宣布，当天上午在达卡的空军总部举行仪式，孟加拉国空军与中国中航技进出口公司签署采购歼10CE多用途战机的政府间协议。</p>
+    <div class="story-meta"><span class="story-byline">东方财富研究中心 · 12-25 10:17</span><a class="read-more" href="https://finance.eastmoney.com/news/11822,202612253964205330.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
   </article>
   <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">全美最严数据中心法案！纽约州暂停新建审批延至明年底 还有“百万贡献费”</h4>
+      <p class="story-summary">纽约州州长凯西霍楚尔（Kathy Hochul）当地时间周三签署《负责任数据中心发展法案》（the Responsible Data Center Development Act），将大型数据中心建设审批暂停期延长至2027年底，并大幅收紧了监管门槛。 霍楚尔称，这是美国最严格的数据中心限制措施之一。 “当大型数据中心开始在纽约州扩张时，我就明确表示，不会让纽约州人承担所有费用，” 霍楚尔在声明中表示。“今天，我们与立法机构合作，签署了全美最强有力的数据中心限制法案。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 12-25 09:56</span><a class="read-more" href="https://finance.eastmoney.com/news/1354,202612253964195031.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">中一签赚超11万元 A股再现“大肉签”</h4>
+      <p class="story-summary">今日，科创板新股羲禾科技（688815）正式上市，开盘大涨263.02%，股价报322元/股。 该股发行价为88.70元/股，若按开盘价322元/股计算，中一签（500股）浮盈超11万元。 羲禾科技为全球主要的独立第三方硅光集成芯片设计企业。 公司主要产品为高性能硅光集成芯片，速率覆盖400G、800G及1.6T，已实现单通道100G、200G芯片规模量产，并完成单通道400G样品开发，同时布局面向NPO、CPO应用的3.2T及6.4T收发集成芯片。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 12-25 09:43</span><a class="read-more" href="https://finance.eastmoney.com/news/1345,202612253964187897.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美联储突传重磅！事关降息！科技股有望迎来新的机遇</h4>
+      <p class="story-summary">美联储明年下半年转向降息？ 花旗银行在最新一份研究报告中指出，美联储很可能会在2027年年底前转向降息。花旗表示，政策利率已经达到可能放缓AI相关投资的水平，而AI投资正是美国经济增长的关键驱动力。 如果美联储明年由鹰转鸽，科技股、黄金等有望迎来新的机会。 花旗：美联储明年6月开始降息 “在我们看来，当前的鹰派政策意味着日后将转向鸽派，”花旗写道：“我们仍预计美联储将在1月加息25个基点，但随后会在2027年晚些时候转向降息75个基点。”</p>
+      <div class="story-meta"><span class="story-byline">券商中国 · 12-25 09:35</span><a class="read-more" href="https://finance.eastmoney.com/news/11253,202612253964180059.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">12月25日集合竞价：广东鸿图4连板 恒宝股份3连板</h4>
+      <p class="story-summary">12月25日，三大指数集体低开，上证指数低开0.16%，深证成指低开0.29%，创业板指低开0.54%。板块方面，稀土领涨，盛和资源涨3.79%，涂料、林业Ⅲ等开盘涨幅居前。 个股方面，3股竞价涨停，其中广东鸿图4连板、恒宝股份3连板、东方嘉盛首板。</p>
+      <div class="story-meta"><span class="story-byline">东方财富Choice数据 · 12-25 09:26</span><a class="read-more" href="https://stock.eastmoney.com/news/11752,202612253964173332.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
     <article class="story">
       <h4 class="story-headline">脑机接口迎来“iPhone时刻”？面向渐冻症 Neuralink完成首例关键性研究手术</h4>
       <p class="story-summary">渐冻症会造成运动神经持续退行，最终令患者丧失运动功能。由于尚无有效逆转手段，临床缺口长期存在。随着脑机接口技术持续推进商业化进程，针对重度瘫痪患者的功能代偿方案，正迎来重要的临床转化节点。 近日，马斯克旗下脑机接口公司Neuralink宣布，其面向肌萎缩侧索硬化症（即渐冻症）严重瘫痪患者的LINK关键临床研究，已完成首名受试者的脑机接口植入手术。 据悉，手术由迈阿密大学米勒医学院神经外科及迈阿密瘫痪治疗项目共同实施。作为早期可行性研究的一部分，该医疗机构此前已在Neuralink的早期可行性研究中已完成10例植入。</p>
       <div class="story-meta"><span class="story-byline">科创板日报 · 12-25 09:21</span><a class="read-more" href="https://finance.eastmoney.com/news/1355,202612253964173559.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
-      <h4 class="story-headline">人民锐评：美国的出口管制 中国的突破阶梯</h4>
-      <p class="story-summary">近日，美国国会参众两院相继通过出口管制法案，进一步限制中国获取先进芯片及芯片制造设备。目前，法案能否变成法律，仍存在变数。 被美国议员称为“史上最严出口管制”的法案，反倒是美国的一众盟友，反应颇为强烈。荷兰首相耶滕直言此举“没有必要，也不明智”，欧盟委员会主席冯德莱恩对此表示“遗憾”，日本表达对自身主权受到侵害的担忧。 舆论出现如此“反差”，并不令人意外。这些对美国霸权逻辑公开说“不”的表态，本质上是拒绝美国把盟友当附庸、把全球产业链当私器的霸道做法。</p>
-      <div class="story-meta"><span class="story-byline">人民日报评论 · 12-25 09:20</span><a class="read-more" href="https://finance.eastmoney.com/news/1345,202612253964163376.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
       <h4 class="story-headline">美国经济衰退的“金丝雀”叫了！但这次华尔街执意不信邪</h4>
@@ -795,102 +842,87 @@ button, select { font: inherit; color: inherit; }
       <div class="story-meta"><span class="story-byline">财联社 · 12-25 08:51</span><a class="read-more" href="https://futures.eastmoney.com/news/1512,202612253963969197.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">中东局势风波未平：以色列据称正筹划对伊军事行动 配合美国封锁措施</h4>
-      <p class="story-summary">当地时间周四，以色列总理加迪·艾森科特在安全内阁会议上表示，以色列正筹备一场军事行动，以配合美国对伊朗的海上封锁。 以色列正筹备军事行动 据央视新闻援引以色列方面消息称，埃森科特在周四会议上向部长们通报了其与美国总统特朗普首次会晤的情况。 报道称，在潜在打击行动前，艾森科特正优先推进伊朗境内目标识别，以及以色列政治与军事领导层之间的协调。 据艾森科特办公室消息，艾森科特就任以来首次访问摩萨德总部时，对高级情报官员表示，尽管以色列在多条战线作战三年并取得重大战果，但尚未实现战争目标。</p>
-      <div class="story-meta"><span class="story-byline">财联社 · 12-25 08:46</span><a class="read-more" href="https://futures.eastmoney.com/news/1512,202612253963969244.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
       <h4 class="story-headline">A股热点前瞻丨住建部部署明年努力稳住房地产市场；全国发电装机容量突破42亿千瓦</h4>
       <p class="story-summary">（1）住建部部署明年努力稳住房地产市场，政策预期再升温； （2）商务部将优化以旧换新机制，消费政策效能有望提升； （3）Anthropic新旗舰登顶多榜，模型降本提速AI应用； （4）全国发电装机容量突破42亿千瓦，绿电高增延续； （5）孟加拉国签约采购歼-10CE，军工出海添大单； （6）CAR-T明年起回输即可报销，创新药支付环境改善。</p>
       <div class="story-meta"><span class="story-byline">东方财富研究中心 · 12-25 08:35</span><a class="read-more" href="https://finance.eastmoney.com/news/11822,202612253963965057.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">AI武器化风险升温！知名科技投资人：网络安全是2027年头号投资主题</h4>
+      <p class="story-summary">一位以早期投资Airbnb（爱彼迎）和Shopify而闻名的科技投资人，将网络安全列为其2027年的头号投资主题。他认为，网络安全将是人工智能（AI）繁荣的受益者。 FirstMark Capital的创始人兼合伙人Rick Heitzmann正在网络安全领域积极布局，因为人工智能的进步使得发动网络攻击变得更容易、成本更低。 Heitzmann还因早期投资Pinterest和DraftKings而知名。他提到了AI武器化的风险。 “人工智能不仅将赋能普通人，也将赋能坏人。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 12-25 08:31</span><a class="read-more" href="https://finance.eastmoney.com/news/1344,202612253963963673.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
       <h4 class="story-headline">什么信号？OpenAI要办“AI转型学院” 年薪超40万美元招募院长！</h4>
       <p class="story-summary">虽然正值寒假，但OpenAI要“办学”啦！ 根据本周发布的招聘信息，这家人工智能（AI）实验室正在筹建一所 “人工智能转型学院”。招聘信息称，该学院将成为 “一个全球性的研究、教学和公共辩论中心，探讨组织如何利用人工智能实现变革”。 OpenAI将向“学院院长”支付最高40.5万美元年薪，并额外授予股权。公司希望候选人具备学术背景，并有面向高管和高级领导者授课的经验。这是OpenAI官网目前发布的884个职位空缺之一。 按照招聘要求，学院负责人将设立多个 “教学点”，聘请来自 OpenAI 内部和外部的教职人员。</p>
       <div class="story-meta"><span class="story-byline">财联社 · 12-25 08:29</span><a class="read-more" href="https://stock.eastmoney.com/news/1416,202612253963961462.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
-    <article class="story">
-      <h4 class="story-headline">12月25日投资日历 | 羲禾科技上市</h4>
-      <p class="story-summary">（1）12月25日有4000亿元1年期MLF到期。 （2）国务院新闻办公室于12月25日下午3时举行“新征程上的奋斗者”中外记者见面会，全国关心下一代“最美五老”代表围绕“贡献‘五老’力量培育时代新人”与中外记者见面交流。 （3）2026中国中药产业高质量发展大会暨第七届中国中药品牌建设大会于12月25日至26日在北京举办。 （4）2026年中华医学会肿瘤大会于12月25日至26日在上海举办。 （5）2026年医工融合大湾区创新发展大会于12月25日至27日在广东珠海举办。</p>
-      <div class="story-meta"><span class="story-byline">东方财富研究中心 · 12-25 08:10</span><a class="read-more" href="https://finance.eastmoney.com/news/11848,202612253963943750.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
-      <h4 class="story-headline">字节核心大模型团队Seed持续人才变阵：原“一号位”吴永辉将离职 返回硅谷</h4>
-      <p class="story-summary">字节跳动核心AI团队Seed被曝有剧烈人才流动。 12月24日，澎湃新闻记者从多个信源处确认到，字节跳动大模型团队Seed核心负责人、前谷歌DeepMind研究副总裁吴永辉将从字节跳动离职。有知情人士告诉澎湃新闻记者，出于个人和家庭方面的考虑，吴永辉将回到美国硅谷工作生活。 截至发稿，字节跳动未对澎湃新闻记者回应此事。 据公开媒体报道，吴永辉是字节跳动从海外引入的大模型核心人物之一。</p>
-      <div class="story-meta"><span class="story-byline">澎湃新闻 · 12-25 08:03</span><a class="read-more" href="https://finance.eastmoney.com/news/1344,202612253963921382.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
-      <h4 class="story-headline">67亿净流入股票ETF！昨日ETF资金流向一览</h4>
-      <p class="story-summary">东方财富Choice数据显示，12月24日，ETF资金整体净流入207.33亿元，其中，股票型净流入67.45亿元。 股票型ETF中，当日净申购前3依次为：科创50ETF易方达，净申购74.62亿元；沪深300ETF华泰柏瑞，净申购29.38亿元；中证1000ETF华夏，净申购28.21亿元。 股票型ETF当日净赎回前3为：中证1000ETF南方，净赎回13.17亿元；科创50ETF华夏，净赎回11.40亿元；中证500ETF南方，净赎回7.12亿元。</p>
-      <div class="story-meta"><span class="story-byline">东方财富Choice数据 · 12-25 08:02</span><a class="read-more" href="https://stock.eastmoney.com/news/11868,202612253963918723.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
   </div>
 </section>
 <section class="section section-indepth" id="indepth">
   <header class="section-head"><span class="folio">第 05 版 ·</span><h2 class="section-title">深度要闻</h2><span class="section-en">IN-DEPTH</span></header>
   <article class="lead">
-    <h3 class="lead-headline">国家算力互联互通区域（福建）节点启动试运行</h3>
-    <p class="lead-summary">12月23日，国家算力互联互通区域（福建）节点（以下简称“福建节点”）在福建省“人工智能+信息通信”创新发展交流活动上正式启动试运行。功能建设方面，依托六大核心模块，福建节点已实现通算、智算、超算等异构算力资源的统一接入与管理，稳步推进标识注册、供需匹配等环节联调测试，逐步打通算力交易流程，具备省内算力互通、跨省协同调度能力。网络连接方面，五向时延圈建设取得阶段性成效，闽台直连时延低至3.496毫秒。（福建日报）</p>
-    <div class="story-meta"><span class="story-byline">36氪 · 12-25 09:45</span><a class="read-more" href="https://36kr.com/newsflashes/4126984225724936" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    <h3 class="lead-headline">小鹏集团副总裁：此次高管减持港股所得资金用于参与小鹏机器人业务相关股份认购</h3>
+    <p class="lead-summary">36氪获悉，小鹏集团副总裁发文称，此次高管减持200万股港股，所得资金用于其个人参与小鹏机器人业务相关股份认购。正常的财务安排，相关认购事项此前已经公开披露过。</p>
+    <div class="story-meta"><span class="story-byline">36氪 · 12-25 10:42</span><a class="read-more" href="https://36kr.com/newsflashes/4127040045816324" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
   </article>
   <div class="news-grid">
     <article class="story">
       <h4 class="story-headline">大江东｜上海出租车新政：如何答好市民、司机的期待？</h4>
       <p class="story-summary">12月20日，新修订的《上海市出租汽车条例》正式施行。此次《条例》最大的变化，就是把巡游出租车与网约车放入同一部法规，合称“出租汽车”，纳入统一管理。</p>
-      <div class="story-meta"><span class="story-byline">澎湃新闻 · 11小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34780316" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 12小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34780316" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">A股三大指数集体低开，新股N羲禾涨超263%</h4>
-      <p class="story-summary">36氪获悉，A股三大指数集体低开，沪指低开0.16%，深成指低开0.29%，创业板指低开0.54%；新股N羲禾开盘涨超263%；教育、半导体、黄金板块跌幅居前，中公教育跌停，沐曦股份跌超2%，赤峰黄金跌超1%；稀土、油气、汽车零部件板块走强，广东鸿图涨停，中国稀土涨超3%，统一股份涨超1%。</p>
-      <div class="story-meta"><span class="story-byline">36氪 · 12-25 09:28</span><a class="read-more" href="https://36kr.com/newsflashes/4126967421459208" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">日本2027财年拟减少两年期国债发行规模，增加面向散户的发行额</h4>
+      <p class="story-summary">根据日本财务省制定的国债发行计划，日本拟在明年4月开始的下一财年减少两年期国债发行规模，并增加面向个人投资者的国债发行量，以及扩大贴现国库券发行规模。（新浪财经）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-25 10:34</span><a class="read-more" href="https://36kr.com/newsflashes/4127032321776390" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">研究生考试后窗口期举办招聘会，多所高校呼吁学生不要“一条路走到黑”</h4>
+      <p class="story-summary">2027年全国硕士研究生招生考试初试已落下帷幕，为抢抓考试结束后关键窗口期，多所高校举办研后专场招聘会。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 13小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34779579" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">迈时光电拟投超17亿元扩产旋光片，瞄准AI光互连</h4>
+      <p class="story-summary">近日，苏州迈时光电创业板IPO获受理，拟募集资金35.05亿元。其中，约17.16亿元计划用于AI超算中心磁光晶体智造园项目，重点扩大法拉第旋光片产能。据了解，迈时光电已具备磁光晶体材料制备及法拉第旋光片量产能力，并可将相关元件进一步应用于光隔离器、光环形器等产品。相较于仅采购外部核心材料进一步加工的生产方式，向上游延伸有助于提升供应自主性，也增强了器件设计与材料性能的协同优化。</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-25 10:30</span><a class="read-more" href="https://36kr.com/newsflashes/4125988518941187" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
       <h4 class="story-headline">一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级</h4>
       <p class="story-summary">“我的人生完全被改变了。”45岁的孙凤梅躺着接受采访。如果站着，有时她会感觉呼吸困难：“就像嗓子被人掐住，心脏被勒住、喘不上气，紧接着头也疼。”</p>
-      <div class="story-meta"><span class="story-byline">澎湃新闻 · 13小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34778310" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 14小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34778310" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">央行12月25日公开市场开展180亿元隔夜逆回购操作</h4>
-      <p class="story-summary">36氪获悉，央行12月25日公开市场开展180亿元隔夜逆回购操作，操作利率1.25%。</p>
-      <div class="story-meta"><span class="story-byline">36氪 · 12-25 09:25</span><a class="read-more" href="https://36kr.com/newsflashes/4126964179557122" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">全日空将从2028年起为波音787机队配备星链，提供免费机上高速Wi-Fi</h4>
+      <p class="story-summary">12月25日，全日空（ANA）宣布，将从2028年起逐步为旗下执行国际和日本国内航线的波音787机队配备SpaceX旗下卫星互联网服务星链（Starlink），涵盖787-8、787-9和787-10机型。届时，所有舱位乘客均可免费使用机上Wi-Fi，实现视频流媒体播放、在线游戏、社交媒体实时发布及商务办公等功能。（界面）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-25 10:21</span><a class="read-more" href="https://36kr.com/newsflashes/4127019352758789" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架</h4>
-      <p class="story-summary">据《环球时报》报道，12月24日，孟加拉国三军公共关系局（ISPR）宣布，孟加拉国当天上午举行仪式，签署从中国采购歼-10CE多用途战机的协议。</p>
-      <div class="story-meta"><span class="story-byline">澎湃新闻 · 16小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34777651" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">中央纪委国家监委公开通报六起违反中央八项规定精神典型问题</h4>
+      <p class="story-summary">元旦、春节将至，落实中央八项规定精神必须“咬定青山不放松”，寸步不让、一抓到底。日前，中央纪委国家监委对6起违反中央八项规定精神典型问题进行公开通报。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 17小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34777987" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">12月25日人民币对美元中间价调升36个基点</h4>
-      <p class="story-summary">36氪获悉，12月25日，人民币对美元中间价调升36个基点，报6.7004，上一交易日中间价6.7040。</p>
-      <div class="story-meta"><span class="story-byline">36氪 · 12-25 09:20</span><a class="read-more" href="https://36kr.com/newsflashes/4126959345441289" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声</h4>
+      <p class="story-summary">高盛给2027年的关键词是“拿出业绩”。他认为AI“卖铲子”那一段已经收尾，接下来要看应用。当前半导体板块远期市盈率看似便宜，但自由现金流严重失血，超大规模企业的巨额资本支出与2028年芯片营收高增长预期出现数据矛盾。市场资金已率先向网络安全等应用端转移，而英伟达被列入“需要证明自己”的落后名单。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 09:21</span><a class="read-more" href="https://wallstreetcn.com/articles/3788872" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
     <article class="story">
-      <h4 class="story-headline">山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产</h4>
-      <p class="story-summary">12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。</p>
-      <div class="story-meta"><span class="story-byline">澎湃新闻 · 1天前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34774249" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
-      <h4 class="story-headline">产能利用率飙至97%！AI订单挤爆先进制程，传台积电2027年涨价5%–10%</h4>
-      <p class="story-summary">据DigiTimes报道，台积电先进制程产能利用率飙至97%，凭借2nm、3nm技术垄断地位掌握空前定价权，计划2027年全面提价5%-10%。AI芯片需求狂潮推动订单爆满，高性能计算超额订单将面临更高溢价，终端AI硬件价格或随之上涨。</p>
-      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-25 08:50</span><a class="read-more" href="https://wallstreetcn.com/articles/3788871" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-    </article>
-    <article class="story">
-      <h4 class="story-headline">元旦假期长三角铁路预计发送旅客超1650万人次</h4>
-      <p class="story-summary">记者12月24日从中国铁路上海局集团有限公司（以下简称上铁集团）获悉，长三角铁路2027年元旦假期运输期限自2026年12月31日起至2027年1月4日止，共计5天。这期间长三角铁路预计发送旅客超1650万人次，日均发送旅客超330万人次；元旦当天，旅客发送量有望达385万人次，为此次假期运输最高峰日。（央视新闻）</p>
-      <div class="story-meta"><span class="story-byline">36氪 · 12-25 09:19</span><a class="read-more" href="https://36kr.com/newsflashes/4126959130974720" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+      <h4 class="story-headline">软银暂停SB Energy上市计划，5000亿美元美国数据中心项目融资面临考验</h4>
+      <p class="story-summary">据报道，软银集团已暂缓旗下数据中心开发商SB Energy的上市计划，可能影响其在美国俄亥俄州建设大型数据中心项目的融资进度。该项目总投资规模达5000亿美元，是美国总统特朗普推动人工智能基础设施建设计划的重要组成部分。SB Energy原计划通过上市融资数十亿美元，英伟达还承诺提供最高1050亿美元的信贷担保，但相关担保以SB Energy完成项目融资及基础设施建设为前提。（财联社）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-25 10:18</span><a class="read-more" href="https://36kr.com/newsflashes/4127016549604105" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
     </article>
   </div>
 </section>
 <section class="section almanac" id="almanac">
   <header class="section-head"><span class="folio">第 06 版 ·</span><h2 class="section-title">深圳气象与副刊</h2><span class="section-en">ALMANAC &amp; WEATHER</span></header>
   <div class="weather-grid">
-    <div class="weather-cell"><div class="weather-label">实时温度</div><div class="weather-value">15℃</div></div>
-    <div class="weather-cell"><div class="weather-label">今日天气</div><div class="weather-value">多云</div></div>
+    <div class="weather-cell"><div class="weather-label">实时温度</div><div class="weather-value">14℃</div></div>
+    <div class="weather-cell"><div class="weather-label">今日天气</div><div class="weather-value">阴</div></div>
     <div class="weather-cell"><div class="weather-label">气温范围</div><div class="weather-value">9℃ ~ 16℃</div></div>
     <div class="weather-cell"><div class="weather-label">相对湿度</div><div class="weather-value">83%</div></div>
-    <div class="weather-cell"><div class="weather-label">空气质量</div><div class="weather-value">23 优</div></div>
+    <div class="weather-cell"><div class="weather-label">空气质量</div><div class="weather-value">16 优</div></div>
     <div class="weather-cell"><div class="weather-label">紫外线指数</div><div class="weather-value">弱</div></div>
-    <div class="weather-cell"><div class="weather-label">风力风速</div><div class="weather-value">北风 4-5级</div></div>
+    <div class="weather-cell"><div class="weather-label">风力风速</div><div class="weather-value">北风 5-6级</div></div>
     <div class="weather-cell"><div class="weather-label">能见度</div><div class="weather-value">--</div></div>
     <div class="weather-cell"><div class="weather-label">降水量</div><div class="weather-value">0 毫米</div></div>
     <div class="weather-cell"><div class="weather-label">数据日期</div><div class="weather-value">2026-12-25</div></div>
@@ -903,8 +935,8 @@ button, select { font: inherit; color: inherit; }
       <p>📅 2026-12-25实时天气建议：</p>
       <p>👕 天气凉爽【实时温度10~20℃】：建议穿着长袖衬衫+薄外套，体感舒适。</p>
       <p>🟢 空气质量优：适合户外活动，可开窗通风。</p>
-      <p>⛅ 多云天气：体感舒适，适合出行。</p>
-      <p>🍃 风力适中【北风4级】：体感舒适，适合户外活动。</p>
+      <p>☁️ 天气阴沉：温度略低，建议携带薄外套。</p>
+      <p>🍃 风力适中【北风5级】：体感舒适，适合户外活动。</p>
       <p>🌅 日出时间：07:00</p>
       <p>🌙 日落时间：17:46</p>
       <p>⚠️ 【天气预警提醒】</p>
@@ -942,13 +974,13 @@ button, select { font: inherit; color: inherit; }
   <div class="quote-box">
     <div class="quote-orn" aria-hidden="true">❦</div>
     <h3 class="quote-title">每日一言</h3>
-    <p class="quote-text">“平静通常不会召之即来。有时，我们需要终生修行才能得到它。”</p>
+    <p class="quote-text">““好梦坏梦？” “坏梦。” “梦都是反的。” “要是好梦呢？” “好梦成真。””</p>
   </div>
 </section>
 </main>
 <footer class="colophon">
   <div><strong>数据来源：</strong>公开新闻源（国际 · 科技 · 财经 · 深度要闻）、六十秒读懂世界（开源项目 vikiboss/60s）、全网热榜、城市气象与预警、上海黄金交易所 Au99.99、国际现货黄金 XAU、比特币 BTC、美元兑人民币汇率及 AI 研判。</div>
-  <div><strong>出版时间：</strong>2026年12月25日 09:45:49 · 第 1 期 · 深圳 · 共 39 篇精选</div>
+  <div><strong>出版时间：</strong>2026年12月25日 10:42:47 · 第 1 期 · 深圳 · 共 39 篇精选</div>
   <div>本刊由 DailyReportPush 自动编排 · 内容仅供参考，不构成任何投资或决策建议。</div>
 </footer>
 </div>
