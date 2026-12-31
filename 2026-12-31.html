@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="md" data-date="2026-12-31">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="深圳每日新闻 · 2026-12-31 · 第 7 期">
+<title>《每日新闻》第 7 期 · 深圳</title>
+<style>
+:root, html[data-theme="paper"] {
+  --paper-bg: #F2ECE1;
+  --sheet: #FBF8F1;
+  --ink: #1A1714;
+  --body-ink: #2B2621;
+  --muted: #62584D;
+  --rule: #D5CCB8;
+  --rule-strong: #1A1714;
+  --crimson: #A62622;
+  --gold: #9A6B16;
+  --navy: #1E4368;
+  --alarm-bg: #F8EAE2;
+  --wash: #F4EEE3;
+  --verdict-bg: #F6F0E4;
+  --hot-bg: #F5EFE3;
+  --hl-key-bg: rgba(217, 165, 32, 0.22);
+  --hl-key-line: rgba(180, 126, 18, 0.48);
+  --hl-alert-bg: rgba(166, 38, 34, 0.13);
+  --hl-pos-bg: rgba(21, 115, 71, 0.12);
+  --hl-pos-ink: #146C43;
+  --hl-pick-bg: rgba(217, 165, 32, 0.065);
+  --shadow: rgba(40, 30, 15, 0.10);
+  --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "FangSong", "SimSun", Georgia, serif;
+  --body: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --num: "DIN Alternate", "Bahnschrift", "SF Pro Display", "Inter", "Segoe UI Variable", "Segoe UI", "Roboto", "Helvetica Neue", "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+}
+html[data-theme="night"] {
+  --paper-bg: #12100D;
+  --sheet: #1C1915;
+  --ink: #ECE4D4;
+  --body-ink: #DDD5C6;
+  --muted: #A79D8B;
+  --rule: #3A342B;
+  --rule-strong: #D9D0BC;
+  --crimson: #E0705F;
+  --gold: #D8AD62;
+  --navy: #94B9DE;
+  --alarm-bg: #2C1B18;
+  --wash: #23201B;
+  --verdict-bg: #25211A;
+  --hot-bg: #211D18;
+  --hl-key-bg: rgba(216, 173, 98, 0.24);
+  --hl-key-line: rgba(216, 173, 98, 0.55);
+  --hl-alert-bg: rgba(224, 112, 95, 0.20);
+  --hl-pos-bg: rgba(74, 194, 134, 0.18);
+  --hl-pos-ink: #63D297;
+  --hl-pick-bg: rgba(216, 173, 98, 0.08);
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  --fs: 17px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+  -webkit-text-size-adjust: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+html[data-font="sm"] { --fs: 15px; }
+html[data-font="md"] { --fs: 17px; }
+html[data-font="lg"] { --fs: 19.5px; }
+
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  color: var(--ink);
+  background-color: var(--paper-bg);
+  background-image: var(--grain);
+  font-family: var(--sans);
+  font-size: var(--fs);
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: inherit; }
+button, select { font: inherit; color: inherit; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ===== 顶部吸顶导航 ===== */
+.navbar {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--sheet);
+  background-image: var(--grain);
+  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 2px 12px var(--shadow);
+  font-family: var(--sans);
+}
+.nav-inner {
+  max-width: 1180px; margin: 0 auto; padding: 8px 20px;
+  display: flex; align-items: center; gap: 14px; flex-wrap: nowrap;
+}
+.nav-brand {
+  flex: none; text-decoration: none;
+  font-family: var(--serif); font-weight: 900; font-size: 16px; letter-spacing: .12em;
+  color: var(--crimson); white-space: nowrap;
+}
+.nav-links {
+  flex: 1 1 auto; min-width: 0;
+  display: flex; align-items: center; gap: 8px;
+  white-space: nowrap; overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: none; -ms-overflow-style: none;
+  font-size: 12.5px; letter-spacing: .06em;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  flex: none; text-decoration: none; color: var(--muted); padding: 3px 1px;
+  border-bottom: 2px solid transparent;
+}
+.nav-links a:hover, .nav-links a:focus-visible { color: var(--crimson); border-bottom-color: var(--crimson); outline: none; }
+.nav-dot { flex: none; color: var(--rule); }
+.nav-controls { flex: none; display: flex; align-items: center; gap: 6px; }
+.archive-wrap { display: inline-flex; }
+#archiveSelect {
+  max-width: 158px; height: 28px; padding: 0 6px;
+  background: var(--sheet); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 2px;
+  font-family: var(--num); font-size: 11.5px; letter-spacing: .02em; cursor: pointer;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+#archiveSelect:disabled { opacity: .55; cursor: default; }
+.nav-btn, .font-btn {
+  height: 28px; padding: 0 9px; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 2px;
+  font-size: 11.5px; letter-spacing: .04em; white-space: nowrap;
+}
+.nav-btn:hover, .font-btn:hover { border-color: var(--rule-strong); }
+.nav-btn[aria-pressed="true"], .font-btn.is-active {
+  background: var(--ink); color: var(--sheet); border-color: var(--ink);
+}
+.font-group { display: inline-flex; }
+.font-group .font-btn { border-radius: 0; margin-left: -1px; }
+.font-group .font-btn:first-child { border-radius: 2px 0 0 2px; margin-left: 0; }
+.font-group .font-btn:last-child { border-radius: 0 2px 2px 0; }
+
+/* ===== 报纸版面 ===== */
+.sheet {
+  max-width: 1180px;
+  margin: 26px auto 40px;
+  padding: 34px 46px 28px;
+  background-color: var(--sheet);
+  background-image: var(--grain);
+  border: 1px solid var(--rule);
+  box-shadow: 0 1px 0 var(--rule), 0 22px 60px var(--shadow);
+  overflow-wrap: break-word; word-break: break-word;
+}
+
+/* ===== 报头 ===== */
+.masthead {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px;
+  padding: 4px 0 16px;
+}
+.ear { min-width: 0; }
+.ear-right { text-align: right; }
+.ear-label {
+  font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--crimson);
+  margin-bottom: 6px;
+}
+.ear-weather { display: flex; align-items: baseline; gap: 10px; }
+.ear-temp {
+  font-family: var(--num); font-weight: 700; font-size: calc(var(--fs) * 2.35);
+  line-height: 1; letter-spacing: -.02em; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ear-temp-unit {
+  font-size: 0.52em; font-weight: 600; margin-left: 2px; color: var(--muted); vertical-align: 0.36em;
+}
+.ear-desc {
+  font-family: var(--num); font-size: 13px; line-height: 1.55; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ear-meta {
+  font-family: var(--num); font-size: 12px; color: var(--muted); margin-top: 6px; letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.alarm-badge {
+  display: inline-block; margin-left: 6px; padding: 0 7px;
+  border: 1px solid var(--crimson); color: var(--crimson);
+  font-size: 11px; font-weight: 700; line-height: 1.6; letter-spacing: .04em; white-space: nowrap;
+}
+.ear-quote { font-family: var(--serif); font-size: 15.5px; line-height: 1.65; color: var(--ink); }
+.ear-by { font-size: 12px; color: var(--muted); margin-top: 4px; letter-spacing: .04em; }
+.ear-center { text-align: center; }
+.masthead-top { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.masthead-name {
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 4.05);
+  line-height: 1.02; letter-spacing: .16em; color: var(--ink); white-space: nowrap;
+  text-indent: .16em;
+}
+.stamp {
+  display: inline-block; flex: none; transform: rotate(-5deg);
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.02);
+  line-height: 1.15; color: var(--crimson);
+  border: 2px solid var(--crimson); padding: 4px 6px; letter-spacing: .1em;
+  box-shadow: inset 0 0 0 1px var(--sheet), inset 0 0 0 2px var(--crimson);
+  background: var(--sheet);
+}
+.masthead-sub {
+  margin-top: 10px; font-family: var(--sans); font-size: 10.5px; font-weight: 600;
+  letter-spacing: .34em; text-transform: uppercase; color: var(--muted);
+}
+
+/* ===== 出版日期栏：粗上细下的双线 ===== */
+.dateline-rule { height: 0; border-top: 4px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
+.dateline {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px;
+  padding: 8px 0 9px; border-bottom: 1px solid var(--rule-strong);
+  font-family: var(--num); font-size: 12px; letter-spacing: .04em; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.dateline > span:nth-child(2) { text-align: center; color: var(--ink); font-weight: 600; }
+.dateline > span:last-child { text-align: right; color: var(--crimson); font-weight: 700; }
+
+/* ===== 行情跑马灯 ===== */
+.ticker {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 14px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong);
+}
+.ticker-cell {
+  min-width: 0; padding: 11px 16px 12px; border-right: 1px solid var(--rule-strong);
+  background: var(--wash);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 -1px 0 rgba(0, 0, 0, .04);
+}
+.ticker-cell:last-child { border-right: none; }
+.ticker-label {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 700;
+  letter-spacing: .18em; color: var(--muted); text-transform: uppercase;
+}
+.ticker-value {
+  display: flex; align-items: baseline; flex-wrap: nowrap;
+  font-family: var(--num); font-weight: 700; font-size: calc(var(--fs) * 1.62);
+  line-height: 1.25; letter-spacing: -.015em; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ticker-value.gold { color: var(--gold); }
+.ticker-value.navy { color: var(--navy); }
+.num-sym { font-size: 0.68em; font-weight: 600; margin-right: 2px; opacity: 0.85; }
+.num-int { font-weight: 700; }
+.num-dec { font-size: 0.78em; font-weight: 600; opacity: 0.86; }
+.ticker-unit {
+  font-family: var(--sans); font-size: 11px; font-weight: 500; color: var(--muted);
+  margin-left: 5px; letter-spacing: .02em; white-space: nowrap;
+}
+.ticker-sub {
+  margin-top: 2px; font-family: var(--num); font-size: 10.5px; line-height: 1.45; color: var(--muted);
+  white-space: normal; word-break: break-word;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* ===== 气象号外 ===== */
+.alarm {
+  display: flex; align-items: flex-start; gap: 16px;
+  margin-top: 18px; padding: 12px 18px;
+  border: 1px solid var(--crimson); background: var(--alarm-bg);
+}
+.alarm-tag {
+  flex: none; padding: 4px 10px; background: var(--crimson); color: #FFF9F0;
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.02); letter-spacing: .16em;
+}
+.alarm-body { flex: 1 1 auto; min-width: 0; font-size: 13px; line-height: 1.7; }
+.alarm-item + .alarm-item { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--crimson); }
+.alarm-item strong { font-family: var(--serif); color: var(--crimson); font-size: 1.08em; letter-spacing: .04em; }
+.alarm-region { color: var(--ink); font-weight: 600; }
+.alarm-time { color: var(--muted); font-size: 12px; }
+.alarm-item p { margin: 3px 0 0; color: var(--ink); }
+
+/* ===== AI 总编导读与语义高亮 ===== */
+.editor-note {
+  display: flex; align-items: baseline; gap: 14px;
+  margin-top: 22px; padding: 13px 18px;
+  background: var(--hl-pick-bg);
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  border-left: 4px solid var(--gold);
+  font-family: var(--body); font-size: calc(var(--fs) * 0.96); line-height: 1.75; color: var(--body-ink);
+}
+.en-tag {
+  flex: none; padding: 2px 9px; background: var(--gold); color: #FFFDF8;
+  font-family: var(--body); font-size: 11px; font-weight: 700; letter-spacing: .1em;
+  border-radius: 2px; white-space: nowrap;
+}
+.en-text { flex: 1 1 auto; min-width: 0; font-weight: 500; letter-spacing: .015em; }
+mark.hl-key {
+  background: linear-gradient(transparent 54%, var(--hl-key-bg) 54%);
+  color: var(--ink); font-weight: 600; padding: 0 2px; border-radius: 2px;
+}
+mark.hl-alert {
+  background: var(--hl-alert-bg); color: var(--crimson);
+  font-weight: 700; padding: 0 4px; border-radius: 2px;
+}
+.stance-pill {
+  display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 2px;
+  font-family: var(--body); font-size: 12px; font-weight: 700; letter-spacing: .06em;
+  vertical-align: 1px;
+}
+.stance-caution { background: var(--hl-alert-bg); color: var(--crimson); border: 1px solid var(--crimson); }
+.stance-positive { background: var(--hl-pos-bg); color: var(--hl-pos-ink); border: 1px solid var(--hl-pos-ink); }
+.stance-neutral { background: var(--hl-key-bg); color: var(--gold); border: 1px solid var(--gold); }
+
+.pick-row { margin-bottom: 8px; }
+.pick-badge {
+  display: inline-block; padding: 1px 8px; border-radius: 2px;
+  font-family: var(--body); font-size: 11px; font-weight: 700; letter-spacing: .1em;
+  color: #FFFDF8; background: var(--crimson);
+}
+.pick-badge.tone-alert { background: var(--crimson); }
+.pick-badge.tone-positive { background: var(--hl-pos-ink); }
+.pick-badge.tone-gold { background: var(--gold); }
+.pick-badge.tone-focus { background: var(--navy); }
+.pick-note {
+  margin: 0 0 12px; padding: 6px 12px;
+  font-family: var(--body); font-size: calc(var(--fs) * 0.86); line-height: 1.65;
+  color: var(--body-ink); background: var(--wash); border-left: 3px solid var(--navy);
+}
+.pick-note.tone-alert { border-left-color: var(--crimson); background: var(--hl-alert-bg); }
+.pick-note.tone-positive { border-left-color: var(--hl-pos-ink); background: var(--hl-pos-bg); }
+.pick-note.tone-gold { border-left-color: var(--gold); background: var(--hl-pick-bg); }
+.pick-note strong {
+  color: var(--ink); font-weight: 700; margin-right: 8px; letter-spacing: .04em;
+}
+.lead.is-picked {
+  padding: 18px 22px 18px; background: var(--hl-pick-bg);
+  border-left: 4px solid var(--navy); border-bottom: 1px solid var(--rule);
+}
+.lead.is-picked.tone-alert { border-left-color: var(--crimson); }
+.lead.is-picked.tone-positive { border-left-color: var(--hl-pos-ink); }
+.lead.is-picked.tone-gold { border-left-color: var(--gold); }
+.story.is-picked { background: var(--hl-pick-bg); }
+.brief-item.is-key {
+  background: var(--hl-pick-bg); margin: 0 -8px; padding: 10px 8px; border-radius: 2px;
+}
+.brief-badge {
+  display: inline-block; margin-right: 6px; padding: 0 5px;
+  background: var(--crimson); color: #FFFDF8; border-radius: 2px;
+  font-family: var(--body); font-size: 10.5px; font-weight: 700; letter-spacing: .06em;
+  vertical-align: 1px;
+}
+
+/* ===== 头版：非对称双栏 ===== */
+.hero { display: grid; grid-template-columns: minmax(0, 68fr) minmax(0, 32fr); margin-top: 28px; }
+.editorial { min-width: 0; padding-right: 36px; }
+.hero-right { min-width: 0; padding-left: 34px; border-left: 1px solid var(--rule-strong); }
+.editorial-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap;
+  border-bottom: 3px solid var(--rule-strong); padding-bottom: 12px; margin-bottom: 20px;
+}
+.editorial-title {
+  margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.62);
+  line-height: 1.32; letter-spacing: .015em; color: var(--ink);
+}
+.kicker-en {
+  font-family: var(--sans); font-size: 10px; font-weight: 700; letter-spacing: .2em;
+  color: var(--crimson); white-space: nowrap;
+}
+.points { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 22px; }
+.point { min-width: 0; }
+.point-head { margin-bottom: 7px; }
+.point-label {
+  display: inline-block; padding: 2px 9px;
+  background: var(--hl-alert-bg); color: var(--crimson);
+  border-left: 3px solid var(--crimson);
+  font-family: var(--body); font-size: 12px; font-weight: 700; letter-spacing: .06em;
+}
+.point-body {
+  font-family: var(--body); font-size: calc(var(--fs) * 0.96); line-height: 1.88;
+  color: var(--body-ink); letter-spacing: .02em; text-align: left;
+}
+.editorial-empty {
+  margin: 0; padding: 18px 0; font-family: var(--body); font-size: calc(var(--fs) * 0.98); color: var(--muted);
+}
+
+/* 研判框：双线边框 */
+.verdict {
+  margin-top: 28px; padding: 22px 26px 18px;
+  border: 4px double var(--rule-strong); background: var(--verdict-bg);
+  position: relative;
+}
+.verdict-title {
+  margin: 0 0 14px; padding-bottom: 10px; text-align: center;
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.3);
+  letter-spacing: .16em; color: var(--ink); border-bottom: 1px solid var(--rule);
+}
+.verdict p {
+  margin: 0 0 14px; font-family: var(--body); font-size: calc(var(--fs) * 0.96); line-height: 1.92;
+  color: var(--body-ink); letter-spacing: .02em; text-align: left;
+}
+.verdict strong { color: var(--crimson); font-weight: 700; }
+.verdict .verdict-empty { color: var(--muted); }
+.verdict .verdict-disclaimer {
+  margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--rule);
+  font-family: var(--body); font-size: 12px; line-height: 1.68; color: var(--muted); text-align: left;
+}
+
+/* ===== 右侧栏 ===== */
+.rail-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 8px;
+  margin-bottom: 12px; padding: 8px 0;
+  border-top: 3px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong);
+}
+.rail-title {
+  margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.24);
+  line-height: 1.3; letter-spacing: .04em; color: var(--ink); white-space: nowrap;
+}
+.rail-en {
+  font-family: var(--sans); font-size: 9.5px; font-weight: 700; letter-spacing: .16em;
+  color: var(--gold); white-space: nowrap;
+}
+.hot { margin-top: 30px; }
+.brief-list, .hot-list { list-style: none; margin: 0; padding: 0; }
+.brief-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px 0; border-bottom: 1px dotted var(--rule);
+  font-family: var(--body); font-size: calc(var(--fs) * 0.9); line-height: 1.78; color: var(--body-ink);
+}
+.brief-no {
+  flex: none; min-width: 1.75em; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 0.96); line-height: 1.65; color: var(--crimson); letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.brief-text { flex: 1 1 auto; min-width: 0; text-align: left; letter-spacing: .015em; }
+.brief-tip {
+  margin-top: 14px; padding: 6px 0 6px 12px; border-left: 3px solid var(--gold);
+  font-family: var(--body); font-size: 13px; line-height: 1.75; color: var(--muted);
+}
+.brief-tip strong { color: var(--gold); margin-right: 4px; letter-spacing: .04em; }
+.hot-item {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 10px 0; border-bottom: 1px dotted var(--rule);
+}
+.hot-rank {
+  flex: none; min-width: 1.9em; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 0.92); color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.hot-item:nth-child(-n+3) .hot-rank { color: var(--crimson); }
+.hot-word {
+  flex: 1 1 auto; min-width: 0; font-family: var(--body); font-weight: 500;
+  font-size: calc(var(--fs) * 0.9); line-height: 1.62; color: var(--ink);
+}
+.hot-heat {
+  flex: none; font-family: var(--num); font-size: 10.5px; font-weight: 600; color: var(--gold);
+  white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* ===== 四个新闻版面 ===== */
+.section { margin-top: 44px; }
+.section-head {
+  display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+  padding: 10px 0; margin-bottom: 22px;
+  border-top: 3px solid var(--rule-strong); border-bottom: 1px solid var(--rule);
+}
+.folio {
+  font-family: var(--num); font-size: 11.5px; font-weight: 700; letter-spacing: .12em;
+  color: var(--crimson); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.section-title {
+  margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.74);
+  line-height: 1.25; letter-spacing: .04em; color: var(--ink);
+}
+.section-en {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 700; letter-spacing: .22em;
+  color: var(--gold); white-space: nowrap;
+}
+.section-tech .section-en { color: var(--navy); }
+.section-caijing .section-en { color: var(--crimson); }
+.section-indepth .section-en { color: var(--ink); }
+.section-indepth .section-head { border-top: 4px double var(--rule-strong); }
+
+.lead { padding-bottom: 22px; margin-bottom: 20px; border-bottom: 1px solid var(--rule); }
+.lead-headline {
+  margin: 0 0 14px; font-family: var(--serif); font-weight: 900;
+  font-size: calc(var(--fs) * 1.96); line-height: 1.38; letter-spacing: .005em; color: var(--ink);
+}
+.lead-summary {
+  margin: 0 0 14px; padding: 2px 0 2px 16px; border-left: 3px solid var(--rule-strong);
+  font-family: var(--body); font-size: calc(var(--fs) * 1.02);
+  line-height: 1.88; color: var(--body-ink); letter-spacing: .02em; text-align: left;
+}
+.story-meta {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap;
+  font-family: var(--num); font-size: 12px; line-height: 1.6; color: var(--muted); letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.read-more { color: var(--crimson); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.read-more:hover, .read-more:focus-visible { text-decoration: underline; }
+
+.news-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.story { min-width: 0; padding: 20px 28px 22px 0; border-top: 1px solid var(--rule); }
+.story:nth-child(even) { border-left: 1px solid var(--rule); padding-left: 28px; padding-right: 0; }
+.story:nth-child(odd) { padding-right: 28px; }
+.story-headline {
+  margin: 0 0 10px; font-family: var(--serif); font-weight: 700;
+  font-size: calc(var(--fs) * 1.18); line-height: 1.48; color: var(--ink);
+}
+.story-summary {
+  margin: 0 0 12px; font-family: var(--body); font-size: calc(var(--fs) * 0.94);
+  line-height: 1.85; color: var(--body-ink); letter-spacing: .015em; text-align: left;
+}
+.empty {
+  margin: 0; padding: 16px 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 14px; color: var(--muted);
+}
+
+/* ===== 封底：气象与副刊 ===== */
+.weather-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px; background: var(--rule); border: 1px solid var(--rule);
+}
+.weather-cell { min-width: 0; padding: 10px 14px 11px; background: var(--sheet); }
+.weather-label {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 700; letter-spacing: .16em; color: var(--muted);
+}
+.weather-value {
+  margin-top: 2px; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 1.12); line-height: 1.45; color: var(--ink);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.weather-cell.sun .weather-value { color: var(--gold); }
+
+.advice-block { margin-top: 18px; padding: 4px 0 4px 16px; border-left: 3px solid var(--crimson); }
+.advice-block.advice-week { border-left-color: var(--navy); }
+.advice-title {
+  margin: 0 0 6px; font-family: var(--serif); font-weight: 900;
+  font-size: calc(var(--fs) * 1.08); letter-spacing: .04em; color: var(--ink);
+}
+.advice-en {
+  margin-left: 10px; font-family: var(--sans); font-size: 9.5px; font-weight: 700;
+  letter-spacing: .18em; color: var(--muted); vertical-align: middle;
+}
+.advice-body { font-family: var(--body); font-size: calc(var(--fs) * 0.92); line-height: 1.88; color: var(--body-ink); }
+.advice-body p { margin: 0 0 3px; }
+
+.forecast-strip {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin-top: 18px;
+}
+.forecast-day { min-width: 0; padding: 10px 4px 11px; text-align: center; background: var(--sheet); font-family: var(--sans); }
+.fc-week { font-size: 11px; font-weight: 700; color: var(--crimson); letter-spacing: .06em; }
+.fc-date {
+  font-family: var(--num); font-size: 10.5px; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.fc-weather { margin: 4px 0 2px; font-family: var(--serif); font-weight: 700; font-size: calc(var(--fs) * 0.98); color: var(--ink); }
+.fc-temp {
+  font-family: var(--num); font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+.quote-box {
+  max-width: 760px; margin: 30px auto 4px; padding: 20px 24px; text-align: center;
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+}
+.quote-orn { font-family: var(--serif); font-size: 19px; line-height: 1; color: var(--gold); margin-bottom: 8px; }
+.quote-title {
+  margin: 0 0 10px; text-indent: .34em; font-family: var(--serif); font-weight: 900;
+  font-size: calc(var(--fs) * 1.12); letter-spacing: .34em; color: var(--crimson);
+}
+.quote-text {
+  margin: 0 0 8px; font-family: var(--serif); font-style: normal;
+  font-size: calc(var(--fs) * 1.4); line-height: 1.72; color: var(--ink);
+}
+.quote-by { font-family: var(--sans); font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+
+/* ===== 版权栏 ===== */
+.colophon {
+  margin-top: 34px; padding: 14px 0 6px;
+  border-top: 4px double var(--rule-strong); border-bottom: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 11px; line-height: 1.85; color: var(--muted); text-align: center;
+}
+.colophon strong { color: var(--ink); }
+.colophon > div + div { margin-top: 2px; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 980px) {
+  .sheet { margin: 16px auto 26px; padding: 26px 26px 22px; }
+  .hero { grid-template-columns: 1fr; }
+  .editorial { padding-right: 0; padding-bottom: 22px; border-bottom: 3px double var(--rule-strong); }
+  .hero-right { padding-left: 0; padding-top: 22px; border-left: none; }
+  .masthead-name { font-size: calc(var(--fs) * 3.4); }
+}
+
+@media (max-width: 768px) {
+  html { scroll-padding-top: 100px; }
+  body { font-size: max(16px, var(--fs)); overflow-x: hidden; }
+  .sheet {
+    width: 100%; max-width: 100%; margin: 0; padding: 20px 18px 22px;
+    border-left: none; border-right: none;
+  }
+  .nav-inner { padding: 7px 12px; flex-wrap: wrap; gap: 6px 10px; }
+  .nav-brand { display: none; }
+  .nav-links { order: 1; flex: 1 1 100%; width: 100%; font-size: 12px; padding-bottom: 1px; }
+  .nav-controls { order: 2; flex: 1 1 100%; width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
+  #archiveSelect { max-width: 150px; flex: 1 1 120px; }
+  .masthead { grid-template-columns: 1fr; gap: 14px; text-align: center; padding-bottom: 12px; }
+  .ear, .ear-right { text-align: center; }
+  .ear-weather { justify-content: center; }
+  .ear-left, .ear-right { padding: 10px 0; border-top: 1px solid var(--rule); }
+  .ear-right { border-bottom: 1px solid var(--rule); }
+  .masthead-name { font-size: calc(var(--fs) * 2.45); letter-spacing: .1em; text-indent: .1em; }
+  .stamp { font-size: calc(var(--fs) * 0.86); padding: 3px 5px; }
+  .masthead-sub { letter-spacing: .17em; font-size: 10px; }
+  .dateline { grid-template-columns: 1fr; gap: 2px; text-align: center; font-size: 12px; }
+  .dateline > span:nth-child(2), .dateline > span:last-child { text-align: center; }
+  .ticker { grid-template-columns: 1fr 1fr; }
+  .ticker-cell { padding: 10px 12px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .ticker-cell:nth-child(even) { border-right: none; }
+  .ticker-cell:nth-child(n+3) { border-bottom: none; }
+  .ticker-value { font-size: calc(var(--fs) * 1.25); white-space: normal; }
+  .ticker-sub { white-space: normal; }
+  .alarm { flex-direction: column; gap: 8px; padding: 12px 14px; }
+  .hero { margin-top: 20px; }
+  .editorial { padding-bottom: 20px; }
+  .editorial-title { font-size: calc(var(--fs) * 1.4); }
+  .editor-note { flex-direction: column; gap: 6px; padding: 12px 14px; font-size: calc(var(--fs) * 0.94); }
+  .points { grid-template-columns: 1fr; row-gap: 16px; }
+  .point { padding-bottom: 14px; border-bottom: 1px dotted var(--rule); }
+  .point:last-child { padding-bottom: 0; border-bottom: none; }
+  .point-body { font-size: calc(var(--fs) * 0.98); line-height: 1.86; }
+  .verdict { padding: 18px 16px 14px; }
+  .hero-right { padding-top: 20px; }
+  .section { margin-top: 34px; }
+  .section-head { gap: 4px 10px; margin-bottom: 18px; }
+  .section-title { font-size: calc(var(--fs) * 1.46); }
+  .lead-headline { font-size: calc(var(--fs) * 1.5); }
+  .lead-summary { font-size: calc(var(--fs) * 0.98); padding-left: 13px; }
+  .lead.is-picked { padding: 14px 14px; }
+  .news-grid { grid-template-columns: 1fr; }
+  .story, .story:nth-child(even), .story:nth-child(odd) {
+    padding: 18px 0; border-left: none; border-top: 1px solid var(--rule);
+  }
+  .story.is-picked { padding: 16px 12px; border-left: 3px solid var(--navy); }
+  .story.is-picked.tone-alert { border-left-color: var(--crimson); }
+  .story.is-picked.tone-positive { border-left-color: var(--hl-pos-ink); }
+  .story.is-picked.tone-gold { border-left-color: var(--gold); }
+  .story-headline { font-size: calc(var(--fs) * 1.14); }
+  .story-summary { font-size: calc(var(--fs) * 0.96); line-height: 1.84; }
+  .weather-grid { grid-template-columns: 1fr 1fr; }
+  .forecast-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .quote-box { padding: 16px 8px; }
+  .quote-text { font-size: calc(var(--fs) * 1.22); }
+  .colophon { font-size: 10.5px; }
+}
+
+@media (max-width: 380px) {
+  .forecast-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ticker-value { font-size: calc(var(--fs) * 1.14); }
+}
+
+/* ===== 打印 ===== */
+@media print {
+  html, html[data-theme="night"] {
+    --paper-bg: #FFFFFF; --sheet: #FFFFFF; --ink: #000000; --muted: #333333;
+    --rule: #BBBBBB; --rule-strong: #000000; --crimson: #A62622; --gold: #7A560F; --navy: #1E4368;
+    --alarm-bg: #FFFFFF; --wash: #FFFFFF; --verdict-bg: #FFFFFF; --hot-bg: #FFFFFF;
+  }
+  .navbar, .no-print { display: none !important; }
+  html, body { background: #FFFFFF !important; background-image: none !important; overflow: visible !important; }
+  body { font-size: 10.5pt; color: #000; }
+  .sheet { max-width: none; width: auto; margin: 0; padding: 0; border: none; box-shadow: none; background: #FFFFFF !important; }
+  .lead, .story, .verdict, .quote-box, .weather-grid, .ticker, .forecast-strip, .section-head { break-inside: avoid; page-break-inside: avoid; }
+  .hero { grid-template-columns: 68fr 32fr; }
+  a.read-more { color: #000 !important; text-decoration: none !important; }
+  .ticker-cell { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<nav class="navbar no-print" aria-label="版面导航">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#front" aria-label="每日新闻">每日新闻</a>
+    <div class="nav-links" role="navigation" aria-label="版面跳转">
+      <a href="#front">头版研判</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#brief">60秒简报</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#world">国际</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#tech">科技</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#caijing">财经</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#indepth">深度</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#almanac">气象行情</a>
+    </div>
+    <div class="nav-controls no-print">
+      <label class="archive-wrap"><span class="sr-only">往期回顾</span>
+        <select id="archiveSelect" aria-label="选择往期版面" disabled><option value="">往期回顾</option></select>
+      </label>
+      <button type="button" id="themeToggle" class="nav-btn" aria-label="切换纸面或夜间模式" aria-pressed="false">夜读</button>
+      <span class="font-group" role="group" aria-label="字号切换">
+        <button type="button" class="font-btn" data-font-set="sm" aria-pressed="false">小</button>
+        <button type="button" class="font-btn is-active" data-font-set="md" aria-pressed="true">中</button>
+        <button type="button" class="font-btn" data-font-set="lg" aria-pressed="false">大</button>
+      </span>
+    </div>
+  </div>
+</nav>
+<div class="sheet">
+<header class="masthead">
+  <div class="ear ear-left">
+    <div class="ear-label">今日天气 · 深圳</div>
+    <div class="ear-weather"><span class="ear-temp">19<span class="ear-temp-unit">℃</span></span><span class="ear-desc">阴<br>15℃ ~ 25℃</span></div>
+    <div class="ear-meta">AQI 41 · 优</div>
+  </div>
+  <div class="ear ear-center">
+    <div class="masthead-top"><span class="masthead-name">每 日 新 闻</span><span class="stamp" aria-label="早报">早报</span></div>
+    <div class="masthead-sub">THE DAILY CHRONICLE · 每日早报</div>
+  </div>
+  <div class="ear ear-right">
+    <div class="ear-label">每日一言</div>
+    <div class="ear-quote">“有缺点的家伙，相处起来才会比较轻松。”</div>
+  </div>
+</header>
+<div class="dateline-rule" aria-hidden="true"></div>
+<div class="dateline"><span>2026年12月31日 星期四 · 农历丙午年十一月廿三</span><span>深圳 · 每日 09:00 准时出刊</span><span>第 7 期 · 共 39 篇精选</span></div>
+<section class="ticker" aria-label="行情速览">
+  <div class="ticker-cell"><div class="ticker-label">国内金价</div><div class="ticker-value gold"><span class="num-sym">¥</span><span class="num-int">755</span><span class="num-dec">.06</span><span class="ticker-unit">元/克</span></div><div class="ticker-sub">Au99.99 · 上金所 · 2026-12-31 09:00:22</div></div>
+  <div class="ticker-cell"><div class="ticker-label">国际金价</div><div class="ticker-value gold"><span class="num-sym">$</span><span class="num-int">3,521</span><span class="num-dec">.62</span><span class="ticker-unit">/盎司</span></div><div class="ticker-sub">XAU · 2026-12-31 09:00:22</div></div>
+  <div class="ticker-cell"><div class="ticker-label">比特币</div><div class="ticker-value navy"><span class="num-sym">$</span><span class="num-int">50,999</span><span class="num-dec">.32</span><span class="ticker-unit">/枚</span></div><div class="ticker-sub">≈ ¥339,308.68 · 2026-12-31 08:59</div></div>
+  <div class="ticker-cell"><div class="ticker-label">美元兑人民币</div><div class="ticker-value navy"><span class="num-int">6</span><span class="num-dec">.6532</span><span class="ticker-unit">CNY</span></div><div class="ticker-sub">USD/CNY · 1 美元兑人民币</div></div>
+</section>
+<main id="main">
+<aside class="editor-note" aria-label="总编导读">
+  <span class="en-tag">AI 总编导读</span>
+  <span class="en-text">美联储纪要再放鹰、俄乌新年停火与金正恩对华表态构成今日国际主线；国内消费贷贴息延续、外卖补贴“十条”落地，政策红利与现实约束并存。</span>
+</aside>
+<section class="hero" id="front">
+  <div class="editorial" id="editorial">
+    <div class="editorial-head"><h2 class="editorial-title">头版社论 · 今日资讯 AI 深度研判</h2><span class="kicker-en">FRONT PAGE · EDITORIAL</span></div>
+    <div class="points">
+      <div class="point"><div class="point-head"><span class="point-label">热点焦点</span></div><div class="point-body">浙江一公司连续13年给员工春节放假36天，节后按时返岗奖5000元，带家人出游景区门票全报销。这家长假安排叠加现金奖励与出游报销，与当前“拼假”讨论形成共振，对本地用工吸引力和节后返岗率或形成正向带动，也为中小企业稳岗留人提供了可参考的样本。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">政策动向</span></div><div class="point-body">人社部明确2027年工资发放要求，发薪日遇节假日或休息日应提前在最近工作日支付。该条款直指欠薪与拖延发薪的灰色地带，覆盖全国各类用人单位，与个人消费贷贴息延至明年底、六大行落实分期贴息不额外收费形成组合，共同稳定居民当期现金流与消费预期。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">国际局势</span></div><div class="point-body">俄美商定明年1月在阿联酋阿布扎比举行新一轮乌克兰问题谈判，俄国防部同时宣布新年期间特别军事行动全线临时停火。谈判地点落定中东、停火窗口开启，叠加特朗普内阁级会议讨论是否重启对伊朗空袭，中东与东欧两条风险线同步收敛又同步悬置，<mark class="hl-key">油价与金价的避险溢价面临重新定价</mark>。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">科技动向</span></div><div class="point-body">阿里推出图像生成与编辑一体模型Qwen-Image-3.5，单次最多融合10张参考图，支持RGBA透明图像与数十种语言原生渲染，以1481分位居Arena单图编辑榜国产第一、全球第二。同日字节发布世界模型SeedWorld、蚂蚁开源全双工语音模型，<mark class="hl-key">国产多模态模型进入密集发布期</mark>，对内容生产与端侧应用落地节奏构成直接催化。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">财经市场</span></div><div class="point-body">31省A股市值年度盘点显示16个省份市值破万亿，北京以33.85万亿元稳居第一，上海以3.41万亿元排科创板榜首；12月30日沪指涨0.59%报3583.57点，沪深成交约1.25万亿元，红利资产逆势走强。美股全线下跌，道指跌0.98%、纳指跌0.83%，费城半导体指数跌1.49%，<mark class="hl-key">美联储纪要偏鹰与AI融资压力</mark>成为主要压制项。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">黄金汇率</span></div><div class="point-body">国内金饰零售价跌破每克1100元关口，一个月降近100元，上海黄金交易所Au99.99报755.06元/克，国际金价报3521.62美元/盎司；人民币汇率1美元兑6.6532元。金价回落叠加汇率稳定，<mark class="hl-key">婚庆与投资性购金的观望情绪上升</mark>，对金饰零售渠道的春节备货节奏形成一定压制。</div></div>
+      <div class="point"><div class="point-body">海外主线则集中在美国信用与安全两条线上，美联储纪要显示几乎所有官员认为仍需加息，10年期美债收益率收于5.07%，美债利息支出与41万亿美元债务构成长期约束；同时意大利四季度网络攻击达1422起、美国NSA点名P-256算法脆弱，安全叙事升温。</div></div>
+      <div class="point"><div class="point-body">几条资讯的关联在于，国内市场以确定性政策对冲海外不确定性，最关键的一条是美联储偏鹰纪要，它同时压制美股、抬升美债成本，并通过汇率与金价传导至国内资产定价。</div></div>
+      <div class="point"><div class="point-body">国内虽有红利资产与消费贷贴息支撑，但成交约1.25万亿元显示增量资金有限，热点快速轮动而缺乏持续性。接下来重点盯两个信号：一是明年1月阿布扎比谈判与俄乌临时停火能否延续，二是美联储纪要后市场对加息路径的定价是否进一步前移。</div></div>
+      <div class="point"><div class="point-body">主要风险在于AI融资与科技基础设施违约风险若扩散，将放大全球风险资产的调整幅度。</div></div>
+    </div>
+    <aside class="verdict" role="note" aria-label="局势研判">
+      <div class="verdict-title">局势研判 · AI 判断</div>
+      <p><strong>局势研判：</strong>当前整体走向呈现内稳外紧的分化格局，国内主线是稳就业、稳消费与稳预期，人社部发薪新规、消费贷贴息延续、六大行落细贴息、外卖补贴十条共同指向居民现金流与平台生态的再平衡。</p>
+      <p><strong>AI判断：</strong><span class="stance-pill stance-caution">偏谨慎</span><mark class="hl-alert">偏谨慎</mark>。政策面连续加码意味着国内风险偏好有底，但海外约束正在强化，美联储几乎所有官员预计继续加息、10年期美债收益率5.07%创四分之一个世纪以来年末最高收盘，叠加美股全线下跌与费城半导体指数跌1.49%，外部流动性对估值形成持续压制。</p>
+      <p class="verdict-disclaimer">免责声明：以上为 AI 基于当日公开资讯的推断与观点，仅供参考，不构成投资或决策建议，非既定事实。</p>
+    </aside>
+  </div>
+  <aside class="hero-right">
+    <section class="sixty" id="brief">
+      <div class="rail-head"><h3 class="rail-title">六十秒读懂世界</h3><span class="rail-en">SIXTY-SECOND BRIEFING</span></div>
+      <ol class="brief-list">
+        <li class="brief-item"><span class="brief-no">01</span><span class="brief-text">浙江一公司连续 13 年给员工春节放假 36 天，节后按时返岗奖 5000 元，带家人出游景区门票全报销</span></li>
+        <li class="brief-item"><span class="brief-no">02</span><span class="brief-text">山西多地烟花爆竹燃放管控再调整：从限放重回全域禁放</span></li>
+        <li class="brief-item"><span class="brief-no">03</span><span class="brief-text">人社部明确 2027 年工资发放要求：发薪日遇节假日或休息日，应提前在最近工作日支付</span></li>
+        <li class="brief-item is-key"><span class="brief-no">04</span><span class="brief-text"><span class="brief-badge">重点</span>外卖补贴 “十条” 落地：平台不得强制商家骑手承担补贴成本，补贴活动不得导致经营者以低于成本的价格销售商品等</span></li>
+        <li class="brief-item is-key"><span class="brief-no">05</span><span class="brief-text"><span class="brief-badge">重点</span>六大行明确个人消费贷财政贴息细则，信用卡分期贴息不额外收费</span></li>
+        <li class="brief-item"><span class="brief-no">06</span><span class="brief-text">卫健委：到 2030 年力争实现 65 至 74 岁老年人存留牙数达 24 颗及以上</span></li>
+        <li class="brief-item"><span class="brief-no">07</span><span class="brief-text">教师法修订草案：拟明确教师享有对学生进行表扬、批评以及教育惩戒的权利</span></li>
+        <li class="brief-item is-key"><span class="brief-no">08</span><span class="brief-text"><span class="brief-badge">重点</span>国内金饰零售价跌破每克 1100 元关口，一个月降近 100 元</span></li>
+        <li class="brief-item"><span class="brief-no">09</span><span class="brief-text">31 省 A 股市值年度盘点：16 个省份市值破万亿，北京以 33.85 万亿元稳居第一，上海以 3.41 万亿元排科创板榜首</span></li>
+        <li class="brief-item"><span class="brief-no">10</span><span class="brief-text">《2026 中国品牌人物 500 强》发布：刘强东、梁文锋、王传福、董明珠、曾毓群位列前五</span></li>
+        <li class="brief-item is-key"><span class="brief-no">11</span><span class="brief-text"><span class="brief-badge">重点</span>比亚迪、上汽等中国五家车企欧洲销量反超雷诺集团，前 11 月合计增长 106.9%，市场份额由去年 4.8% 升至 9.3%</span></li>
+        <li class="brief-item"><span class="brief-no">12</span><span class="brief-text">SpaceX 拟部署 605 颗卫星打造 “月链”：构建地月通信网络，覆盖月球表面</span></li>
+        <li class="brief-item"><span class="brief-no">13</span><span class="brief-text">美国今年麻疹确诊近万例，系 2025 年 4 倍多，泛美卫生组织撤除其消除认证</span></li>
+        <li class="brief-item"><span class="brief-no">14</span><span class="brief-text">多国提醒民众备现金，欧央行接报网络安全事件超 90 起，欧洲、加拿大等建议家中备少量现金应急</span></li>
+        <li class="brief-item"><span class="brief-no">15</span><span class="brief-text">俄美商定明年 1 月在阿联酋阿布扎比举行新一轮乌克兰问题谈判</span></li>
+      </ol>
+      <div class="brief-tip"><strong>今日小贴士</strong> 辞别旧岁所有浮沉，感恩一路坚持，愿来年乘风而上，万事胜意</div>
+    </section>
+    <section class="hot" id="hot">
+      <div class="rail-head"><h3 class="rail-title">全网热榜风向标</h3><span class="rail-en">TRENDING NOW</span></div>
+      <ol class="hot-list">
+        <li class="hot-item"><span class="hot-rank">01</span><span class="hot-word">曝美对古巴行动前索要核心资产遭拒</span><span class="hot-heat">热度 9,397,160</span></li>
+        <li class="hot-item"><span class="hot-rank">02</span><span class="hot-word">美股全线下跌</span><span class="hot-heat">热度 6,961,587</span></li>
+        <li class="hot-item"><span class="hot-rank">03</span><span class="hot-word">2026中国经济激活“大”的潜能</span><span class="hot-heat">热度 7,693,744</span></li>
+        <li class="hot-item"><span class="hot-rank">04</span><span class="hot-word">长鑫科技闯入“无人区”</span><span class="hot-heat">热度 6,299,105</span></li>
+        <li class="hot-item"><span class="hot-rank">05</span><span class="hot-word">金正恩：朝中关系发展目标“5个最”</span><span class="hot-heat">热度 5,699,666</span></li>
+        <li class="hot-item"><span class="hot-rank">06</span><span class="hot-word">邱淑贞现身刘德华演唱会</span><span class="hot-heat">热度 8,502,902</span></li>
+        <li class="hot-item"><span class="hot-rank">07</span><span class="hot-word">油车降几万就能让人弃电选油吗</span><span class="hot-heat">热度 5,157,271</span></li>
+        <li class="hot-item"><span class="hot-rank">08</span><span class="hot-word">2026年最后一天</span><span class="hot-heat">热度 4,666,491</span></li>
+        <li class="hot-item"><span class="hot-rank">09</span><span class="hot-word">中药材打膨大剂后药效明显缩水</span><span class="hot-heat">热度 4,222,416</span></li>
+        <li class="hot-item"><span class="hot-rank">10</span><span class="hot-word">31国发言仅一国完全支持美国</span><span class="hot-heat">热度 3,820,600</span></li>
+      </ol>
+    </section>
+  </aside>
+</section>
+<section class="section section-world" id="world">
+  <header class="section-head"><span class="folio">第 02 版 ·</span><h2 class="section-title">国际视界</h2><span class="section-en">WORLD</span></header>
+  <article class="lead is-picked tone-focus">
+    <div class="pick-row"><span class="pick-badge tone-focus">重磅</span></div>
+    <h3 class="lead-headline">金正恩发表施政演说：2027年要<mark class="hl-key">更加重视发展同中国的关系</mark></h3>
+    <p class="lead-summary">中新网12月31日电 据朝中社报道，当地时间29日，朝鲜劳动党总书记、国务委员长金正恩表示，2027年要<mark class="hl-key">更加重视发展同中国的关系</mark>，使之成为更加健康、不断发展的国家间关系。</p>
+    <div class="pick-note tone-focus"><strong>AI 划重点</strong>金正恩明确定调2027年对华方向，东北亚格局值得跟踪</div>
+    <div class="story-meta"><span class="story-byline">中新网 · 12-31 08:44</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2026/12-31/10757663.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">“数据灾备”崛起？网安公司Rubrik CEO：网安是一场无止境的饥饿游戏，所有人都会被攻击，重点是“多快恢复”</h4>
+      <p class="story-summary">网安公司Rubrik CEO Sinha发文称，AI攻击已快到无法全部拦截，传统边界防护与检测告警构成的中间层已经崩塌，重要的是数据备灾，即企业比拼的重点从“多快发现入侵”转向“多快恢复业务”。企业应在攻击前持续自测、被攻破后快速恢复，并把恢复时间列为CEO汇报指标。隔夜，Rubrik大涨超10%。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 08:36</span><a class="read-more" href="https://wallstreetcn.com/articles/3789276" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story is-picked tone-alert">
+      <div class="pick-row"><span class="pick-badge tone-alert">预警</span></div>
+      <h4 class="story-headline">美国NSA点名广泛使用的<mark class="hl-alert">P-256加密算法</mark>“太脆弱”，敦促公司尽快转向“后量子”加密</h4>
+      <p class="story-summary">AI正撬动互联网的“安全锁”！美国国安局点名广泛使用的P-256等算法易受AI辅助破译攻击，敦促尽快转向“后量子”加密，重点关注公用事业、电信等关键基础设施。目前谷歌和Mozilla已开始逐步弃用源自P-256的算法。</p>
+      <div class="pick-note tone-alert"><strong>AI 划重点</strong>NSA点名主流算法脆弱，关键基础设施面临密码迁移倒计时</div>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 08:34</span><a class="read-more" href="https://wallstreetcn.com/articles/3789273" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">俄国防部：新年期间特别军事行动全线临时停火</h4>
+      <p class="story-summary">中新网12月31日电 据塔斯社报道，当地时间12月31日，俄罗斯国防部通报说，自当天零时1分至2027年1月2日零时1分，俄军在特别军事行动的整条交火线上实施临时停火。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 12-31 08:25</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2026/12-31/10757654.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">外媒：特朗普召开内阁级会议 讨论是否重启对伊朗空袭</h4>
+      <p class="story-summary">中新网12月31日电 据美国阿克西奥斯新闻网站、《今日美国》等外媒援引美国官员报道，当地时间12月30日，美国总统特朗普将召开内阁级会议，讨论是否重启针对伊朗的大规模军事行动。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 12-31 08:24</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story is-picked tone-alert">
+      <div class="pick-row"><span class="pick-badge tone-alert">预警</span></div>
+      <h4 class="story-headline">美联储纪要再度鹰歌嘹亮：<mark class="hl-alert">几乎全体认为仍需加息</mark>，多数指出通胀回落停滞，两人曾考虑12月加息50基点</h4>
+      <p class="story-summary">美联储连续两次会议纪要透露，“几乎所有”与会者料未来进一步加息。本次纪要显示，“几乎所有”与会者认为，通胀风险处于较高水平、且偏上行，两名与会者警告，如果长期通胀预期开始上升，届时想在不付出巨大经济代价的情况下恢复物价稳定，可能已为时过晚。多数人认为能源价格继续推高通胀，多人认为企业定价能力增强、关税加剧物价压力；与会者普遍认为经济增长保持强劲，多人强调未从11月非农就业人数下降中获取很多信号；AI融资压力引关注，提及科技基础设施行业违约风险上升。</p>
+      <div class="pick-note tone-alert"><strong>AI 划重点</strong>通胀回落停滞、两人曾考虑加息50基点，全球风险资产需重估</div>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 08:10</span><a class="read-more" href="https://wallstreetcn.com/articles/3789260" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">卸任吐真言！美参议员警告：只有债务危机才能倒逼财政改革</h4>
+      <p class="story-summary">即将卸任美国参议院预算委员会主席的Ron Johnson警告称，随着联邦债务逼近41万亿美元、未来十年利息支出超16万亿美元，一场债务危机可能是迫使国会启动财政改革的唯一途径。他呼吁国会停止“小修小补”，否则债市终将倒逼美国做出改变。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 08:03</span><a class="read-more" href="https://wallstreetcn.com/articles/3789271" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">一个避而不谈，一个积极支持，万斯与鲁比奥因古巴政策暗中较劲？</h4>
+      <p class="story-summary">主张颠覆古巴政权的鲁比奥借此捞取政治资本，而高举“美国优先”反战的万斯则以缺席应对。两人代表着传统鹰派与MAGA路线的激烈碰撞，目前民调势均力敌。而特朗普希望在继任问题上扮演“造王者”，倾向于将明确决定推迟到最后一刻。这意味着两人都需要争取特朗普的信任和支持。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 07:59</span><a class="read-more" href="https://wallstreetcn.com/articles/3789272" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题</h4>
+      <p class="story-summary">中新网12月31日电 综合报道，当地时间12月30日，俄罗斯总统助理乌沙科夫表示，俄总统普京与美国总统特朗普当天通话，就俄乌局势、古巴等问题进行交谈。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 12-31 07:39</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美联储会议纪要：几乎所有官员预计未来将继续加息</h4>
+      <p class="story-summary">中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 12-31 06:44</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section section-tech" id="tech">
+  <header class="section-head"><span class="folio">第 03 版 ·</span><h2 class="section-title">科技前沿</h2><span class="section-en">TECH &amp; AI</span></header>
+  <article class="lead is-picked tone-positive">
+    <div class="pick-row"><span class="pick-badge tone-positive">利好</span></div>
+    <h3 class="lead-headline">阿里推出图像生成与编辑一体模型 <mark class="hl-key">Qwen-Image-3.5</mark></h3>
+    <p class="lead-summary">阿里推出新一代生图模型，支持文生图、图生图及多轮连续编辑。<mark class="hl-key">Qwen-Image-3.5</mark>可在上百轮修改中稳定保留人物、文字和背景细节，单次最多融合10张参考图，并支持RGBA透明图像生成与编辑；还可原生渲染数十种语言。Qwen-Image-3.5以1481分位居Arena单图编辑榜国产第一、全球第二。</p>
+    <div class="pick-note tone-positive"><strong>AI 划重点</strong>上百轮编辑保持人物文字细节，国产生图进入可控编辑阶段</div>
+    <div class="story-meta"><span class="story-byline">千问大模型 · 12-30</span><a class="read-more" href="https://mp.weixin.qq.com/s/sGOo8vutkJSEExTm4zvkDg" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">字节跳动Seed团队推出世界模型 SeedWorld</h4>
+      <p class="story-summary">字节跳动Seed团队正式推出世界模型，探索可编程世界模型新范式。SeedWorld支持用提示词或图片构建世界，场景中视角、运动与事件均可独立控制：可基于三维布局生成随时间展开的4D世界，支持新视角生成与子弹时间，并能响应键盘、自然语言及拖拽轨迹等实时交互。</p>
+      <div class="story-meta"><span class="story-byline">字节跳动Seed · 12-30</span><a class="read-more" href="https://mp.weixin.qq.com/s/VaHAb42hmulKEKkz_8ZdrQ" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">蚂蚁集团开源中英双语全双工语音模型 LLaDA3.0-Live</h4>
+      <p class="story-summary">蚂蚁集团开源中英双语全双工语音模型，能在说话时实时聆听用户插话，并准确区分附和与打断：用户只说”嗯”时继续讲，明确插话时立即停。LLaDA3.0-Live采用流式音频编码器与Thinker/Talker分工架构，并通过自投机解码降低约62%前向计算。</p>
+      <div class="story-meta"><span class="story-byline">蚂蚁开源 · 12-30</span><a class="read-more" href="https://mp.weixin.qq.com/s/N_1Ztb8SjV0dPztAmfmHfA" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">腾讯元宝团队推出个人 AI 助手「小元」</h4>
+      <p class="story-summary">团队推出个人AI助手，目前处于邀请制内测阶段。与侧重对话的腾讯元宝不同，小元定位为主动式AI伙伴，能记住用户偏好并主动跟进事务。依托微信生态，小元可一句话点外卖、订机票、挂号，还能长期盯票价、管理日程、创建会议，支持语音通话和屏幕共享指导操作。</p>
+      <div class="story-meta"><span class="story-byline">AI工具集 · 12-30</span><a class="read-more" href="https://ai-bot.cn/xy-tencent/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">影眸科技推出 AI 3D 智能体 Hyper3D Agent</h4>
+      <p class="story-summary">Hyper3D正式推出，打造AI 3D新一代交互界面。用户通过自然语言可调用Hyper3D 原生3D大模型，完成模型生成、局部修改、拆件、骨骼绑定等专业操作，能将工作流转化为可复用、可分享的3D工具，并通过链接一键分享游戏、3D影片等创作成果。</p>
+      <div class="story-meta"><span class="story-byline">影眸Hyper3D · 12-30</span><a class="read-more" href="https://mp.weixin.qq.com/s/Lzzg02LNrHKiP5k6aGfVng" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story is-picked tone-gold">
+      <div class="pick-row"><span class="pick-badge tone-gold">深度</span></div>
+      <h4 class="story-headline">自研芯片还不够？OpenAI硬件副总裁：<mark class="hl-key">不排除自建晶圆厂</mark>，实现彻底的垂直整合</h4>
+      <p class="story-summary">Semafor指出，随着AI在芯片设计和数据中心优化方面的能力不断提升，过去在技术和财务上难以想象的自建晶圆厂，如今也并非没有可能。博通据报将向甲骨文提供最高157亿美元贷款，用于采购其与OpenAI联合开发的Jalapeño芯片，再由甲骨文出租给OpenAI；摩根士丹利认为，这笔交易预示着该芯片有望在2028年迎来实质性放量。OpenAI表示，由于算力需求太大，不排除与英伟达甚至竞争对手谷歌合作。</p>
+      <div class="pick-note tone-gold"><strong>AI 划重点</strong>OpenAI若走向垂直整合，算力产业链分工或被改写</div>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 06:46</span><a class="read-more" href="https://wallstreetcn.com/articles/3789265" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story is-picked tone-alert">
+      <div class="pick-row"><span class="pick-badge tone-alert">预警</span></div>
+      <h4 class="story-headline">意大利四季度<mark class="hl-alert">网络攻击激增逾十倍</mark>，共享IT服务商遇袭波及数十家金融机构</h4>
+      <p class="story-summary">据路透报道，2026年四季度意大利<mark class="hl-alert">网络攻击激增逾十倍</mark>，达1422起。自11月初以来已收到超过2500份数据泄露通知，超过2025年全年总和。其中，共享IT服务商Xchanging Italy遇袭，波及德意志银行、Eurizon、Saxo SIM等约30家金融机构。意大利政府已紧急商讨对策，但表示目前无需民众提取现金。</p>
+      <div class="pick-note tone-alert"><strong>AI 划重点</strong>共享IT服务商遇袭波及数十家金融机构，供应链风险凸显</div>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 05:51</span><a class="read-more" href="https://wallstreetcn.com/articles/3789261" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约</h4>
+      <p class="story-summary">据报道，过去一年多，SpaceX秘密利用Anthropic的模型改进Grok，曾直接将Claude生成的答案输入Grok，曾计划收集百万条训练样本；Anthropic交涉后，SpaceX关闭相关训练项目，数百参与训练的员工被要求停用外部AI模型，受此收紧影响，SpaceX本月限制多数员工使用OpenAI模型。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 05:04</span><a class="read-more" href="https://wallstreetcn.com/articles/3789254" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞</h4>
+      <p class="story-summary">据媒体报道，Anthropic检测到并成功挫败了多起针对其系统的入侵企图，这些攻击与谷歌周二披露的事件类似。Anthropic目前没有发现任何信息被窃取的迹象，其源代码、客户及员工数据、模型和模型权重均未发现受到影响。目前尚不清楚两起事件是否为同一攻击者所为。Anthropic周三盘中上涨0.7%。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 03:06</span><a class="read-more" href="https://wallstreetcn.com/articles/3789259" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section section-caijing" id="caijing">
+  <header class="section-head"><span class="folio">第 04 版 ·</span><h2 class="section-title">财经纵横</h2><span class="section-en">FINANCE</span></header>
+  <article class="lead is-picked tone-gold">
+    <div class="pick-row"><span class="pick-badge tone-gold">政策</span></div>
+    <h3 class="lead-headline">A股热点前瞻丨<mark class="hl-key">个人消费贷贴息延至明年底</mark>；“国芯训国模”提速；226款国产游戏获批</h3>
+    <p class="lead-summary">①央企稳市机制落地叠加诚通国新发声，红利资产获支撑； ②<mark class="hl-key">个人消费贷贴息延至明年底</mark>，促消费政策持续发力； ③国产大模型加速适配国产芯片，国芯训国模落地推进； ④美国发布新版国家太空安全战略，太空竞赛再升温； ⑤226款国产游戏获批，版号常态化支撑新品供给； ⑥我国海水直接制氢技术实现规模化突破，氢能源获新催化。 盘面回顾 12月30日，沪指涨0.59%报3583.57点，深成指涨0.06%，创业板指跌0.19%，沪深成交约1.25万亿元。红利资产逆势走强，锂电、中字头概念活跃，人形机器人、光通信等板块调整。</p>
+    <div class="pick-note tone-gold"><strong>AI 划重点</strong>促消费加码叠加国芯训国模提速，关注政策落地节奏</div>
+    <div class="story-meta"><span class="story-byline">东方财富研究中心 · 12-31 08:40</span><a class="read-more" href="https://finance.eastmoney.com/news/11874,202612313968766170.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story is-picked tone-alert">
+      <div class="pick-row"><span class="pick-badge tone-alert">预警</span></div>
+      <h4 class="story-headline">特朗普签署65项法案 <mark class="hl-alert">芯片法案未在列</mark></h4>
+      <p class="story-summary">财闻海外资讯，12月30日，白宫发布简报与声明，特朗普总统签署了65项国会法案成为法律，其中不包括《2026年出口管制现代化法案》。 该法案旨在强化美国对华先进半导体及芯片制造设备的出口管制。美国国会参众两院此前已相继通过该法案，且均获得全票支持。 此前，据路透报道，美国总统特朗普表示，他不会签署《2026年出口管制现代化法案》（Export Controls Modernization Act of 2026），但将允许该法案在没有总统签名的情况下继续推进并成为法律。</p>
+      <div class="pick-note tone-alert"><strong>AI 划重点</strong>出口管制现代化法案未获签署，对华半导体管制存变数</div>
+      <div class="story-meta"><span class="story-byline">财闻 · 12-31 08:18</span><a class="read-more" href="https://finance.eastmoney.com/news/1351,202612313968759052.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美预测市场迎重大变局！特朗普签署法案：禁止针对战争等事件投注</h4>
+      <p class="story-summary">根据白宫周二晚间发布的一份声明，美国总统特朗普周一签署了一项两党法案，禁止预测市场推出与恐怖主义、暗杀、战争、美国军事行动或个人死亡相关的交易。 这是本届国会首个参众两院均通过、针对预测市场实施监管的法案，旨在杜绝相关交易助长冲突的风险。 这项名为“死亡赌注法案（DEATH BETS Act）”的法案明确禁止在美国商品期货交易委员会（CFTC）注册的实体推出任何涉及上述主题的合约。该法案今年早些时候在众议院和参议院获得一致通过。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 12-31 08:12</span><a class="read-more" href="https://futures.eastmoney.com/news/11233,202612313968760427.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">12月31日投资日历 | 宇隆科技与鑫巨宏上市</h4>
+      <p class="story-summary">（1）12月30日央行开展2115亿元隔夜逆回购操作。 （2）商务部于12月31日下午3时举行12月第4次例行新闻发布会，新闻发言人介绍近期商务领域重点工作有关情况并答记者问。 （3）第八届江西“生态鄱阳湖·绿色农产品”博览会于2026年12月31日至2027年1月3日在南昌举办。 （4）新股申购：朗高科技。 （5）新股上市：宇隆科技（创业板）与鑫巨宏（北交所）于12月31日上市。</p>
+      <div class="story-meta"><span class="story-byline">东方财富研究中心 · 12-31 08:04</span><a class="read-more" href="https://finance.eastmoney.com/news/11848,202612313968721815.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">AI攻击防不胜防？行业巨头：2027年或迎“网安清算” 企业消亡风险加剧！</h4>
+      <p class="story-summary">Rubrik首席执行官Bipul Sinha最新警告称，部分企业可能无法挺过下一次网络攻击。他认为，人工智能（AI）正在帮助黑客更快识别漏洞、扩大攻击规模，2027年或成为网络安全的“清算时刻”。 Sinha在社交媒体平台X上发帖称：“每个组织都必须转变网络安全战略，否则就会灭亡。仅仅修补旧战略已经不够。” Rubrik是网络安全技术领域的重要企业，其股价年内上涨超118%。 这一判断并非单纯的行业警告，而是如今趋势的一种写照。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 12-31 07:56</span><a class="read-more" href="https://finance.eastmoney.com/news/1354,202612313968660716.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">上海方案点名全光算力网！光通信深度回撤 融资客逆势加仓这14股(名单)</h4>
+      <p class="story-summary">上海印发新型信息基础设施高质量发展行动方案，全光算力网络、光交换、空芯光纤被逐一点名。在光通信深度回调之际，政策利好又来了。 光层互联时延小于1毫秒 为加快夯实以新一代通信网、算力网为核心的城市数智底座，上海市经济信息化委近日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》。 方案提出，上海将形成“万兆接入、千星互联、百E计算、十T出口”的基础设施服务能力，打造“空天地海一体、算网边端协同、通感智算融合”的发展格局。其中与光通信直接相关的条款相当密集。</p>
+      <div class="story-meta"><span class="story-byline">东方财富研究中心 · 12-31 07:46</span><a class="read-more" href="https://finance.eastmoney.com/news/11822,202612313968639438.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">三天涨近55%热门股，公告火箭业务进展！上海发布利好，事关卫星互联网</h4>
+      <p class="story-summary">上海发布文件，到2030年本市企业运营在轨卫星力争超3000颗。 远信工业：航天相关项目仍处论证阶段 12月30日晚间，远信工业公告称，公司股票交易价格于2026年12月28日、2026年12月29日、2026年12月30日连续三个交易日收盘价格涨幅偏离值累计超过30%，根据《深圳证券交易所交易规则》的有关规定，属于股票交易异常波动的情况。</p>
+      <div class="story-meta"><span class="story-byline">数据宝 · 12-31 07:42</span><a class="read-more" href="https://stock.eastmoney.com/news/11215,202612313968643253.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">跨年夜“南北两头热” 主题乐园跨年场次预订热度月环比涨超414%</h4>
+      <p class="story-summary">新年元旦假期即将开启。 多家在线旅游平台的报告显示，近期，“跨年夜”“跨年烟花”“跨年倒数”等关键词的搜索热度正快速上升。 同程旅行数据显示，截至12月17日，上述相关关键词搜索热度月环比增长376%。美团数据显示，截至12月30日，元旦假期景区门票预订超五成集中在1月1日，当日预订量是12月普通周末（周五至周日）三日总和的2.4倍，其中30岁及以下用户占比近七成。 澎湃新闻注意到，今年元旦的出游决策正在发生变化。一场倒数、一次日出、一节滑雪课、一场演出，都可能成为年轻人出发的理由。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 12-31 07:32</span><a class="read-more" href="https://stock.eastmoney.com/news/11219,202612313968623461.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">工行、农行、中行、建行、交行、邮储银行集体发声</h4>
+      <p class="story-summary">央视新闻12月30日消息，记者从多家银行了解到，财政部等六部门明确2027年延续并优化实施财政金融协同促内需政策之后，工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行陆续发布公告，明确将按照相关政策要求落实。 工商银行、农业银行、建设银行等30日表示： 按照财政部等六部门的通知要求，自2027年1月1日起，中小微企业贷款贴息政策、设备更新贷款贴息政策、服务业经营主体贷款贴息政策延续实施，直到2027年12月31日。到期后按国家最新政策执行。</p>
+      <div class="story-meta"><span class="story-byline">券商中国 · 12-31 07:18</span><a class="read-more" href="https://stock.eastmoney.com/news/11219,202612313968540252.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">凌晨加息大消息！美联储重磅发布！</h4>
+      <p class="story-summary">美联储12月会议纪要出炉！ 北京时间31日清晨，美股三大指数集体收跌，道指跌0.98%，纳指跌0.83%，标普500指数跌0.84%。芯片股集体走低，费城半导体指数跌1.49%，英伟达、Arm、应用材料跌超2%，美光科技跌近2%，英特尔、高通、闪迪、SK海力士跌超1%。大型科技股也多数下跌，SpaceX、Meta跌超2%，谷歌、苹果跌超1%，亚马逊跌0.78%。</p>
+      <div class="story-meta"><span class="story-byline">券商中国 · 12-31 07:18</span><a class="read-more" href="https://stock.eastmoney.com/news/11722,202612313968539533.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section section-indepth" id="indepth">
+  <header class="section-head"><span class="folio">第 05 版 ·</span><h2 class="section-title">深度要闻</h2><span class="section-en">IN-DEPTH</span></header>
+  <article class="lead">
+    <h3 class="lead-headline">礼邦医药-B：董事会主席增持公司股份10.38万股</h3>
+    <p class="lead-summary">36氪获悉，礼邦医药-B在港交所公告，公司董事会主席、执行董事兼首席执行官Gavin Guoyao Xia于12月30日通过其全资拥有的法团AleyuanGX Limited以其个人自有资金于香港联交所公开市场购入合共10.38万股H股，平均价格约为每股19.99港元，总代价约207万港元，并承诺自购入日期起计一年内不会出售或转让该等H股。</p>
+    <div class="story-meta"><span class="story-byline">36氪 · 12-31 08:59</span><a class="read-more" href="https://36kr.com/newsflashes/4135414549210881" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">外卖补贴“十条”落地！平台不得强制商家、骑手承担补贴成本</h4>
+      <p class="story-summary">记者今天（30日）从市场监管总局了解到，外卖平台“拼补贴、拼价格、控流量”问题损害平台内经营者、外卖骑手、消费者利益，挤压实体经济，加剧行业非理性竞争。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 12小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34816936" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国航司促特朗普勿对巴西飞机征10%关税</h4>
+      <p class="story-summary">美国航空业当地时间周三（12月30日）敦促特朗普政府放弃对进口巴西飞机加征10%关税的计划，警告称此举将给正等待接收巴西航空工业公司（Embraer，EMBJ3.SA）E175支线客机的美国航司造成高额成本。美国航空运输协会（A4A）、地区航空协会及多家航空公司和航空团体在提交给美国贸易代表办公室（USTR）的联合意见书中指出，美企目前并无同类替代机型，加征关税只会推高美航司购买支线喷气机的成本，甚至可能导致服务全美各地社区的飞机交付中断，并损害包含大量美制零部件的航空供应链。</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-31 08:57</span><a class="read-more" href="https://36kr.com/newsflashes/4135413899994626" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">澎湃回声2026｜江西鄱阳高标准农田问题后续：整改见成效，种粮大户称晚稻亩产1300斤</h4>
+      <p class="story-summary">电动机和配电箱安装到位了，废弃的提灌站重新启用了，“断头渠”难题也解决了…… 针对高标准农田建设过程中存在的问题，江西鄱阳县开展整改，如今已取得明显成效。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 13小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34815995" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">中信证券：建议关注AI硬件创新带动的端侧芯片需求增长</h4>
+      <p class="story-summary">36氪获悉，中信证券研报称，近期，OpenAI的首款消费级硬件产品“甜甜圈”持续被曝光，引起市场高度关注。根据彭博社，预计“甜甜圈”将于2027年发布并上市。中信证券认为，“甜甜圈”对OpenAI的战略价值高于短期财务贡献。若凭借实时多模态交互及智能体主动服务能力实现破圈，OpenAI有望提升C端硬件入口掌控力，降低对第三方平台的依赖，同时验证其庞大用户群体的商业化潜力，为后续硬件产品扩张及IPO融资提供支撑。</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-31 08:55</span><a class="read-more" href="https://36kr.com/newsflashes/4135413291165193" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽</h4>
+      <p class="story-summary">编者按：2026年行至尾声，这一年技术的加速跑拉出了残影，也有越来越多关于“人之为人”的故事被反复言说。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 13小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34808870" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">卫星互联网迎利好，主力资金加仓多只概念股</h4>
+      <p class="story-summary">12月30日，上海市经信委发布《上海市新型信息基础设施高质量发展行动方案（2027—2030年）》，其中提到，推动低轨、中轨星座加速部署，探索多轨星座联动和算力星座规划。到2030年，上海市企业运营在轨卫星力争超3000颗，星座网络容量150Tbps以上。据统计，34只卫星互联网概念股中，中国卫通的最新市值规模最大，达806.86亿元。苏试试验、创远信科、合众思壮、中海达近期获机构关注度较高，12月以来获得机构调研。</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-31 08:53</span><a class="read-more" href="https://36kr.com/newsflashes/4135412936369668" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">马宁任中国足协裁判委员会主任</h4>
+      <p class="story-summary">据@中国足协 12月30日消息，经中国足协执委会审议通过，增补马宁为中国足球协会裁判委员会（以下简称“裁委会”）委员，并担任裁委会主任。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 14小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34816531" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国基准美债收益率料将以25年来最高收盘水平收官</h4>
+      <p class="story-summary">美国国债市场基准收益率有望自2001年以来首次以高于5%的水平结束全年交易，为受通胀担忧及高利率推动的全年升势画上句号。作为影响美国家庭和企业借贷成本的重要参考利率，美国10年期国债收益率周三收于5.07%。数据显示，该收益率有望创下四分之一个世纪以来任何一年最后一个交易日的最高收盘水平。由于日本市场周四因假期休市，亚洲时段美债现货市场暂停交易。（新浪财经）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 12-31 08:50</span><a class="read-more" href="https://36kr.com/newsflashes/4135411701720832" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">古巴局势牵动加勒比两大航道！全球近三成LNG出货来自墨西哥湾，欧亚买家恐多付运费</h4>
+      <p class="story-summary">若佛罗里达海峡和尤卡坦海峡这两条航道因安全风险出现短暂中断，美国墨西哥湾沿岸LNG出口可能面临航线调整。美国95%的出口LNG来自墨西哥湾沿岸终端。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 12-31 07:14</span><a class="read-more" href="https://wallstreetcn.com/articles/3789266" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section almanac" id="almanac">
+  <header class="section-head"><span class="folio">第 06 版 ·</span><h2 class="section-title">深圳气象与副刊</h2><span class="section-en">ALMANAC &amp; WEATHER</span></header>
+  <div class="weather-grid">
+    <div class="weather-cell"><div class="weather-label">实时温度</div><div class="weather-value">19℃</div></div>
+    <div class="weather-cell"><div class="weather-label">今日天气</div><div class="weather-value">阴</div></div>
+    <div class="weather-cell"><div class="weather-label">气温范围</div><div class="weather-value">15℃ ~ 25℃</div></div>
+    <div class="weather-cell"><div class="weather-label">相对湿度</div><div class="weather-value">89%</div></div>
+    <div class="weather-cell"><div class="weather-label">空气质量</div><div class="weather-value">41 优</div></div>
+    <div class="weather-cell"><div class="weather-label">紫外线指数</div><div class="weather-value">最弱</div></div>
+    <div class="weather-cell"><div class="weather-label">风力风速</div><div class="weather-value">东北风 3-4级</div></div>
+    <div class="weather-cell"><div class="weather-label">能见度</div><div class="weather-value">--</div></div>
+    <div class="weather-cell"><div class="weather-label">降水量</div><div class="weather-value">0 毫米</div></div>
+    <div class="weather-cell"><div class="weather-label">数据日期</div><div class="weather-value">2026-12-31</div></div>
+    <div class="weather-cell sun"><div class="weather-label">日出</div><div class="weather-value">07:03</div></div>
+    <div class="weather-cell sun"><div class="weather-label">日落</div><div class="weather-value">17:50</div></div>
+  </div>
+  <div class="advice-block advice-now">
+    <h3 class="advice-title">实时出行建议<span class="advice-en">TRAVEL ADVICE</span></h3>
+    <div class="advice-body">
+      <p>📅 2026-12-31实时天气建议：</p>
+      <p>👕 天气凉爽【实时温度10~20℃】：建议穿着长袖衬衫+薄外套，体感舒适。</p>
+      <p>🟢 空气质量优：适合户外活动，可开窗通风。</p>
+      <p>☁️ 天气阴沉：温度略低，建议携带薄外套。</p>
+      <p>🍃 风力适中【东北风3级】：体感舒适，适合户外活动。</p>
+      <p>🌅 日出时间：07:03</p>
+      <p>🌙 日落时间：17:50</p>
+    </div>
+  </div>
+  <div class="forecast-strip" aria-label="七天天气预报">
+    <div class="forecast-day"><div class="fc-week">星期四</div><div class="fc-date">2026-12-31</div><div class="fc-weather">小雨</div><div class="fc-temp">15° ~ 25°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期五</div><div class="fc-date">2027-01-01</div><div class="fc-weather">多云</div><div class="fc-temp">12° ~ 16°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期六</div><div class="fc-date">2027-01-02</div><div class="fc-weather">多云</div><div class="fc-temp">10° ~ 18°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期日</div><div class="fc-date">2027-01-03</div><div class="fc-weather">多云</div><div class="fc-temp">12° ~ 16°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期一</div><div class="fc-date">2027-01-04</div><div class="fc-weather">多云</div><div class="fc-temp">12° ~ 18°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期二</div><div class="fc-date">2027-01-05</div><div class="fc-weather">多云</div><div class="fc-temp">11° ~ 17°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期三</div><div class="fc-date">2027-01-06</div><div class="fc-weather">多云</div><div class="fc-temp">12° ~ 14°</div></div>
+  </div>
+  <div class="advice-block advice-week">
+    <h3 class="advice-title">未来七天出行建议<span class="advice-en">SEVEN-DAY OUTLOOK</span></h3>
+    <div class="advice-body">
+      <p>📅 未来7天天气出行建议：</p>
+      <p>🌡️ 温度区间：14℃ ~ 25℃</p>
+      <p>🌪️ 昼夜温差较大，随时增减衣物。</p>
+      <p>🌧️ 未来1天有雨，常备雨具。</p>
+      <p>📌 每日简要提示：</p>
+      <p>• 2026-12-31：小雨 15~25℃ 🌂 带伞</p>
+      <p>• 2027-01-01：多云 12~16℃</p>
+      <p>• 2027-01-02：多云 10~18℃</p>
+      <p>• 2027-01-03：多云 12~16℃</p>
+      <p>• 2027-01-04：多云 12~18℃</p>
+      <p>• 2027-01-05：多云 11~17℃</p>
+      <p>• 2027-01-06：多云 12~14℃</p>
+      <p>🎯 出行建议：</p>
+      <p>• 雨天偏多，出门常备雨具，驾车注意安全。</p>
+    </div>
+  </div>
+  <div class="quote-box">
+    <div class="quote-orn" aria-hidden="true">❦</div>
+    <h3 class="quote-title">每日一言</h3>
+    <p class="quote-text">“有缺点的家伙，相处起来才会比较轻松。”</p>
+  </div>
+</section>
+</main>
+<footer class="colophon">
+  <div><strong>数据来源：</strong>公开新闻源（国际 · 科技 · 财经 · 深度要闻）、六十秒读懂世界（开源项目 vikiboss/60s）、全网热榜、城市气象与预警、上海黄金交易所 Au99.99、国际现货黄金 XAU、比特币 BTC、美元兑人民币汇率及 AI 研判。</div>
+  <div><strong>出版时间：</strong>2026年12月31日 09:00:37 · 第 7 期 · 深圳 · 共 39 篇精选</div>
+  <div>本刊由 DailyReportPush 自动编排 · 内容仅供参考，不构成任何投资或决策建议。</div>
+</footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  var THEME_KEY = 'dailyNews.theme';
+  var FONT_KEY = 'dailyNews.font';
+  function safeGet(key) {
+    try { return window.localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function safeSet(key, value) {
+    try { window.localStorage.setItem(key, value); } catch (e) { /* 隐私模式忽略 */ }
+  }
+
+  /* 纸面 / 夜读 切换，持久化到 localStorage */
+  var themeBtn = document.getElementById('themeToggle');
+  var theme = safeGet(THEME_KEY) === 'night' ? 'night' : 'paper';
+  function applyTheme(next) {
+    theme = next === 'night' ? 'night' : 'paper';
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) {
+      themeBtn.textContent = theme === 'night' ? '纸面' : '夜读';
+      themeBtn.setAttribute('aria-pressed', theme === 'night' ? 'true' : 'false');
+      themeBtn.setAttribute('title', theme === 'night' ? '切换回纸面阅读' : '切换为夜间阅读');
+    }
+  }
+  applyTheme(theme);
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(theme === 'night' ? 'paper' : 'night');
+      safeSet(THEME_KEY, theme);
+    });
+  }
+
+  /* 字号 小 / 中 / 大，持久化到 localStorage */
+  var fontButtons = document.querySelectorAll('[data-font-set]');
+  var savedFont = safeGet(FONT_KEY);
+  var font = (savedFont === 'sm' || savedFont === 'lg' || savedFont === 'md') ? savedFont : (root.getAttribute('data-font') || 'md');
+  function applyFont(next) {
+    font = (next === 'sm' || next === 'lg') ? next : 'md';
+    root.setAttribute('data-font', font);
+    for (var i = 0; i < fontButtons.length; i++) {
+      var btn = fontButtons[i];
+      var on = btn.getAttribute('data-font-set') === font;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) { btn.classList.add('is-active'); } else { btn.classList.remove('is-active'); }
+    }
+  }
+  applyFont(font);
+  for (var j = 0; j < fontButtons.length; j++) {
+    (function (btn) {
+      btn.addEventListener('click', function () {
+        applyFont(btn.getAttribute('data-font-set'));
+        safeSet(FONT_KEY, font);
+      });
+    })(fontButtons[j]);
+  }
+
+  /* 往期版次切换：读取同目录 issues.json，仅接受 YYYY-MM-DD 形式的日期键 */
+  var select = document.getElementById('archiveSelect');
+  var current = root.getAttribute('data-date') || '';
+  function isDateKey(value) {
+    return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
+  }
+  if (select) {
+    select.disabled = true;
+    select.addEventListener('change', function () {
+      var chosen = select.value || '';
+      if (isDateKey(chosen.replace(/\.html$/, ''))) {
+        window.location.href = './' + chosen;
+      }
+    });
+    if (window.fetch) {
+      window.fetch('./issues.json', { cache: 'no-store' })
+        .then(function (response) {
+          if (!response.ok) { throw new Error('issues.json unavailable'); }
+          return response.json();
+        })
+        .then(function (list) {
+          if (!Array.isArray(list)) { return; }
+          var seen = {};
+          var editions = [];
+          for (var i = 0; i < list.length; i++) {
+            var item = list[i] || {};
+            var date = item.date;
+            if (!isDateKey(date) || seen[date]) { continue; }
+            seen[date] = true;
+            var issue = (typeof item.issueNumber === 'number' && item.issueNumber > 0) ? item.issueNumber : 0;
+            editions.push({ date: date, issue: issue });
+          }
+          editions.sort(function (a, b) { return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0); });
+          while (select.options.length > 1) { select.remove(1); }
+          for (var k = 0; k < editions.length; k++) {
+            var option = document.createElement('option');
+            option.value = editions[k].date + '.html';
+            option.textContent = editions[k].date + (editions[k].issue > 0 ? ' · 第 ' + editions[k].issue + ' 期' : '');
+            select.appendChild(option);
+          }
+          if (isDateKey(current)) {
+            var present = false;
+            for (var m = 0; m < select.options.length; m++) {
+              if (select.options[m].value === current + '.html') { present = true; }
+            }
+            if (!present) {
+              var curOpt = document.createElement('option');
+              curOpt.value = current + '.html';
+              curOpt.textContent = current + ' · 本期';
+              select.appendChild(curOpt);
+            }
+            select.value = current + '.html';
+          }
+          select.disabled = false;
+        })
+        .catch(function () { select.disabled = true; });
+    }
+  }
+})();
+</script>
+</body>
+</html>
