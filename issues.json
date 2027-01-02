@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-02",
+    "issueNumber": 9,
+    "title": "每日新闻 · 深圳",
+    "city": "深圳",
+    "articleCount": 39,
+    "publishedAt": "2027-01-02T09:04:17+08:00",
+    "url": "https://ygwzwhc.github.io/daily-news/2027-01-02.html"
+  },
+  {
     "date": "2027-01-01",
     "issueNumber": 8,
     "title": "每日新闻 · 深圳",

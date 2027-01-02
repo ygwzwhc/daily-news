@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-font="md" data-date="2027-01-02">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="深圳每日新闻 · 2027-01-02 · 第 9 期">
+<title>《每日新闻》第 9 期 · 深圳</title>
+<style>
+:root, html[data-theme="paper"] {
+  --paper-bg: #F2ECE1;
+  --sheet: #FBF8F1;
+  --ink: #1A1714;
+  --body-ink: #2B2621;
+  --muted: #62584D;
+  --rule: #D5CCB8;
+  --rule-strong: #1A1714;
+  --crimson: #A62622;
+  --gold: #9A6B16;
+  --navy: #1E4368;
+  --alarm-bg: #F8EAE2;
+  --wash: #F4EEE3;
+  --verdict-bg: #F6F0E4;
+  --hot-bg: #F5EFE3;
+  --hl-key-bg: rgba(217, 165, 32, 0.22);
+  --hl-key-line: rgba(180, 126, 18, 0.48);
+  --hl-alert-bg: rgba(166, 38, 34, 0.13);
+  --hl-pos-bg: rgba(21, 115, 71, 0.12);
+  --hl-pos-ink: #146C43;
+  --hl-pick-bg: rgba(217, 165, 32, 0.065);
+  --shadow: rgba(40, 30, 15, 0.10);
+  --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "FangSong", "SimSun", Georgia, serif;
+  --body: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --num: "DIN Alternate", "Bahnschrift", "SF Pro Display", "Inter", "Segoe UI Variable", "Segoe UI", "Roboto", "Helvetica Neue", "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+}
+html[data-theme="night"] {
+  --paper-bg: #12100D;
+  --sheet: #1C1915;
+  --ink: #ECE4D4;
+  --body-ink: #DDD5C6;
+  --muted: #A79D8B;
+  --rule: #3A342B;
+  --rule-strong: #D9D0BC;
+  --crimson: #E0705F;
+  --gold: #D8AD62;
+  --navy: #94B9DE;
+  --alarm-bg: #2C1B18;
+  --wash: #23201B;
+  --verdict-bg: #25211A;
+  --hot-bg: #211D18;
+  --hl-key-bg: rgba(216, 173, 98, 0.24);
+  --hl-key-line: rgba(216, 173, 98, 0.55);
+  --hl-alert-bg: rgba(224, 112, 95, 0.20);
+  --hl-pos-bg: rgba(74, 194, 134, 0.18);
+  --hl-pos-ink: #63D297;
+  --hl-pick-bg: rgba(216, 173, 98, 0.08);
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  --fs: 17px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+  -webkit-text-size-adjust: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+html[data-font="sm"] { --fs: 15px; }
+html[data-font="md"] { --fs: 17px; }
+html[data-font="lg"] { --fs: 19.5px; }
+
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  color: var(--ink);
+  background-color: var(--paper-bg);
+  background-image: var(--grain);
+  font-family: var(--sans);
+  font-size: var(--fs);
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: inherit; }
+button, select { font: inherit; color: inherit; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ===== 顶部吸顶导航 ===== */
+.navbar {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--sheet);
+  background-image: var(--grain);
+  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 2px 12px var(--shadow);
+  font-family: var(--sans);
+}
+.nav-inner {
+  max-width: 1180px; margin: 0 auto; padding: 8px 20px;
+  display: flex; align-items: center; gap: 14px; flex-wrap: nowrap;
+}
+.nav-brand {
+  flex: none; text-decoration: none;
+  font-family: var(--serif); font-weight: 900; font-size: 16px; letter-spacing: .12em;
+  color: var(--crimson); white-space: nowrap;
+}
+.nav-links {
+  flex: 1 1 auto; min-width: 0;
+  display: flex; align-items: center; gap: 8px;
+  white-space: nowrap; overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: none; -ms-overflow-style: none;
+  font-size: 12.5px; letter-spacing: .06em;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  flex: none; text-decoration: none; color: var(--muted); padding: 3px 1px;
+  border-bottom: 2px solid transparent;
+}
+.nav-links a:hover, .nav-links a:focus-visible { color: var(--crimson); border-bottom-color: var(--crimson); outline: none; }
+.nav-dot { flex: none; color: var(--rule); }
+.nav-controls { flex: none; display: flex; align-items: center; gap: 6px; }
+.archive-wrap { display: inline-flex; }
+#archiveSelect {
+  max-width: 158px; height: 28px; padding: 0 6px;
+  background: var(--sheet); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 2px;
+  font-family: var(--num); font-size: 11.5px; letter-spacing: .02em; cursor: pointer;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+#archiveSelect:disabled { opacity: .55; cursor: default; }
+.nav-btn, .font-btn {
+  height: 28px; padding: 0 9px; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 2px;
+  font-size: 11.5px; letter-spacing: .04em; white-space: nowrap;
+}
+.nav-btn:hover, .font-btn:hover { border-color: var(--rule-strong); }
+.nav-btn[aria-pressed="true"], .font-btn.is-active {
+  background: var(--ink); color: var(--sheet); border-color: var(--ink);
+}
+.font-group { display: inline-flex; }
+.font-group .font-btn { border-radius: 0; margin-left: -1px; }
+.font-group .font-btn:first-child { border-radius: 2px 0 0 2px; margin-left: 0; }
+.font-group .font-btn:last-child { border-radius: 0 2px 2px 0; }
+
+/* ===== 报纸版面 ===== */
+.sheet {
+  max-width: 1180px;
+  margin: 26px auto 40px;
+  padding: 34px 46px 28px;
+  background-color: var(--sheet);
+  background-image: var(--grain);
+  border: 1px solid var(--rule);
+  box-shadow: 0 1px 0 var(--rule), 0 22px 60px var(--shadow);
+  overflow-wrap: break-word; word-break: break-word;
+}
+
+/* ===== 报头 ===== */
+.masthead {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px;
+  padding: 4px 0 16px;
+}
+.ear { min-width: 0; }
+.ear-right { text-align: right; }
+.ear-label {
+  font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--crimson);
+  margin-bottom: 6px;
+}
+.ear-weather { display: flex; align-items: baseline; gap: 10px; }
+.ear-temp {
+  font-family: var(--num); font-weight: 700; font-size: calc(var(--fs) * 2.35);
+  line-height: 1; letter-spacing: -.02em; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ear-temp-unit {
+  font-size: 0.52em; font-weight: 600; margin-left: 2px; color: var(--muted); vertical-align: 0.36em;
+}
+.ear-desc {
+  font-family: var(--num); font-size: 13px; line-height: 1.55; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ear-meta {
+  font-family: var(--num); font-size: 12px; color: var(--muted); margin-top: 6px; letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.alarm-badge {
+  display: inline-block; margin-left: 6px; padding: 0 7px;
+  border: 1px solid var(--crimson); color: var(--crimson);
+  font-size: 11px; font-weight: 700; line-height: 1.6; letter-spacing: .04em; white-space: nowrap;
+}
+.ear-quote { font-family: var(--serif); font-size: 15.5px; line-height: 1.65; color: var(--ink); }
+.ear-by { font-size: 12px; color: var(--muted); margin-top: 4px; letter-spacing: .04em; }
+.ear-center { text-align: center; }
+.masthead-top { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.masthead-name {
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 4.05);
+  line-height: 1.02; letter-spacing: .16em; color: var(--ink); white-space: nowrap;
+  text-indent: .16em;
+}
+.stamp {
+  display: inline-block; flex: none; transform: rotate(-5deg);
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.02);
+  line-height: 1.15; color: var(--crimson);
+  border: 2px solid var(--crimson); padding: 4px 6px; letter-spacing: .1em;
+  box-shadow: inset 0 0 0 1px var(--sheet), inset 0 0 0 2px var(--crimson);
+  background: var(--sheet);
+}
+.masthead-sub {
+  margin-top: 10px; font-family: var(--sans); font-size: 10.5px; font-weight: 600;
+  letter-spacing: .34em; text-transform: uppercase; color: var(--muted);
+}
+
+/* ===== 出版日期栏：粗上细下的双线 ===== */
+.dateline-rule { height: 0; border-top: 4px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
+.dateline {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px;
+  padding: 8px 0 9px; border-bottom: 1px solid var(--rule-strong);
+  font-family: var(--num); font-size: 12px; letter-spacing: .04em; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.dateline > span:nth-child(2) { text-align: center; color: var(--ink); font-weight: 600; }
+.dateline > span:last-child { text-align: right; color: var(--crimson); font-weight: 700; }
+
+/* ===== 行情跑马灯 ===== */
+.ticker {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 14px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong);
+}
+.ticker-cell {
+  min-width: 0; padding: 11px 16px 12px; border-right: 1px solid var(--rule-strong);
+  background: var(--wash);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 -1px 0 rgba(0, 0, 0, .04);
+}
+.ticker-cell:last-child { border-right: none; }
+.ticker-label {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 700;
+  letter-spacing: .18em; color: var(--muted); text-transform: uppercase;
+}
+.ticker-value {
+  display: flex; align-items: baseline; flex-wrap: nowrap;
+  font-family: var(--num); font-weight: 700; font-size: calc(var(--fs) * 1.62);
+  line-height: 1.25; letter-spacing: -.015em; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.ticker-value.gold { color: var(--gold); }
+.ticker-value.navy { color: var(--navy); }
+.num-sym { font-size: 0.68em; font-weight: 600; margin-right: 2px; opacity: 0.85; }
+.num-int { font-weight: 700; }
+.num-dec { font-size: 0.78em; font-weight: 600; opacity: 0.86; }
+.ticker-unit {
+  font-family: var(--sans); font-size: 11px; font-weight: 500; color: var(--muted);
+  margin-left: 5px; letter-spacing: .02em; white-space: nowrap;
+}
+.ticker-sub {
+  margin-top: 2px; font-family: var(--num); font-size: 10.5px; line-height: 1.45; color: var(--muted);
+  white-space: normal; word-break: break-word;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* ===== 气象号外 ===== */
+.alarm {
+  display: flex; align-items: flex-start; gap: 16px;
+  margin-top: 18px; padding: 12px 18px;
+  border: 1px solid var(--crimson); background: var(--alarm-bg);
+}
+.alarm-tag {
+  flex: none; padding: 4px 10px; background: var(--crimson); color: #FFF9F0;
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.02); letter-spacing: .16em;
+}
+.alarm-body { flex: 1 1 auto; min-width: 0; font-size: 13px; line-height: 1.7; }
+.alarm-item + .alarm-item { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--crimson); }
+.alarm-item strong { font-family: var(--serif); color: var(--crimson); font-size: 1.08em; letter-spacing: .04em; }
+.alarm-region { color: var(--ink); font-weight: 600; }
+.alarm-time { color: var(--muted); font-size: 12px; }
+.alarm-item p { margin: 3px 0 0; color: var(--ink); }
+
+/* ===== AI 总编导读与语义高亮 ===== */
+.editor-note {
+  display: flex; align-items: baseline; gap: 14px;
+  margin-top: 22px; padding: 13px 18px;
+  background: var(--hl-pick-bg);
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  border-left: 4px solid var(--gold);
+  font-family: var(--body); font-size: calc(var(--fs) * 0.96); line-height: 1.75; color: var(--body-ink);
+}
+.en-tag {
+  flex: none; padding: 2px 9px; background: var(--gold); color: #FFFDF8;
+  font-family: var(--body); font-size: 11px; font-weight: 700; letter-spacing: .1em;
+  border-radius: 2px; white-space: nowrap;
+}
+.en-text { flex: 1 1 auto; min-width: 0; font-weight: 500; letter-spacing: .015em; }
+mark.hl-key {
+  background: linear-gradient(transparent 54%, var(--hl-key-bg) 54%);
+  color: var(--ink); font-weight: 600; padding: 0 2px; border-radius: 2px;
+}
+mark.hl-alert {
+  background: var(--hl-alert-bg); color: var(--crimson);
+  font-weight: 700; padding: 0 4px; border-radius: 2px;
+}
+.stance-pill {
+  display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 2px;
+  font-family: var(--body); font-size: 12px; font-weight: 700; letter-spacing: .06em;
+  vertical-align: 1px;
+}
+.stance-caution { background: var(--hl-alert-bg); color: var(--crimson); border: 1px solid var(--crimson); }
+.stance-positive { background: var(--hl-pos-bg); color: var(--hl-pos-ink); border: 1px solid var(--hl-pos-ink); }
+.stance-neutral { background: var(--hl-key-bg); color: var(--gold); border: 1px solid var(--gold); }
+
+.pick-row { margin-bottom: 8px; }
+.pick-badge {
+  display: inline-block; padding: 1px 8px; border-radius: 2px;
+  font-family: var(--body); font-size: 11px; font-weight: 700; letter-spacing: .1em;
+  color: #FFFDF8; background: var(--crimson);
+}
+.pick-badge.tone-alert { background: var(--crimson); }
+.pick-badge.tone-positive { background: var(--hl-pos-ink); }
+.pick-badge.tone-gold { background: var(--gold); }
+.pick-badge.tone-focus { background: var(--navy); }
+.pick-note {
+  margin: 0 0 12px; padding: 6px 12px;
+  font-family: var(--body); font-size: calc(var(--fs) * 0.86); line-height: 1.65;
+  color: var(--body-ink); background: var(--wash); border-left: 3px solid var(--navy);
+}
+.pick-note.tone-alert { border-left-color: var(--crimson); background: var(--hl-alert-bg); }
+.pick-note.tone-positive { border-left-color: var(--hl-pos-ink); background: var(--hl-pos-bg); }
+.pick-note.tone-gold { border-left-color: var(--gold); background: var(--hl-pick-bg); }
+.pick-note strong {
+  color: var(--ink); font-weight: 700; margin-right: 8px; letter-spacing: .04em;
+}
+.lead.is-picked {
+  padding: 18px 22px 18px; background: var(--hl-pick-bg);
+  border-left: 4px solid var(--navy); border-bottom: 1px solid var(--rule);
+}
+.lead.is-picked.tone-alert { border-left-color: var(--crimson); }
+.lead.is-picked.tone-positive { border-left-color: var(--hl-pos-ink); }
+.lead.is-picked.tone-gold { border-left-color: var(--gold); }
+.story.is-picked { background: var(--hl-pick-bg); }
+.brief-item.is-key {
+  background: var(--hl-pick-bg); margin: 0 -8px; padding: 10px 8px; border-radius: 2px;
+}
+.brief-badge {
+  display: inline-block; margin-right: 6px; padding: 0 5px;
+  background: var(--crimson); color: #FFFDF8; border-radius: 2px;
+  font-family: var(--body); font-size: 10.5px; font-weight: 700; letter-spacing: .06em;
+  vertical-align: 1px;
+}
+
+/* ===== 头版：非对称双栏 ===== */
+.hero { display: grid; grid-template-columns: minmax(0, 68fr) minmax(0, 32fr); margin-top: 28px; }
+.editorial { min-width: 0; padding-right: 36px; }
+.hero-right { min-width: 0; padding-left: 34px; border-left: 1px solid var(--rule-strong); }
+.editorial-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap;
+  border-bottom: 3px solid var(--rule-strong); padding-bottom: 12px; margin-bottom: 20px;
+}
+.editorial-title {
+  margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.62);
+  line-height: 1.32; letter-spacing: .015em; color: var(--ink);
+}
+.kicker-en {
+  font-family: var(--sans); font-size: 10px; font-weight: 700; letter-spacing: .2em;
+  color: var(--crimson); white-space: nowrap;
+}
+.points { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; row-gap: 22px; }
+.point { min-width: 0; }
+.point-head { margin-bottom: 7px; }
+.point-label {
+  display: inline-block; padding: 2px 9px;
+  background: var(--hl-alert-bg); color: var(--crimson);
+  border-left: 3px solid var(--crimson);
+  font-family: var(--body); font-size: 12px; font-weight: 700; letter-spacing: .06em;
+}
+.point-body {
+  font-family: var(--body); font-size: calc(var(--fs) * 0.96); line-height: 1.88;
+  color: var(--body-ink); letter-spacing: .02em; text-align: left;
+}
+.editorial-empty {
+  margin: 0; padding: 18px 0; font-family: var(--body); font-size: calc(var(--fs) * 0.98); color: var(--muted);
+}
+
+/* 研判框：双线边框 */
+.verdict {
+  margin-top: 28px; padding: 22px 26px 18px;
+  border: 4px double var(--rule-strong); background: var(--verdict-bg);
+  position: relative;
+}
+.verdict-title {
+  margin: 0 0 14px; padding-bottom: 10px; text-align: center;
+  font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.3);
+  letter-spacing: .16em; color: var(--ink); border-bottom: 1px solid var(--rule);
+}
+.verdict p {
+  margin: 0 0 14px; font-family: var(--body); font-size: calc(var(--fs) * 0.96); line-height: 1.92;
+  color: var(--body-ink); letter-spacing: .02em; text-align: left;
+}
+.verdict strong { color: var(--crimson); font-weight: 700; }
+.verdict .verdict-empty { color: var(--muted); }
+.verdict .verdict-disclaimer {
+  margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--rule);
+  font-family: var(--body); font-size: 12px; line-height: 1.68; color: var(--muted); text-align: left;
+}
+
+/* ===== 右侧栏 ===== */
+.rail-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 8px;
+  margin-bottom: 12px; padding: 8px 0;
+  border-top: 3px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong);
+}
+.rail-title {
+  margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.24);
+  line-height: 1.3; letter-spacing: .04em; color: var(--ink); white-space: nowrap;
+}
+.rail-en {
+  font-family: var(--sans); font-size: 9.5px; font-weight: 700; letter-spacing: .16em;
+  color: var(--gold); white-space: nowrap;
+}
+.hot { margin-top: 30px; }
+.brief-list, .hot-list { list-style: none; margin: 0; padding: 0; }
+.brief-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px 0; border-bottom: 1px dotted var(--rule);
+  font-family: var(--body); font-size: calc(var(--fs) * 0.9); line-height: 1.78; color: var(--body-ink);
+}
+.brief-no {
+  flex: none; min-width: 1.75em; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 0.96); line-height: 1.65; color: var(--crimson); letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.brief-text { flex: 1 1 auto; min-width: 0; text-align: left; letter-spacing: .015em; }
+.brief-tip {
+  margin-top: 14px; padding: 6px 0 6px 12px; border-left: 3px solid var(--gold);
+  font-family: var(--body); font-size: 13px; line-height: 1.75; color: var(--muted);
+}
+.brief-tip strong { color: var(--gold); margin-right: 4px; letter-spacing: .04em; }
+.hot-item {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 10px 0; border-bottom: 1px dotted var(--rule);
+}
+.hot-rank {
+  flex: none; min-width: 1.9em; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 0.92); color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.hot-item:nth-child(-n+3) .hot-rank { color: var(--crimson); }
+.hot-word {
+  flex: 1 1 auto; min-width: 0; font-family: var(--body); font-weight: 500;
+  font-size: calc(var(--fs) * 0.9); line-height: 1.62; color: var(--ink);
+}
+.hot-heat {
+  flex: none; font-family: var(--num); font-size: 10.5px; font-weight: 600; color: var(--gold);
+  white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* ===== 四个新闻版面 ===== */
+.section { margin-top: 44px; }
+.section-head {
+  display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+  padding: 10px 0; margin-bottom: 22px;
+  border-top: 3px solid var(--rule-strong); border-bottom: 1px solid var(--rule);
+}
+.folio {
+  font-family: var(--num); font-size: 11.5px; font-weight: 700; letter-spacing: .12em;
+  color: var(--crimson); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.section-title {
+  margin: 0; font-family: var(--serif); font-weight: 900; font-size: calc(var(--fs) * 1.74);
+  line-height: 1.25; letter-spacing: .04em; color: var(--ink);
+}
+.section-en {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 700; letter-spacing: .22em;
+  color: var(--gold); white-space: nowrap;
+}
+.section-tech .section-en { color: var(--navy); }
+.section-caijing .section-en { color: var(--crimson); }
+.section-indepth .section-en { color: var(--ink); }
+.section-indepth .section-head { border-top: 4px double var(--rule-strong); }
+
+.lead { padding-bottom: 22px; margin-bottom: 20px; border-bottom: 1px solid var(--rule); }
+.lead-headline {
+  margin: 0 0 14px; font-family: var(--serif); font-weight: 900;
+  font-size: calc(var(--fs) * 1.96); line-height: 1.38; letter-spacing: .005em; color: var(--ink);
+}
+.lead-summary {
+  margin: 0 0 14px; padding: 2px 0 2px 16px; border-left: 3px solid var(--rule-strong);
+  font-family: var(--body); font-size: calc(var(--fs) * 1.02);
+  line-height: 1.88; color: var(--body-ink); letter-spacing: .02em; text-align: left;
+}
+.story-meta {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap;
+  font-family: var(--num); font-size: 12px; line-height: 1.6; color: var(--muted); letter-spacing: .02em;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.read-more { color: var(--crimson); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.read-more:hover, .read-more:focus-visible { text-decoration: underline; }
+
+.news-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.story { min-width: 0; padding: 20px 28px 22px 0; border-top: 1px solid var(--rule); }
+.story:nth-child(even) { border-left: 1px solid var(--rule); padding-left: 28px; padding-right: 0; }
+.story:nth-child(odd) { padding-right: 28px; }
+.story-headline {
+  margin: 0 0 10px; font-family: var(--serif); font-weight: 700;
+  font-size: calc(var(--fs) * 1.18); line-height: 1.48; color: var(--ink);
+}
+.story-summary {
+  margin: 0 0 12px; font-family: var(--body); font-size: calc(var(--fs) * 0.94);
+  line-height: 1.85; color: var(--body-ink); letter-spacing: .015em; text-align: left;
+}
+.empty {
+  margin: 0; padding: 16px 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 14px; color: var(--muted);
+}
+
+/* ===== 封底：气象与副刊 ===== */
+.weather-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px; background: var(--rule); border: 1px solid var(--rule);
+}
+.weather-cell { min-width: 0; padding: 10px 14px 11px; background: var(--sheet); }
+.weather-label {
+  font-family: var(--sans); font-size: 10.5px; font-weight: 700; letter-spacing: .16em; color: var(--muted);
+}
+.weather-value {
+  margin-top: 2px; font-family: var(--num); font-weight: 700;
+  font-size: calc(var(--fs) * 1.12); line-height: 1.45; color: var(--ink);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.weather-cell.sun .weather-value { color: var(--gold); }
+
+.advice-block { margin-top: 18px; padding: 4px 0 4px 16px; border-left: 3px solid var(--crimson); }
+.advice-block.advice-week { border-left-color: var(--navy); }
+.advice-title {
+  margin: 0 0 6px; font-family: var(--serif); font-weight: 900;
+  font-size: calc(var(--fs) * 1.08); letter-spacing: .04em; color: var(--ink);
+}
+.advice-en {
+  margin-left: 10px; font-family: var(--sans); font-size: 9.5px; font-weight: 700;
+  letter-spacing: .18em; color: var(--muted); vertical-align: middle;
+}
+.advice-body { font-family: var(--body); font-size: calc(var(--fs) * 0.92); line-height: 1.88; color: var(--body-ink); }
+.advice-body p { margin: 0 0 3px; }
+
+.forecast-strip {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin-top: 18px;
+}
+.forecast-day { min-width: 0; padding: 10px 4px 11px; text-align: center; background: var(--sheet); font-family: var(--sans); }
+.fc-week { font-size: 11px; font-weight: 700; color: var(--crimson); letter-spacing: .06em; }
+.fc-date {
+  font-family: var(--num); font-size: 10.5px; color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+.fc-weather { margin: 4px 0 2px; font-family: var(--serif); font-weight: 700; font-size: calc(var(--fs) * 0.98); color: var(--ink); }
+.fc-temp {
+  font-family: var(--num); font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+.quote-box {
+  max-width: 760px; margin: 30px auto 4px; padding: 20px 24px; text-align: center;
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+}
+.quote-orn { font-family: var(--serif); font-size: 19px; line-height: 1; color: var(--gold); margin-bottom: 8px; }
+.quote-title {
+  margin: 0 0 10px; text-indent: .34em; font-family: var(--serif); font-weight: 900;
+  font-size: calc(var(--fs) * 1.12); letter-spacing: .34em; color: var(--crimson);
+}
+.quote-text {
+  margin: 0 0 8px; font-family: var(--serif); font-style: normal;
+  font-size: calc(var(--fs) * 1.4); line-height: 1.72; color: var(--ink);
+}
+.quote-by { font-family: var(--sans); font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+
+/* ===== 版权栏 ===== */
+.colophon {
+  margin-top: 34px; padding: 14px 0 6px;
+  border-top: 4px double var(--rule-strong); border-bottom: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 11px; line-height: 1.85; color: var(--muted); text-align: center;
+}
+.colophon strong { color: var(--ink); }
+.colophon > div + div { margin-top: 2px; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 980px) {
+  .sheet { margin: 16px auto 26px; padding: 26px 26px 22px; }
+  .hero { grid-template-columns: 1fr; }
+  .editorial { padding-right: 0; padding-bottom: 22px; border-bottom: 3px double var(--rule-strong); }
+  .hero-right { padding-left: 0; padding-top: 22px; border-left: none; }
+  .masthead-name { font-size: calc(var(--fs) * 3.4); }
+}
+
+@media (max-width: 768px) {
+  html { scroll-padding-top: 100px; }
+  body { font-size: max(16px, var(--fs)); overflow-x: hidden; }
+  .sheet {
+    width: 100%; max-width: 100%; margin: 0; padding: 20px 18px 22px;
+    border-left: none; border-right: none;
+  }
+  .nav-inner { padding: 7px 12px; flex-wrap: wrap; gap: 6px 10px; }
+  .nav-brand { display: none; }
+  .nav-links { order: 1; flex: 1 1 100%; width: 100%; font-size: 12px; padding-bottom: 1px; }
+  .nav-controls { order: 2; flex: 1 1 100%; width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
+  #archiveSelect { max-width: 150px; flex: 1 1 120px; }
+  .masthead { grid-template-columns: 1fr; gap: 14px; text-align: center; padding-bottom: 12px; }
+  .ear, .ear-right { text-align: center; }
+  .ear-weather { justify-content: center; }
+  .ear-left, .ear-right { padding: 10px 0; border-top: 1px solid var(--rule); }
+  .ear-right { border-bottom: 1px solid var(--rule); }
+  .masthead-name { font-size: calc(var(--fs) * 2.45); letter-spacing: .1em; text-indent: .1em; }
+  .stamp { font-size: calc(var(--fs) * 0.86); padding: 3px 5px; }
+  .masthead-sub { letter-spacing: .17em; font-size: 10px; }
+  .dateline { grid-template-columns: 1fr; gap: 2px; text-align: center; font-size: 12px; }
+  .dateline > span:nth-child(2), .dateline > span:last-child { text-align: center; }
+  .ticker { grid-template-columns: 1fr 1fr; }
+  .ticker-cell { padding: 10px 12px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .ticker-cell:nth-child(even) { border-right: none; }
+  .ticker-cell:nth-child(n+3) { border-bottom: none; }
+  .ticker-value { font-size: calc(var(--fs) * 1.25); white-space: normal; }
+  .ticker-sub { white-space: normal; }
+  .alarm { flex-direction: column; gap: 8px; padding: 12px 14px; }
+  .hero { margin-top: 20px; }
+  .editorial { padding-bottom: 20px; }
+  .editorial-title { font-size: calc(var(--fs) * 1.4); }
+  .editor-note { flex-direction: column; gap: 6px; padding: 12px 14px; font-size: calc(var(--fs) * 0.94); }
+  .points { grid-template-columns: 1fr; row-gap: 16px; }
+  .point { padding-bottom: 14px; border-bottom: 1px dotted var(--rule); }
+  .point:last-child { padding-bottom: 0; border-bottom: none; }
+  .point-body { font-size: calc(var(--fs) * 0.98); line-height: 1.86; }
+  .verdict { padding: 18px 16px 14px; }
+  .hero-right { padding-top: 20px; }
+  .section { margin-top: 34px; }
+  .section-head { gap: 4px 10px; margin-bottom: 18px; }
+  .section-title { font-size: calc(var(--fs) * 1.46); }
+  .lead-headline { font-size: calc(var(--fs) * 1.5); }
+  .lead-summary { font-size: calc(var(--fs) * 0.98); padding-left: 13px; }
+  .lead.is-picked { padding: 14px 14px; }
+  .news-grid { grid-template-columns: 1fr; }
+  .story, .story:nth-child(even), .story:nth-child(odd) {
+    padding: 18px 0; border-left: none; border-top: 1px solid var(--rule);
+  }
+  .story.is-picked { padding: 16px 12px; border-left: 3px solid var(--navy); }
+  .story.is-picked.tone-alert { border-left-color: var(--crimson); }
+  .story.is-picked.tone-positive { border-left-color: var(--hl-pos-ink); }
+  .story.is-picked.tone-gold { border-left-color: var(--gold); }
+  .story-headline { font-size: calc(var(--fs) * 1.14); }
+  .story-summary { font-size: calc(var(--fs) * 0.96); line-height: 1.84; }
+  .weather-grid { grid-template-columns: 1fr 1fr; }
+  .forecast-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .quote-box { padding: 16px 8px; }
+  .quote-text { font-size: calc(var(--fs) * 1.22); }
+  .colophon { font-size: 10.5px; }
+}
+
+@media (max-width: 380px) {
+  .forecast-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ticker-value { font-size: calc(var(--fs) * 1.14); }
+}
+
+/* ===== 打印 ===== */
+@media print {
+  html, html[data-theme="night"] {
+    --paper-bg: #FFFFFF; --sheet: #FFFFFF; --ink: #000000; --muted: #333333;
+    --rule: #BBBBBB; --rule-strong: #000000; --crimson: #A62622; --gold: #7A560F; --navy: #1E4368;
+    --alarm-bg: #FFFFFF; --wash: #FFFFFF; --verdict-bg: #FFFFFF; --hot-bg: #FFFFFF;
+  }
+  .navbar, .no-print { display: none !important; }
+  html, body { background: #FFFFFF !important; background-image: none !important; overflow: visible !important; }
+  body { font-size: 10.5pt; color: #000; }
+  .sheet { max-width: none; width: auto; margin: 0; padding: 0; border: none; box-shadow: none; background: #FFFFFF !important; }
+  .lead, .story, .verdict, .quote-box, .weather-grid, .ticker, .forecast-strip, .section-head { break-inside: avoid; page-break-inside: avoid; }
+  .hero { grid-template-columns: 68fr 32fr; }
+  a.read-more { color: #000 !important; text-decoration: none !important; }
+  .ticker-cell { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<nav class="navbar no-print" aria-label="版面导航">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#front" aria-label="每日新闻">每日新闻</a>
+    <div class="nav-links" role="navigation" aria-label="版面跳转">
+      <a href="#front">头版研判</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#brief">60秒简报</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#world">国际</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#tech">科技</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#caijing">财经</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#indepth">深度</a><span class="nav-dot" aria-hidden="true">·</span>
+      <a href="#almanac">气象行情</a>
+    </div>
+    <div class="nav-controls no-print">
+      <label class="archive-wrap"><span class="sr-only">往期回顾</span>
+        <select id="archiveSelect" aria-label="选择往期版面" disabled><option value="">往期回顾</option></select>
+      </label>
+      <button type="button" id="themeToggle" class="nav-btn" aria-label="切换纸面或夜间模式" aria-pressed="false">夜读</button>
+      <span class="font-group" role="group" aria-label="字号切换">
+        <button type="button" class="font-btn" data-font-set="sm" aria-pressed="false">小</button>
+        <button type="button" class="font-btn is-active" data-font-set="md" aria-pressed="true">中</button>
+        <button type="button" class="font-btn" data-font-set="lg" aria-pressed="false">大</button>
+      </span>
+    </div>
+  </div>
+</nav>
+<div class="sheet">
+<header class="masthead">
+  <div class="ear ear-left">
+    <div class="ear-label">今日天气 · 深圳</div>
+    <div class="ear-weather"><span class="ear-temp">14<span class="ear-temp-unit">℃</span></span><span class="ear-desc">晴<br>11℃ ~ 17℃</span></div>
+    <div class="ear-meta">AQI 86 · 良</div>
+  </div>
+  <div class="ear ear-center">
+    <div class="masthead-top"><span class="masthead-name">每 日 新 闻</span><span class="stamp" aria-label="早报">早报</span></div>
+    <div class="masthead-sub">THE DAILY CHRONICLE · 每日早报</div>
+  </div>
+  <div class="ear ear-right">
+    <div class="ear-label">每日一言</div>
+    <div class="ear-quote">“都说人生苦短，那猫狗这些动物的一生呢？凡是生命皆有自己的感受，人有悲欢离合，动物也有喜怒…”</div>
+  </div>
+</header>
+<div class="dateline-rule" aria-hidden="true"></div>
+<div class="dateline"><span>2027年01月02日 星期六 · 农历丙午年十一月廿五</span><span>深圳 · 每日 09:00 准时出刊</span><span>第 9 期 · 共 39 篇精选</span></div>
+<section class="ticker" aria-label="行情速览">
+  <div class="ticker-cell"><div class="ticker-label">国内金价</div><div class="ticker-value gold"><span class="num-sym">¥</span><span class="num-int">768</span><span class="num-dec">.36</span><span class="ticker-unit">元/克</span></div><div class="ticker-sub">Au99.99 · 上金所 · 2026-12-31 15:45:00</div></div>
+  <div class="ticker-cell"><div class="ticker-label">国际金价</div><div class="ticker-value gold"><span class="num-sym">$</span><span class="num-int">3,577</span><span class="num-dec">.63</span><span class="ticker-unit">/盎司</span></div><div class="ticker-sub">XAU · 2026-12-31 15:45:00</div></div>
+  <div class="ticker-cell"><div class="ticker-label">比特币</div><div class="ticker-value navy"><span class="num-sym">$</span><span class="num-int">46,755</span><span class="num-dec">.91</span><span class="ticker-unit">/枚</span></div><div class="ticker-sub">≈ ¥311,127.85 · 2027-01-02 09:00</div></div>
+  <div class="ticker-cell"><div class="ticker-label">美元兑人民币</div><div class="ticker-value navy"><span class="num-int">6</span><span class="num-dec">.6543</span><span class="ticker-unit">CNY</span></div><div class="ticker-sub">USD/CNY · 1 美元兑人民币</div></div>
+</section>
+<main id="main">
+<section class="hero" id="front">
+  <div class="editorial" id="editorial">
+    <div class="editorial-head"><h2 class="editorial-title">头版社论 · 今日资讯 AI 深度研判</h2><span class="kicker-en">FRONT PAGE · EDITORIAL</span></div>
+    <div class="points">
+      <div class="point"><div class="point-head"><span class="point-label">热点焦点</span></div><div class="point-body">特朗普下令对伊朗发动大规模空袭，引爆全网关注，<mark class="hl-key">搜索热度指数13,362,130</mark>，德黑兰爆炸热度亦达12,090,555。美以联合打击预计<mark class="hl-key">持续3至7天</mark>，美军出动B-1轰炸机，伊朗已关闭领空并导弹反击。中东冲突骤然升级，将<mark class="hl-alert">重挫全球风险偏好</mark>，推升能源与航运市场波动。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">政策动向</span></div><div class="point-body">新版国家医保药品目录于2027年1月1日正式实施，此前高达129万元的<mark class="hl-key">CAR-T抗癌针首进医保</mark>。该药物纳入后<mark class="hl-key">降价超100万元</mark>，相关词条搜索热度指数8,104,541，上海已迎来首批获益患者。此举大幅减轻重症家庭医疗负担，同时加速创新药以价换量，推动国内生物医药产业商业化落地。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">国际局势</span></div><div class="point-body">中东战火外溢与美国内政撕裂同步加剧，美以袭击伊朗马什哈德地堡已致<mark class="hl-key">2人死亡、20人受伤</mark>，伊拉克巴格达亦传出爆炸声。美国国会民主党领袖称将动用宪法工具制约特朗普，众议员宣布1月3日<mark class="hl-key">提交弹劾条款</mark>。地缘失控与美政局动荡叠加，<mark class="hl-alert">中东能源设施遇袭风险</mark>正成全球大宗商品最大隐患。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">科技动向</span></div><div class="point-body">SpaceX发布<mark class="hl-key">Grok 5 Beta模型</mark>，用22万张英伟达GPU训练11天，单项任务成本仅为Opus 5.6的27%。特斯拉同步推出第三代人形机器人，实现纯视觉无遥控作业，预计<mark class="hl-key">2027年底交付</mark>。大模型降本叠加具身智能突破，将倒逼AI与机器人产业链加速商用。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">财经市场</span></div><div class="point-body">铜关税与伊朗局势引爆美债抛售，10年期收益率单日飙升11基点<mark class="hl-key">逼近5.2%</mark>，30年期报5.58%创1999年来年末新高。国内2026年A股分红回购<mark class="hl-key">达2.71万亿元</mark>，已发年报预告公司预喜率76.47%。美债高利率<mark class="hl-alert">压制全球成长股估值</mark>，A股高分红则强化底部防线。</div></div>
+      <div class="point"><div class="point-head"><span class="point-label">黄金汇率</span></div><div class="point-body">国际金价（XAU）现报<mark class="hl-key">3,577.63美元/盎司</mark>，上金所Au99.99国内金价报<mark class="hl-key">768.36元/克</mark>。汇率方面，现报<mark class="hl-key">1美元兑6.6543人民币</mark>。中东战事升级推高黄金避险配置价值，但高位震荡风险犹存，汇率企稳则有助于节降居民换汇及进口成本。</div></div>
+    </div>
+    <aside class="verdict" role="note" aria-label="局势研判">
+      <div class="verdict-title">局势研判 · AI 判断</div>
+      <p><strong>局势研判：</strong>开年全球市场正步入<mark class="hl-key">地缘冲突与科技突破并存</mark>的分化格局。当前主线逻辑在于，美以空袭伊朗叠加精炼铜阶梯关税，正重新推升通胀担忧。这种担忧直接引爆美债抛售，将10年期收益率推近5.2%，同步抬升黄金避险溢价并压制风险资产估值。反观产业端，Grok 5降本、第三代擎天柱亮相及A股2.71万亿元分红回购，仍在为市场提供结构性支撑。几条线索中，<mark class="hl-key">美以持续打击伊朗</mark>最为关键，因其一旦引爆<mark class="hl-alert">中东能源设施遇袭风险</mark>，将全面放大通胀与流动性压力。</p>
+      <p><strong>AI判断：</strong><span class="stance-pill stance-caution">偏谨慎</span>综合现有数据，短期对全球风险资产整体持<mark class="hl-alert">偏谨慎</mark>立场。核心理由在于，美以对伊朗空袭预计持续3至7天，叠加10年期美债收益率逼近5.2%，地缘避险与高利率将双重压制风险偏好。尽管AI降本、机器人进展及A股2.71万亿元分红夯实了结构性底气，但短期难以完全对冲外部冲击。后续需紧盯两大信号：一是<mark class="hl-key">未来数天伊朗反击规模</mark>及能源设施安危，二是<mark class="hl-key">1月3日美众院弹劾进展</mark>对白宫决策的牵制。主要风险是中东战事外溢引发通胀担忧升温，以及美债收益率继续上行与金价高位回撤。</p>
+      <p class="verdict-disclaimer">免责声明：以上为 AI 基于当日公开资讯的推断与观点，仅供参考，不构成投资或决策建议，非既定事实。</p>
+    </aside>
+  </div>
+  <aside class="hero-right">
+    <section class="sixty" id="brief">
+      <div class="rail-head"><h3 class="rail-title">六十秒读懂世界</h3><span class="rail-en">SIXTY-SECOND BRIEFING</span></div>
+      <ol class="brief-list">
+        <li class="brief-item"><span class="brief-no">01</span><span class="brief-text">中秋假日期间全国大部地区气象条件较为适宜，9 月底前华西至黄淮江淮有持续降雨</span></li>
+        <li class="brief-item"><span class="brief-no">02</span><span class="brief-text">全国铁路中秋国庆假期预计发送旅客 2.84 亿人次，日均计划开行旅客列车约 1.3 万列</span></li>
+        <li class="brief-item"><span class="brief-no">03</span><span class="brief-text">央行：9 月 28 日至 10 月 8 日开展隔夜逆回购操作，每日不超过 10000 亿元，呵护跨节资金需求</span></li>
+        <li class="brief-item"><span class="brief-no">04</span><span class="brief-text">三部门：2025 年中国对外直接投资流量 2135.8 亿美元，比上年增长 11.1%</span></li>
+        <li class="brief-item"><span class="brief-no">05</span><span class="brief-text">我国接受过高等教育的人口达 2.7 亿；“双一流” 高校本科未来四年扩招 7.6 万人</span></li>
+        <li class="brief-item"><span class="brief-no">06</span><span class="brief-text">教育部：对标科技发展、国家战略急需优化高校学科专业设置</span></li>
+        <li class="brief-item"><span class="brief-no">07</span><span class="brief-text">苹果出手限制 “摇一摇” 广告：可自主关闭权限，仅国区开放，网友：这波确实苹果良心</span></li>
+        <li class="brief-item"><span class="brief-no">08</span><span class="brief-text">亚运会第 4 日奖牌榜：中国单日狂揽 16 金碾压日韩，累计 48 金 20 银 10 铜一骑绝尘</span></li>
+        <li class="brief-item"><span class="brief-no">09</span><span class="brief-text">2026《财富》中国 40 位 40 岁以下商界精英榜公布：36 岁宇树科技王兴兴、33 岁月之暗面杨植麟、39 岁张雪机车张雪等入选</span></li>
+        <li class="brief-item"><span class="brief-no">10</span><span class="brief-text">经合组织将 2026 年全球经济增速预期由 6 月份估算的 2.8% 上调至 2.9%</span></li>
+        <li class="brief-item"><span class="brief-no">11</span><span class="brief-text">马斯克预测未来世界：20 年后可能有 1000 亿台人形机器人，未来全民高收入</span></li>
+        <li class="brief-item"><span class="brief-no">12</span><span class="brief-text">韩国 7 月出生人口超 2.4 万人，创 2019 年以来同月新高</span></li>
+        <li class="brief-item"><span class="brief-no">13</span><span class="brief-text">特朗普下令要求美国所有官方文件，把人工智能改为 “超级智能”，称人工智能这一叫法低估它了</span></li>
+        <li class="brief-item"><span class="brief-no">14</span><span class="brief-text">美国能源部耗资 2.15 亿美元资助一项竞赛，力图在 2028 年前建成量子计算机</span></li>
+        <li class="brief-item"><span class="brief-no">15</span><span class="brief-text">特朗普在联大发言，预测美伊或在 11 月美国国会中期选举后达成协议</span></li>
+      </ol>
+      <div class="brief-tip"><strong>今日小贴士</strong> 不必羡慕别人的高光时刻，默默扎根持续前行，你走过的每一步都在塑造更好的自己</div>
+    </section>
+    <section class="hot" id="hot">
+      <div class="rail-head"><h3 class="rail-title">全网热榜风向标</h3><span class="rail-en">TRENDING NOW</span></div>
+      <ol class="hot-list">
+        <li class="hot-item"><span class="hot-rank">01</span><span class="hot-word">伊朗首都德黑兰发生爆炸</span><span class="hot-heat">热度 12,090,555</span></li>
+        <li class="hot-item"><span class="hot-rank">02</span><span class="hot-word">129万抗癌针纳入医保后降价超100万</span><span class="hot-heat">热度 8,104,541</span></li>
+        <li class="hot-item"><span class="hot-rank">03</span><span class="hot-word">满怀热爱期许 追逐荣光梦想</span><span class="hot-heat">热度 10,939,987</span></li>
+        <li class="hot-item"><span class="hot-rank">04</span><span class="hot-word">特朗普下令对伊朗发动大规模空袭</span><span class="hot-heat">热度 13,362,130</span></li>
+        <li class="hot-item"><span class="hot-rank">05</span><span class="hot-word">国足终于不是养老院了</span><span class="hot-heat">热度 2,981,494</span></li>
+        <li class="hot-item"><span class="hot-rank">06</span><span class="hot-word">跨年晚会纯AI零真人</span><span class="hot-heat">热度 1,808,367</span></li>
+        <li class="hot-item"><span class="hot-rank">07</span><span class="hot-word">伊朗称美以袭击招致毁灭性回应</span><span class="hot-heat">热度 9,898,909</span></li>
+        <li class="hot-item"><span class="hot-rank">08</span><span class="hot-word">专家：台湾地区绝无“单独海域主权”</span><span class="hot-heat">热度 1,636,278</span></li>
+        <li class="hot-item"><span class="hot-rank">09</span><span class="hot-word">古巴：遭美军空袭企业装备仅用于防御</span><span class="hot-heat">热度 1,480,566</span></li>
+        <li class="hot-item"><span class="hot-rank">10</span><span class="hot-word">以色列试图刺杀伊朗最高领袖</span><span class="hot-heat">热度 8,956,903</span></li>
+      </ol>
+    </section>
+  </aside>
+</section>
+<section class="section section-world" id="world">
+  <header class="section-head"><span class="folio">第 02 版 ·</span><h2 class="section-title">国际视界</h2><span class="section-en">WORLD</span></header>
+  <article class="lead">
+    <h3 class="lead-headline">特朗普宣布对伊朗发动新一轮打击</h3>
+    <p class="lead-summary">新华社华盛顿1月1日电(记者黄强 徐剑梅)美国总统特朗普1日在社交媒体发文说，美国对伊朗发动了导弹、无人机等袭击。他威胁称，伊朗如果报复，其能源设施和基础设施将被摧毁。</p>
+    <div class="story-meta"><span class="story-byline">中新网 · 01-02 08:48</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">美媒称伊朗最高领袖位于马什哈德的地堡遭袭</h4>
+      <p class="story-summary">美国《纽约时报》1月1日报道称，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 08:40</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758817.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美以袭击伊朗马什哈德造成2人死亡</h4>
+      <p class="story-summary">当地时间2日凌晨，美以袭击伊朗马什哈德造成2人死亡，20人受伤。袭击现场清理工作正在进行，仍然有人员被困在废墟下。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 08:36</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758816.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美媒：美以对伊朗军事打击将持续数天</h4>
+      <p class="story-summary">新华社华盛顿1月1日电(记者黄强 徐剑梅)据美国有线电视新闻网1日报道，多名消息人士说，美以联合军事打击伊朗预计将是一场持续数天的行动。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 08:15</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国国会民主党领袖称将动用一切宪法工具制约特朗普</h4>
+      <p class="story-summary">新华社快讯：美国国会参议院民主党领袖查克·舒默称，参议院民主党将动用一切可用的宪法工具来制约总统特朗普。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 08:14</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758813.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">伊拉克首都巴格达传出爆炸声</h4>
+      <p class="story-summary">新华社巴格达1月2日电(记者王泽宇 李军)据伊拉克媒体2日凌晨报道，伊拉克首都巴格达传出爆炸声。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 08:12</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">以军证实与美军对伊朗发起联合军事打击</h4>
+      <p class="story-summary">新华社耶路撒冷1月2日电(记者庞昕熠 黄耀漫)以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 07:42</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758810.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">消息称以色列试图刺杀伊朗最高领袖</h4>
+      <p class="story-summary">当地时间2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。</p>
+      <div class="story-meta"><span class="story-byline">中新网 · 01-02 07:26</span><a class="read-more" href="https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美以发动新一轮模空袭，预计将持续数天，伊朗最高领袖地堡遭打击，伊军方：将给“历史性的、难以忘记的教训”</h4>
+      <p class="story-summary">据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 此次空袭发生在特朗普周五与国家安全团队会面之后，距离民主党控制的新一届国会宣誓就职不到48小时。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-02 06:56</span><a class="read-more" href="https://wallstreetcn.com/articles/3789384" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国四家情报机构负责人致信国会：古巴无人机能力增强，但项目现状难以评估</h4>
+      <p class="story-summary">信中称，过去几个月，情报机构已就古巴发展无人技术的意图及相关进展向决策者和国会情报委员会作简报。但这封信并未表明美方评估认定古巴构成迫在眉睫的威胁。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-02 04:38</span><a class="read-more" href="https://wallstreetcn.com/articles/3789382" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section section-tech" id="tech">
+  <header class="section-head"><span class="folio">第 03 版 ·</span><h2 class="section-title">科技前沿</h2><span class="section-en">TECH &amp; AI</span></header>
+  <article class="lead">
+    <h3 class="lead-headline">马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身&quot;AI四强&quot;</h3>
+    <p class="lead-summary">SpaceX发布全新模型Grok 5 Beta。该模型用22万张英伟达GPU耗时11天训练而成，在火箭导航控制与特斯拉固件测试中创下新高，综合评分跻身第一梯队。同时，其单项任务平均成本约为Opus 5.6的27%。知名投资人Gavin Baker表示，Grok 5的入局意味着2027年AI前沿领域将进入“四强争霸”的新格局。</p>
+    <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-01 13:49</span><a class="read-more" href="https://wallstreetcn.com/articles/3789368" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”</h4>
+      <p class="story-summary">2026年跨年夜，特斯拉发布第三代擎天柱（Optimus Gen 3）实机演示，展示其纯视觉、无远程操控下踢球、抬沙发及分拣杂货的能力。知名博主盛赞其“肌腱般运动的手部是目前最像人手的设计”，但“无遥操作”声明仍引发网友关于“人穿皮套”的激烈争论。网友称：“看起来像穿着戏服的人类在踢足球，太不真实了！”</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-01 11:25</span><a class="read-more" href="https://wallstreetcn.com/articles/3789360" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平</h4>
+      <p class="story-summary">美国铜关税与伊朗局势推高通胀担忧，2026年最后一个交易日，10年期美债收益率单日飙升11基点，全年累计上涨103个基点。2年期收益率全年上涨151.25个基点。30年期美债收益率报5.58%，创1999年以来最高年末水平。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-01 09:36</span><a class="read-more" href="https://wallstreetcn.com/articles/3789356" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">苹果刀法再现？iOS 27.4 Beta 代码显示 iPhone 18 标准版 / 18e 可能砍掉相机控制按钮电容触控功能</h4>
+      <p class="story-summary">消息源 @itspdfu 在挖掘苹果 iOS 27.4 Beta 首个测试版固件时，发现苹果悄悄为相机控制按钮（Camera Control）新增一项检测代码，会在应用尝试为相机控制按钮添加自定义控制功能之前，先检查该按钮是否支持触控感应。作为参考，iOS 27.3 仅检查设备是否配备相机控制按钮，并不进一步判断其是否具备电容触控能力。 IT之家获悉，早期有消息称苹果 iPhone 18 Pro 系列手机将取消相机控制按钮的电容触控功能，然而最终相应机型并未砍掉此类配置。</p>
+      <div class="story-meta"><span class="story-byline">IT之家 · 01-02 08:58</span><a class="read-more" href="https://www.ithome.com/1/050/863.htm" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发</h4>
+      <p class="story-summary">能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。 北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究与 SpaceX 存在竞争关系的 AI，SpaceX 也不会对模型加以限制。“重要的是，Grok 5 在帮助大家开展 AI 和超级智能（SI）研发方面，丝毫没有被刻意削弱，而且这方面的成绩位居全球第一。特斯拉开放了所有专利，SpaceX 甚至愿意为与自己直接竞争的卫星星座提供发射服务。</p>
+      <div class="story-meta"><span class="story-byline">IT之家 · 01-02 08:45</span><a class="read-more" href="https://www.ithome.com/1/050/862.htm" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">长安汽车 2026 年交付 255.39 万辆，新能源、海外全年销量同比双增长、均突破 100 万</h4>
+      <p class="story-summary">长安汽车昨晚（1 日）宣布，长安汽车 2026 年交付 255.39 万辆，新能源、海外全年销量双双突破 100 万，同比实现双增长。</p>
+      <div class="story-meta"><span class="story-byline">IT之家 · 01-02 08:45</span><a class="read-more" href="https://www.ithome.com/1/050/861.htm" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">微软加码 Linux 开源生态：Hyper-V 与 Azure 内核维护者从 3 人扩编至 9 人</h4>
+      <p class="story-summary">据外媒 phoronix 报道，微软于当地时间 12 月 16 日提交了面向 Linux 7.5 的 Hyper-V 内核更新，除了常规代码调整外，还涉及 Hyper-V / Azure 核心代码及相关驱动的人员编制调整。 具体来看，此次调整中负责 Hyper-V 和 Azure 的内核维护人员数量从原来的 3 人增加至 9 人，接近原来的 3 倍。不过相关提交声明中并未详细说明扩充团队的具体原因。</p>
+      <div class="story-meta"><span class="story-byline">IT之家 · 01-02 08:42</span><a class="read-more" href="https://www.ithome.com/1/050/860.htm" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站</h4>
+      <p class="story-summary">据外媒 insider-gaming 昨日（1 月 1 日）报道，《逃离塔科夫》（Escape from Tarkov）单人游戏模组项目 Single Player Tarkov（SPT）遭遇法律纠纷。项目团队在其私人 Discord 服务器发布公告，决定将于 2027 年 1 月 14 日关闭模组网站。</p>
+      <div class="story-meta"><span class="story-byline">IT之家 · 01-02 08:32</span><a class="read-more" href="https://www.ithome.com/1/050/859.htm" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">CPU 直冲 1702MHz：玩家超频任天堂 Switch 2，PC 版《GTA 4》跑出 2K 60 帧</h4>
+      <p class="story-summary">据外媒 Wccftech 报道，任天堂 Switch 2 自制软件社区再添新成果。2027 年 1 月 1 日，主机改装爱好者 naga 在 GitHub 上发布超频工具 Ounce-clk，可将 Switch 2 的 CPU、GPU 和内存频率分别拉高至 1702MHz、1389MHz 和 3750MHz。</p>
+      <div class="story-meta"><span class="story-byline">IT之家 · 01-02 08:15</span><a class="read-more" href="https://www.ithome.com/1/050/857.htm" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section section-caijing" id="caijing">
+  <header class="section-head"><span class="folio">第 04 版 ·</span><h2 class="section-title">财经纵横</h2><span class="section-en">FINANCE</span></header>
+  <article class="lead">
+    <h3 class="lead-headline">特斯拉暗盘股价大涨 第三代人形机器人重磅亮相 马斯克预计将于2027年底交付</h3>
+    <p class="lead-summary">1月1日，特斯拉股价暗盘大涨，截至发稿，涨超2%，报394.019美元/股。 据券商中国报道，当地时间2026年12月31日（周四），特斯拉正式发布第三代人形机器人Optimus Gen 3（V3）的首支官方演示视频。特斯拉强调，演示中所有动作均由机器人依靠机载摄像头与本地AI算力自主完成，全程无人工远程操控。 视频展示了两台机器人户外1对1足球对抗、攀爬泥泞斜坡、双机协同搬运三人座沙发，以及在“Optimus Academy”训练场进行货架分拣和掉落物自主纠错拾取等复杂动作。</p>
+    <div class="story-meta"><span class="story-byline">21世纪经济报道 · 01-02 08:47</span><a class="read-more" href="https://finance.eastmoney.com/news/1345,202701023969930717.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">美以伊局势一文速览：美以重启对伊朗大规模空袭 美军出动B-1远程轰炸机 袭击将持续3至7天 伊朗展开毁灭性且果断的回击</h4>
+      <p class="story-summary">当地时间2日凌晨，伊朗多地传出爆炸声。随后，美国总统特朗普、以色列国防军发言人先后证实，美以军队对伊朗发起联合军事打击。 特朗普证实对伊朗发动新一轮军事打击 美国总统特朗普声明称，美国动用导弹、航空力量和无人机，对伊朗发动了袭击，其规模在现代军事史上实属罕见。 以美打击行动首轮目标为伊军事资产 以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。 声明称，以美已重启对伊朗的打击行动，首轮目标是伊朗境内的军事资产，包括军事指挥官、导弹发射阵地以及位于伊朗中部和西部的防空系统。</p>
+      <div class="story-meta"><span class="story-byline">中国新闻网 · 01-02 08:31</span><a class="read-more" href="https://finance.eastmoney.com/news/1345,202701023969929292.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美众议员说将提交针对特朗普的弹劾条款</h4>
+      <p class="story-summary">美国众议员康纳1日在社交媒体发文说，正与众议员安杰拉·冈萨雷斯-托雷斯合作，后者将于1月3日提交针对美国总统特朗普的弹劾条款。</p>
+      <div class="story-meta"><span class="story-byline">新华社 · 01-02 08:30</span><a class="read-more" href="https://finance.eastmoney.com/news/1345,202701023969927770.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">2026年A股分红融资画像：分红回购连续2年超2.7万亿元 1.16万亿元股权融资更“硬”</h4>
+      <p class="story-summary">2026年，是“十五五”开局之年，也是资本市场顶层设计落子最密的一年。3月，“十五五”规划纲要获批，“加快建设金融强国”单独成节，资本市场投融资综合改革被写入其中；9月，《金融强国建设“十五五”规划》出台，成为首部以“金融强国”命名的国家级专项规划。政策框架既定，A股市场的投融资格局正在重塑。 分红回购：连续2年超2.7万亿元 作为稳市的重要抓手，上市公司对投资者回报（分红、回购等）的重视程度持续提升。据Wind统计口径，A股上市公司2026年分红回购总额达到2.71万亿元，连续2年超过2.7万亿元。</p>
+      <div class="story-meta"><span class="story-byline">数据宝 · 01-02 07:33</span><a class="read-more" href="https://stock.eastmoney.com/news/11134,202701023969920153.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">伊朗武装部队已向敌方目标发射导弹</h4>
+      <p class="story-summary">当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。 伊朗卫生部当天凌晨表示，全国所有医院及医疗中心均已进入高度戒备状态。各医科大学负责确保其下属医疗机构在人员、药品及医疗设备方面做好充分准备，并保障医疗服务持续开展。目前，整个医疗卫生系统正全力以赴为公众提供服务。</p>
+      <div class="story-meta"><span class="story-byline">央视新闻 · 01-02 07:13</span><a class="read-more" href="https://finance.eastmoney.com/news/1351,202701023969917028.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">1月“金股”出炉！这些股票被看好 2只标的关注度最高</h4>
+      <p class="story-summary">数据显示，截至中国证券报记者发稿时，已有90只标的入围券商2027年1月“金股”组合。从推荐频次看，美的集团、恒立液压2只标的关注度最高。 展望A股2027年开年走势，业内人士预计，行情或以震荡筑底及结构性修复为主，考虑到险资及公募基金的配置意愿有望边际改善，掣肘“春季躁动”行情的因素将进一步减弱；港股近期尽管有所反弹，但压制市场表现的因素尚未缓解，预计短期或仍呈震荡筑底走势。</p>
+      <div class="story-meta"><span class="story-byline">中国证券报 · 01-02 04:07</span><a class="read-more" href="https://stock.eastmoney.com/news/11134,202701013969884051.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">A股业绩利好！多家公司2026年业绩表现不俗 最高预增340%</h4>
+      <p class="story-summary">A股2026年全年业绩预告陆续披露，上市公司全年经营成果逐步浮出水面。 近日，亿纬锂能、明阳电气等多家公司披露2026年全年业绩预告。其中，羲禾科技此前在上市公告书中披露，预计2026年度营业收入同比增长252.61%至330.97%；归属于母公司所有者的净利润同比增长260%至340%，净利润增幅上限暂时居首。 数据显示，截至2027年1月1日，A股共有17家上市公司披露2026年全年业绩预告，13家预喜，预喜比例约为76.47%。</p>
+      <div class="story-meta"><span class="story-byline">中国证券报 · 01-02 03:22</span><a class="read-more" href="https://stock.eastmoney.com/news/11134,202701013969893266.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故</h4>
+      <p class="story-summary">当地时间周五，纽约州《负责任人工智能安全与教育法案》(RAISE Act)正式生效，要求在该州运营的前沿AI模型开发商在发生重大安全事故后72小时内向州政府报告，并在发布新模型或对现有模型进行重大修改时公布透明度报告。 这项法律是美国州级政府较早针对前沿AI模型制定的安全监管措施之一。纽约州州长凯西·霍楚尔当天表示，开发全球最强大的技术，也意味着企业有责任保护公众安全，并在发生严重问题时及时披露。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 01-02 02:31</span><a class="read-more" href="https://finance.eastmoney.com/news/1354,202701023969902848.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">两大汇丰首席研判！2027年全球与中国经济展望来了</h4>
+      <p class="story-summary">日前，汇丰发布2027年经济展望，预计全球经济增速将在2027年和2028年基本保持稳定。继2026年展现出韧性后，全球经济的增长动能有望逐步拓宽。 汇丰方面预计，人工智能领域的投资将继续为全球经济增长提供支撑，居民实际购买力改善也有望提振消费，使增长动力更加均衡。 对于中国来说，2027年是“十五五”规划深入实施的重要一年。汇丰预计，宏观经济政策将保持连续性和稳定性，“扩大内需、提高投资效率、加快培育新质生产力仍将是政策重点。”</p>
+      <div class="story-meta"><span class="story-byline">券商中国 · 01-02 02:20</span><a class="read-more" href="https://finance.eastmoney.com/news/1352,202701013969892777.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">“新汽车”2026年落子：小米全年交付超43万辆、开年即涨价 鸿蒙智行成交价创新高</h4>
+      <p class="story-summary">经历跌宕起伏的一年后，由传统车企及ICT企业孵化、打造而生的造车“新品牌”相继交出2026年12月及全年成绩单。 2027年1月1日，小米汽车率先公布2026年终端数据，全年交付超43万辆。同日，此前官宣的“小米YU7 GT 2027年1月1日涨价”如期而至——由38.99万元起上调至40.99万元起。“全新上线小米SU7年度限定色‘薰衣草紫’，车漆价值7000元，2月28日前限时免费。”小米创办人，董事长兼CEO雷军同时表示。</p>
+      <div class="story-meta"><span class="story-byline">财联社 · 01-02 00:47</span><a class="read-more" href="https://stock.eastmoney.com/news/11219,202701013969876880.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section section-indepth" id="indepth">
+  <header class="section-head"><span class="folio">第 05 版 ·</span><h2 class="section-title">深度要闻</h2><span class="section-en">IN-DEPTH</span></header>
+  <article class="lead">
+    <h3 class="lead-headline">百万“抗癌针”首进国家医保，上海迎来首批获益患者</h3>
+    <p class="lead-summary">新版国家医保药品目录于2027年1月1日起正式实施，既往价格曾经高达百万元以上的CAR-T细胞治疗药物首次被纳入医保目录。</p>
+    <div class="story-meta"><span class="story-byline">澎湃新闻 · 14小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34833189" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+  </article>
+  <div class="news-grid">
+    <article class="story">
+      <h4 class="story-headline">今天全社会跨区域人员流动量预计20553万人次</h4>
+      <p class="story-summary">记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。其中：铁路客运量预计1888万人次，环比增长9.6%，同比增长1.7%。公路人员流动量预计18423万人次，环比增长1.4%。水路客运量预计63万人次，环比增长11.2%。民航客运量预计179万人次。（央视新闻）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 01-01 15:51</span><a class="read-more" href="https://36kr.com/newsflashes/4137253077362179" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成</h4>
+      <p class="story-summary">2026年12月31日晚，各大平台的跨年晚会受到广泛关注，其中，安徽卫视跨年晚会全程使用AI同样引发热议。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 17小时前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34833005" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">我国完成万米级浮空风电试验验证</h4>
+      <p class="story-summary">今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。浮空风电系统，是通过充氦浮空平台将发电模块送至高空，利用涵道风轮发电机组捕获稳定强风进行发电，并通过电缆将电能传输至地面。此次云川10000项目试验，最大驻空海拔10017米，刷新系留浮空器稳定驻空高度纪录。</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 01-01 15:00</span><a class="read-more" href="https://36kr.com/newsflashes/4137175671842563" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">个税APP改叫“个人税费”：从“税”到“费”，变的是什么</h4>
+      <p class="story-summary">个税App改叫&quot;个人税费&quot;，背后是9类所得、平台报送、税费服务整合与社保缴费等变化。流程与优惠不变，眼下不改变钱包。</p>
+      <div class="story-meta"><span class="story-byline">澎湃新闻 · 1天前</span><a class="read-more" href="https://www.thepaper.cn/newsDetail_forward_34809003" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国再次批准太空数据中心项目</h4>
+      <p class="story-summary">美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。（新华社）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 01-01 14:32</span><a class="read-more" href="https://36kr.com/newsflashes/4137175300122120" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国已有5个州因网络攻击宣布进入紧急状态</h4>
+      <p class="story-summary">弗吉尼亚州是2026年12月11日以来美国第5个因遭受网络攻击而宣布进入紧急状态的州，先前已有马里兰州、密苏里州、堪萨斯州、怀俄明州陆续颁布相关命令。据美媒，全美近40个由州政府运营的失业救济系统成为网络攻击目标，受此影响，多个州已暂停发放失业救济金。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-02 00:07</span><a class="read-more" href="https://wallstreetcn.com/articles/3789377" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">巴斯夫印度农业业务分拆方案于今日正式生效</h4>
+      <p class="story-summary">巴斯夫印度公司（BASF India Limited）拆分其农业解决方案业务的计划于今日（2027年1月1日）正式生效。根据安排方案，该农业业务已剥离并入独立实体巴斯夫农业解决方案印度有限公司（BASIL）。巴斯夫印度合资格股东将按1：1的比例获配新公司股份，BASIL随后将在印度孟买证券交易所（BSE）和国家证券交易所（NSE）独立挂牌上市。（新浪财经）</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 01-01 13:54</span><a class="read-more" href="https://36kr.com/newsflashes/4137120013870857" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">美国加征关税，但高库存或抑制进口，上半年伦铜承压</h4>
+      <p class="story-summary">尽管白宫宣布2027年起对精炼铜实施15%至30%的阶梯关税，但高盛分析师Adam Gillard认为美国前期已超额进口150万至170万吨，形成高库存缓冲，叠加融资仓储成本侵蚀利润、跨体系迁移缓慢，短期难现抢货潮。上半年伦铜绝对价格承压，近月价差则因交割搜寻维持紧绷。</p>
+      <div class="story-meta"><span class="story-byline">华尔街见闻 · 01-01 18:48</span><a class="read-more" href="https://wallstreetcn.com/articles/3789357" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+    <article class="story">
+      <h4 class="story-headline">极氪：2026交付新车超38万辆，同比增长70.4%</h4>
+      <p class="story-summary">36氪获悉，极氪2026年全年交付新车381927辆，同比增长70.4%。全年海外销量超12万辆，同比增长超360%。</p>
+      <div class="story-meta"><span class="story-byline">36氪 · 01-01 13:35</span><a class="read-more" href="https://36kr.com/newsflashes/4137118957954823" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="section almanac" id="almanac">
+  <header class="section-head"><span class="folio">第 06 版 ·</span><h2 class="section-title">深圳气象与副刊</h2><span class="section-en">ALMANAC &amp; WEATHER</span></header>
+  <div class="weather-grid">
+    <div class="weather-cell"><div class="weather-label">实时温度</div><div class="weather-value">14℃</div></div>
+    <div class="weather-cell"><div class="weather-label">今日天气</div><div class="weather-value">晴</div></div>
+    <div class="weather-cell"><div class="weather-label">气温范围</div><div class="weather-value">11℃ ~ 17℃</div></div>
+    <div class="weather-cell"><div class="weather-label">相对湿度</div><div class="weather-value">49%</div></div>
+    <div class="weather-cell"><div class="weather-label">空气质量</div><div class="weather-value">86 良</div></div>
+    <div class="weather-cell"><div class="weather-label">紫外线指数</div><div class="weather-value">弱</div></div>
+    <div class="weather-cell"><div class="weather-label">风力风速</div><div class="weather-value">东北风 4-5级</div></div>
+    <div class="weather-cell"><div class="weather-label">能见度</div><div class="weather-value">--</div></div>
+    <div class="weather-cell"><div class="weather-label">降水量</div><div class="weather-value">0 毫米</div></div>
+    <div class="weather-cell"><div class="weather-label">数据日期</div><div class="weather-value">2027-01-02</div></div>
+    <div class="weather-cell sun"><div class="weather-label">日出</div><div class="weather-value">07:03</div></div>
+    <div class="weather-cell sun"><div class="weather-label">日落</div><div class="weather-value">17:51</div></div>
+  </div>
+  <div class="advice-block advice-now">
+    <h3 class="advice-title">实时出行建议<span class="advice-en">TRAVEL ADVICE</span></h3>
+    <div class="advice-body">
+      <p>📅 2027-01-02实时天气建议：</p>
+      <p>👕 天气凉爽【实时温度10~20℃】：建议穿着长袖衬衫+薄外套，体感舒适。</p>
+      <p>🟢 空气质量良：正常出行，敏感人群减少户外。</p>
+      <p>☀️ 天气晴朗：适合户外活动，注意防晒补水。</p>
+      <p>🍃 风力适中【东北风4级】：体感舒适，适合户外活动。</p>
+      <p>🌅 日出时间：07:03</p>
+      <p>🌙 日落时间：17:51</p>
+    </div>
+  </div>
+  <div class="forecast-strip" aria-label="七天天气预报">
+    <div class="forecast-day"><div class="fc-week">星期六</div><div class="fc-date">2027-01-02</div><div class="fc-weather">多云</div><div class="fc-temp">11° ~ 17°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期日</div><div class="fc-date">2027-01-03</div><div class="fc-weather">多云</div><div class="fc-temp">11° ~ 19°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期一</div><div class="fc-date">2027-01-04</div><div class="fc-weather">晴</div><div class="fc-temp">12° ~ 20°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期二</div><div class="fc-date">2027-01-05</div><div class="fc-weather">晴</div><div class="fc-temp">9° ~ 21°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期三</div><div class="fc-date">2027-01-06</div><div class="fc-weather">晴</div><div class="fc-temp">9° ~ 18°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期四</div><div class="fc-date">2027-01-07</div><div class="fc-weather">晴</div><div class="fc-temp">8° ~ 16°</div></div>
+    <div class="forecast-day"><div class="fc-week">星期五</div><div class="fc-date">2027-01-08</div><div class="fc-weather">晴</div><div class="fc-temp">9° ~ 15°</div></div>
+  </div>
+  <div class="advice-block advice-week">
+    <h3 class="advice-title">未来七天出行建议<span class="advice-en">SEVEN-DAY OUTLOOK</span></h3>
+    <div class="advice-body">
+      <p>📅 未来7天天气出行建议：</p>
+      <p>🌡️ 温度区间：15℃ ~ 21℃</p>
+      <p>☀️ 未来5天晴天，适合出行晾晒。</p>
+      <p>🌞 连续晴天偏干燥，注意保湿。</p>
+      <p>📌 每日简要提示：</p>
+      <p>• 2027-01-02：多云 11~17℃</p>
+      <p>• 2027-01-03：多云 11~19℃</p>
+      <p>• 2027-01-04：晴 12~20℃ ☀️ 防晒</p>
+      <p>• 2027-01-05：晴 9~21℃ ☀️ 防晒</p>
+      <p>• 2027-01-06：晴 9~18℃ ☀️ 防晒</p>
+      <p>• 2027-01-07：晴 8~16℃ ☀️ 防晒</p>
+      <p>• 2027-01-08：晴 9~15℃ ☀️ 防晒</p>
+      <p>🎯 出行建议：</p>
+      <p>• 晴天为主，适合出行，注意防晒/保暖。</p>
+    </div>
+  </div>
+  <div class="quote-box">
+    <div class="quote-orn" aria-hidden="true">❦</div>
+    <h3 class="quote-title">每日一言</h3>
+    <p class="quote-text">“都说人生苦短，那猫狗这些动物的一生呢？凡是生命皆有自己的感受，人有悲欢离合，动物也有喜怒哀乐。它们的心意无法直接与人相通，陪伴人一段时光，这段时光是人生的一段插曲，却也是它们此生的全部。 本周日，ONE和你走近动物的故事。”</p>
+  </div>
+</section>
+</main>
+<footer class="colophon">
+  <div><strong>数据来源：</strong>公开新闻源（国际 · 科技 · 财经 · 深度要闻）、六十秒读懂世界（开源项目 vikiboss/60s）、全网热榜、城市气象与预警、上海黄金交易所 Au99.99、国际现货黄金 XAU、比特币 BTC、美元兑人民币汇率及 AI 研判。</div>
+  <div><strong>出版时间：</strong>2027年01月02日 09:04:17 · 第 9 期 · 深圳 · 共 39 篇精选</div>
+  <div>本刊由 DailyReportPush 自动编排 · 内容仅供参考，不构成任何投资或决策建议。</div>
+</footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  var THEME_KEY = 'dailyNews.theme';
+  var FONT_KEY = 'dailyNews.font';
+  function safeGet(key) {
+    try { return window.localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function safeSet(key, value) {
+    try { window.localStorage.setItem(key, value); } catch (e) { /* 隐私模式忽略 */ }
+  }
+
+  /* 纸面 / 夜读 切换，持久化到 localStorage */
+  var themeBtn = document.getElementById('themeToggle');
+  var theme = safeGet(THEME_KEY) === 'night' ? 'night' : 'paper';
+  function applyTheme(next) {
+    theme = next === 'night' ? 'night' : 'paper';
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) {
+      themeBtn.textContent = theme === 'night' ? '纸面' : '夜读';
+      themeBtn.setAttribute('aria-pressed', theme === 'night' ? 'true' : 'false');
+      themeBtn.setAttribute('title', theme === 'night' ? '切换回纸面阅读' : '切换为夜间阅读');
+    }
+  }
+  applyTheme(theme);
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(theme === 'night' ? 'paper' : 'night');
+      safeSet(THEME_KEY, theme);
+    });
+  }
+
+  /* 字号 小 / 中 / 大，持久化到 localStorage */
+  var fontButtons = document.querySelectorAll('[data-font-set]');
+  var savedFont = safeGet(FONT_KEY);
+  var font = (savedFont === 'sm' || savedFont === 'lg' || savedFont === 'md') ? savedFont : (root.getAttribute('data-font') || 'md');
+  function applyFont(next) {
+    font = (next === 'sm' || next === 'lg') ? next : 'md';
+    root.setAttribute('data-font', font);
+    for (var i = 0; i < fontButtons.length; i++) {
+      var btn = fontButtons[i];
+      var on = btn.getAttribute('data-font-set') === font;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) { btn.classList.add('is-active'); } else { btn.classList.remove('is-active'); }
+    }
+  }
+  applyFont(font);
+  for (var j = 0; j < fontButtons.length; j++) {
+    (function (btn) {
+      btn.addEventListener('click', function () {
+        applyFont(btn.getAttribute('data-font-set'));
+        safeSet(FONT_KEY, font);
+      });
+    })(fontButtons[j]);
+  }
+
+  /* 往期版次切换：读取同目录 issues.json，仅接受 YYYY-MM-DD 形式的日期键 */
+  var select = document.getElementById('archiveSelect');
+  var current = root.getAttribute('data-date') || '';
+  function isDateKey(value) {
+    return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
+  }
+  if (select) {
+    select.disabled = true;
+    select.addEventListener('change', function () {
+      var chosen = select.value || '';
+      if (isDateKey(chosen.replace(/\.html$/, ''))) {
+        window.location.href = './' + chosen;
+      }
+    });
+    if (window.fetch) {
+      window.fetch('./issues.json', { cache: 'no-store' })
+        .then(function (response) {
+          if (!response.ok) { throw new Error('issues.json unavailable'); }
+          return response.json();
+        })
+        .then(function (list) {
+          if (!Array.isArray(list)) { return; }
+          var seen = {};
+          var editions = [];
+          for (var i = 0; i < list.length; i++) {
+            var item = list[i] || {};
+            var date = item.date;
+            if (!isDateKey(date) || seen[date]) { continue; }
+            seen[date] = true;
+            var issue = (typeof item.issueNumber === 'number' && item.issueNumber > 0) ? item.issueNumber : 0;
+            editions.push({ date: date, issue: issue });
+          }
+          editions.sort(function (a, b) { return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0); });
+          while (select.options.length > 1) { select.remove(1); }
+          for (var k = 0; k < editions.length; k++) {
+            var option = document.createElement('option');
+            option.value = editions[k].date + '.html';
+            option.textContent = editions[k].date + (editions[k].issue > 0 ? ' · 第 ' + editions[k].issue + ' 期' : '');
+            select.appendChild(option);
+          }
+          if (isDateKey(current)) {
+            var present = false;
+            for (var m = 0; m < select.options.length; m++) {
+              if (select.options[m].value === current + '.html') { present = true; }
+            }
+            if (!present) {
+              var curOpt = document.createElement('option');
+              curOpt.value = current + '.html';
+              curOpt.textContent = current + ' · 本期';
+              select.appendChild(curOpt);
+            }
+            select.value = current + '.html';
+          }
+          select.disabled = false;
+        })
+        .catch(function () { select.disabled = true; });
+    }
+  }
+})();
+</script>
+</body>
+</html>
